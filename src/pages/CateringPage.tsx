@@ -12,7 +12,7 @@ import { Button } from '../components/ui/Button'
 
 const process = [
   { no: '01', title: 'Tell us the occasion', text: 'A date, a guest count, a budget and anything that matters. We will tell you honestly what is possible.' },
-  { no: '02', title: 'A menu, written for you', text: 'We propose a menu built from the season. You taste, adjust and confirm. Wine pairings are chosen by Ingrid.' },
+  { no: '02', title: 'A menu, written for you', text: 'We propose a menu built from the season. You taste, adjust and confirm. House pairings are chosen by Zainab.' },
   { no: '03', title: 'We prepare everything', text: 'The kitchen cooks on the day. Bread is baked that morning, canapés assembled at the last moment.' },
   { no: '04', title: 'Delivered, or served', text: 'Collect in linen-lined boxes, have it delivered, or have our team cook and serve on site.' },
 ]
@@ -21,19 +21,19 @@ const testimonials = [
   {
     quote: 'Vespera catered our wedding for sixty. It felt like the restaurant had been moved into the garden — the same warmth, the same precision, none of the stress.',
     name: 'Freya & Thomas',
-    detail: 'Wedding · Copenhagen · August 2026',
+    detail: 'Wedding · Lahore · August 2026',
   },
   {
-    quote: 'We ordered the Evening Table for a board dinner. Everything arrived labelled, beautiful and genuinely easy. The wine notes were a lovely touch.',
+    quote: 'We ordered the Evening Table for a board dinner. Everything arrived labelled, beautiful and genuinely easy. The pairing notes were a lovely touch.',
     name: 'Nadia Al-Mansour',
-    detail: 'Company dinner · Aarhus · October 2026',
+    detail: 'Company dinner · Karachi · October 2026',
   },
 ]
 
 export default function CateringPage() {
   usePageMeta(
     'Catering',
-    'Vespera catering for offices, celebrations and weddings: morning tables, long lunches, evening menus and full-service events across Copenhagen, Aarhus and Stockholm.',
+    'Vespera catering for offices, celebrations and weddings: morning tables, long lunches, evening menus and full-service events across Lahore, Karachi and Islamabad.',
     { image: '/images/service-canapes-1100.webp' },
   )
   const [preferred, setPreferred] = useState('')
@@ -62,7 +62,7 @@ export default function CateringPage() {
         meta={[
           { label: 'Minimum', value: '8 – 20 guests' },
           { label: 'Notice', value: '48 hours for pantry & lunch' },
-          { label: 'Area', value: 'Copenhagen · Aarhus · Stockholm' },
+          { label: 'Area', value: 'Lahore · Karachi · Islamabad' },
         ]}
       />
 

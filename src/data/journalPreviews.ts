@@ -27,7 +27,7 @@ export const journalPreviews: ArticlePreview[] = [
     date: '2026-10-02',
     readTime: '5 min read',
     excerpt:
-      'The ember oven in Copenhagen has been burning, in one form or another, since 2016. Elias on why fire is a method and a mood.',
+      'The ember oven in Lahore has been burning, in one form or another, since 2016. Elias on why fire is a method and a mood.',
     image: 'hero-fire',
   },
   {

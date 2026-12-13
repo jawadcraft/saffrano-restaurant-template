@@ -122,7 +122,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "bar-warm": {
-    "alt": "The cellar bar",
+    "alt": "The vault bar",
     "width": 1100,
     "height": 1493,
     "aspect": 0.7368,
@@ -182,7 +182,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "oyster-hand": {
-    "alt": "Oyster, opened to order",
+    "alt": "Balochi oyster, opened to order",
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
@@ -254,7 +254,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "chef-elias": {
-    "alt": "Chef Elias Vestergaard",
+    "alt": "Chef Elias Khan",
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
@@ -314,7 +314,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "wine-pour": {
-    "alt": "From the cellar",
+    "alt": "From the pantry",
     "width": 1100,
     "height": 1493,
     "aspect": 0.7368,
@@ -326,7 +326,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "bread": {
-    "alt": "Sourdough, baked twice daily",
+    "alt": "Sourdough naan, baked twice daily",
     "width": 1100,
     "height": 715,
     "aspect": 1.5385,
@@ -386,7 +386,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dining-aarhus": {
-    "alt": "Vespera Aarhus, facing the water",
+    "alt": "Vespera Karachi, facing the water",
     "width": 1100,
     "height": 715,
     "aspect": 1.5385,
@@ -398,7 +398,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-oyster": {
-    "alt": "Oyster, sea buckthorn and Oscietra",
+    "alt": "Balochi oyster, sea buckthorn and Oscietra",
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
@@ -410,7 +410,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-scallop": {
-    "alt": "Scallop, lovage and brown butter",
+    "alt": "Balochi scallop, lovage and brown butter",
     "width": 1100,
     "height": 715,
     "aspect": 1.5385,
@@ -434,7 +434,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-gougeres": {
-    "alt": "Gougères with truffle honey",
+    "alt": "Kashmiri choux with truffle honey",
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
@@ -446,7 +446,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-gougeres-2": {
-    "alt": "Gougères from the pass",
+    "alt": "Kashmiri choux from the pass",
     "width": 1100,
     "height": 715,
     "aspect": 1.5385,
@@ -458,7 +458,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-char": {
-    "alt": "Arctic char, roe and buttermilk",
+    "alt": "Hunza trout, roe and buttermilk",
     "width": 1100,
     "height": 715,
     "aspect": 1.5385,
@@ -470,7 +470,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-turbot": {
-    "alt": "Turbot, cauliflower and seaweed butter",
+    "alt": "Indus sole, cauliflower and seaweed butter",
     "width": 1100,
     "height": 1692,
     "aspect": 0.6501,
@@ -506,7 +506,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-sea-buckthorn": {
-    "alt": "Sea buckthorn tart",
+    "alt": "Apricot and saffron tart",
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
@@ -518,7 +518,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dish-buttermilk": {
-    "alt": "Buttermilk, pine and honey",
+    "alt": "Rabri, apricot and honey",
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
@@ -534,7 +534,7 @@ export const images: Record<string, ImageAsset> = {
     "width": 1100,
     "height": 1414,
     "aspect": 0.7779,
-    "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoQABQAPvVkqk4qpaOiMAgBUB6JZgC/OCKaR68xkB1vzQAA/tJskQ2tbOhEhpSlIRDcTaV2xEcu+rs2kE7y5WNKUgt1PqsL4+45wsyIEV1/YQRI2B4KhybuI2mkSt0nE+PC2RGdCGagz6/Ui77RVQF/9x1+J0YYkp2cieU0ssaCVNRGwPSAAA==",
+    "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoQABQAPvVkqk4qpaOiMAgBUB6JZgC/OCKaR68xkB1vzQAA/tJskQ2tbOhEhpSlIRDcTaV2xEcu+rs2kE7y5WNKUgt1PqsL4+92wsyIEV1/YQRI2B4KhybuI2mkSt0nE+PC2RGdCGagz6/Ui77RVQF/9x1+J0YYkp2cieU0ssaCVNRGwPSAAA==",
     "variants": [
       { "w": 1100, "file": "dish-chocolate-1100.webp" },
       { "w": 700, "file": "dish-chocolate-700.webp" },

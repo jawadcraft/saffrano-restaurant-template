@@ -66,7 +66,7 @@ export function EnquiryForm({ kind, preset }: { kind: Kind; preset?: string }) {
         <h3 className="display mt-5 text-[clamp(2rem,3.4vw,2.8rem)]">Thank you, {form.name.split(' ')[0]}.</h3>
         <p className="mt-3 max-w-lg text-[12.5px] leading-[1.9] text-ink-muted">
           Your enquiry is with our events team. We will reply within two working days with a proposal and a few
-          questions. If it is urgent, call us on +45 33 12 41 00.
+          questions. If it is urgent, call us on +92 42 3577 1234.
         </p>
         <dl className="mt-6 grid gap-4 border-t border-ink/12 pt-5 sm:grid-cols-3">
           <div>
@@ -166,7 +166,7 @@ export function EnquiryForm({ kind, preset }: { kind: Kind; preset?: string }) {
       />
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <p className="text-[9px] leading-relaxed text-ink-muted">
-          Or write directly to <a href="mailto:events@vespera.dk" className="underline underline-offset-2 hover:text-ink">events@vespera.dk</a>.
+          Or write directly to <a href="mailto:events@vespera.pk" className="underline underline-offset-2 hover:text-ink">events@vespera.pk</a>.
         </p>
         <button
           type="submit"

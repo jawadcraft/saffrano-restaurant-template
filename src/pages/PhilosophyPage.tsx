@@ -38,10 +38,10 @@ const principles = [
 ]
 
 const pantry = [
-  { name: 'Sugar kelp', origin: 'Læsø', image: 'oyster-table', note: 'Dried, smoked, ground into salt.' },
-  { name: 'Winter roots', origin: 'Roskilde', image: 'harvest', note: 'Left in the ground until the first frost.' },
-  { name: 'Oscietra', origin: 'Aquitaine', image: 'oyster-hand', note: 'A small tin, opened at the pass.' },
-  { name: 'Rapeseed', origin: 'Lolland', image: 'oil', note: 'Cold-pressed, peppery, never heated.' },
+  { name: 'Sugar kelp', origin: 'Gwadar', image: 'oyster-table', note: 'Dried, smoked, ground into salt.' },
+  { name: 'Winter roots', origin: 'Swat', image: 'harvest', note: 'Left in the ground until the first frost.' },
+  { name: 'Oscietra', origin: 'Balochistan', image: 'oyster-hand', note: 'A small tin, opened at the pass.' },
+  { name: 'Rapeseed', origin: 'Punjab', image: 'oil', note: 'Cold-pressed, peppery, never heated.' },
 ]
 
 const stats = [
@@ -76,7 +76,7 @@ export default function PhilosophyPage() {
         imageAspect="aspect-[3/4]"
         meta={[
           { label: 'Established', value: '2016' },
-          { label: 'Michelin', value: 'Two stars · Green Star' },
+          { label: 'Fine Dining Award', value: 'Two-time award · Green Kitchen' },
           { label: 'Menu', value: 'Seasonal, fire-led' },
         ]}
       />
@@ -194,7 +194,7 @@ export default function PhilosophyPage() {
                 <h2 className="display mt-6 text-[clamp(2.6rem,4.4vw,4.3rem)]">
                   “The best dishes usually come from something we were about to throw away.”
                 </h2>
-                <p className="mt-6 text-[10px] uppercase tracking-[0.2em] text-ivory/60">Maja Skov · head chef, Aarhus</p>
+                <p className="mt-6 text-[10px] uppercase tracking-[0.2em] text-ivory/60">Zara Khan · head chef, Karachi</p>
               </Reveal>
               <Reveal delay={0.1}>
                 <div className="mt-9 flex flex-wrap gap-4">
@@ -217,7 +217,7 @@ export default function PhilosophyPage() {
                 />
                 <div className="mt-4 flex items-center justify-between text-[8px] uppercase tracking-[0.18em] text-ivory/60">
                   <span>Pre-service · 16:45</span>
-                  <span>Havnegade, Copenhagen</span>
+                  <span>MM Alam Road, Lahore</span>
                 </div>
               </Reveal>
             </div>

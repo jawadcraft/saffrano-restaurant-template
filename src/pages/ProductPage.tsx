@@ -156,7 +156,7 @@ export default function ProductPage() {
 
               <div className="mt-7 flex items-baseline justify-between border-y border-ink/12 py-4">
                 <p className="font-display text-2xl">{formatPrice(unitPrice)}</p>
-                <p className="text-[9px] uppercase tracking-[0.16em] text-ink-muted">Includes VAT · per item</p>
+                <p className="text-[9px] uppercase tracking-[0.16em] text-ink-muted">Includes sales tax · per item</p>
               </div>
 
               {item.optionGroups.map((group) => (
@@ -261,7 +261,7 @@ export default function ProductPage() {
               <div className="mt-6 flex items-start gap-3 bg-cream p-4">
                 <Info size={14} strokeWidth={1.2} className="mt-0.5 shrink-0 text-gold" />
                 <p className="text-[10px] leading-relaxed text-ink-muted">
-                  Collection is free from all three rooms. Delivery is 45 kr. and free over 750 kr. Fresh items are
+                  Collection is free from all three rooms. Delivery is Rs 250 and free over Rs 7,500. Fresh items are
                   prepared on the day; pantry items last longer. See our{' '}
                   <Link to="/delivery-returns" className="underline underline-offset-2 hover:text-ink">delivery &amp; returns policy</Link>.
                 </p>

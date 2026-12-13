@@ -18,7 +18,7 @@ import { Eyebrow, SectionNumber, StarMark } from '../components/ui/Eyebrow'
 export default function HomePage() {
   usePageMeta(
     'Vespera',
-    'Vespera is a fire-led fine dining restaurant on Copenhagen’s harbour. Seasonal tasting menus, fourteen tables and a cellar worth lingering in.',
+    'Vespera is a fire-led fine dining restaurant in Lahore. Seasonal tasting menus, fourteen tables and a pantry worth lingering in.',
     { image: '/images/hero-fire-1100.webp' },
   )
   const navigate = useNavigate()
@@ -43,7 +43,7 @@ export default function HomePage() {
   const daysLeft = Math.max(0, Math.ceil((seasonEnd.getTime() - today.getTime()) / 86400000))
   const chef = team[0]
   const journal = journalPreviews
-  const marquee = ['Fire-led', 'Seasonal', 'Two Michelin stars', 'Fourteen tables', 'Copenhagen', 'Since 2016']
+  const marquee = ['Fire-led', 'Seasonal', 'Two-time Fine Dining Award', 'Fourteen tables', 'Lahore', 'Since 2016']
 
   return (
     <>
@@ -78,12 +78,12 @@ export default function HomePage() {
               <Reveal delay={0.1}>
                 <div className="mt-10 max-w-lg text-[13.5px] leading-[1.95] text-ink-muted">
                   <p>
-                    Vespera began in a former grain warehouse on Havnegade, with a single open fire and fourteen
-                    tables. We kept the stone walls, the harbour light and the quiet. Everything else is written
+                    Vespera began in a former grain warehouse on MM Alam Road, with a single open fire and fourteen
+                    tables. We kept the stone walls, the river light and the quiet. Everything else is written
                     each morning.
                   </p>
                   <p className="mt-5">
-                    The kitchen works with small growers, day boats and a cellar of producers we know by name. There
+                    The kitchen works with small growers, day boats and a pantry of producers we know by name. There
                     is no à la carte in the evening — only a menu that follows the season, and a room in which to
                     take your time.
                   </p>
@@ -97,7 +97,7 @@ export default function HomePage() {
                   <div className="flex items-center gap-8">
                     {[
                       { value: '14', label: 'Tables' },
-                      { value: '2⭑', label: 'Michelin' },
+                      { value: '2⭑', label: 'Fine Dining Award' },
                       { value: '1', label: 'Green star' },
                     ].map((stat) => (
                       <div key={stat.label}>
@@ -119,7 +119,7 @@ export default function HomePage() {
                     </Parallax>
                     <span className="absolute left-4 top-4 z-10 flex items-center gap-2 bg-ivory/92 px-3 py-2 text-[8px] uppercase tracking-[0.18em] text-ink">
                       <StarMark className="h-2 w-2 text-gold" />
-                      The dining room · Havnegade
+                      The dining room · MM Alam Road
                     </span>
                   </ImageReveal>
                 </div>
@@ -259,7 +259,7 @@ export default function HomePage() {
                       </Button>
                     </div>
                     <p className="mt-4 max-w-[32ch] text-[10px] leading-relaxed text-ivory/60">
-                      Eleven courses, written after the deliveries arrive. Wine pairing chosen by Ingrid.
+                      Eleven courses, written after the deliveries arrive. House pairing chosen by Zainab.
                     </p>
                   </div>
                 </div>
@@ -351,7 +351,7 @@ export default function HomePage() {
                   <div className="pointer-events-none absolute inset-0 bg-ink/10" aria-hidden="true" />
                   <div className="absolute bottom-5 left-5 flex items-center gap-3 bg-ink/75 px-4 py-3 text-[9px] uppercase tracking-[0.18em] text-ivory/65">
                     <span className="h-1 w-1 bg-gold" aria-hidden="true" />
-                    Service · Tuesday to Saturday
+                    Service · Tuesday to Sunday
                   </div>
                 </div>
               </Reveal>
@@ -380,7 +380,7 @@ export default function HomePage() {
                   <div className="arch overflow-hidden border border-ink/10">
                     <Img
                       name="dish-scallop"
-                      alt="Scallop with lovage, from the winter menu"
+                      alt="Balochi scallop with lovage, from the winter menu"
                       className="aspect-[3/4] w-full"
                       sizes="(max-width: 1024px) 80vw, 30vw"
                     />
@@ -401,7 +401,7 @@ export default function HomePage() {
               <Reveal delay={0.05}>
                 <p className="eyebrow mt-8 text-olive">{seasonal.season}</p>
                 <h2 className="display mt-3 text-[clamp(3.2rem,6vw,6rem)]">
-                  Hibernal
+                  Sardiyan
                   <span className="ml-4 align-middle font-sans text-[10px] font-medium uppercase tracking-[0.2em] text-gold">11 courses</span>
                 </h2>
                 <p className="mt-6 max-w-lg text-[13.5px] leading-[1.95] text-ink-muted">{seasonal.intro}</p>
@@ -417,13 +417,13 @@ export default function HomePage() {
                 </div>
                 <div className="mt-6 flex flex-wrap items-center gap-x-8 gap-y-3">
                   <p className="font-display text-2xl">{formatPrice(tastingMenus[1].price)} <span className="font-sans text-[9px] uppercase tracking-[0.16em] text-ink-muted">per guest</span></p>
-                  <p className="text-[10px] uppercase tracking-[0.16em] text-ink-muted">Wine pairing {formatPrice(tastingMenus[1].pairing)}</p>
+                  <p className="text-[10px] tracking-[0.16em] text-ink-muted">House pairing {formatPrice(tastingMenus[1].pairing)}</p>
                 </div>
               </Reveal>
               <Reveal delay={0.15}>
                 <div className="mt-8 flex flex-wrap gap-4">
                   <Button to="/seasonal" variant="solid">
-                    Explore Hibernal
+                    Explore Sardiyan
                   </Button>
                   <Button to="/reservations" variant="outline">
                     Reserve
@@ -443,7 +443,7 @@ export default function HomePage() {
                 <Parallax className="aspect-[4/5] w-full" strength={20}>
                   <Img
                     name="chef-elias"
-                    alt="Chef Elias Vestergaard at work in the kitchen"
+                    alt="Chef Elias Khan at work in the kitchen"
                     className="h-full w-full"
                     sizes="(max-width: 768px) 100vw, 32vw"
                   />
@@ -619,7 +619,7 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-ink/25" aria-hidden="true" />
             <div className="absolute bottom-6 left-6 flex items-center gap-3 bg-ink/70 px-4 py-3 text-[9px] uppercase tracking-[0.18em] text-ivory/65">
               <span className="h-1 w-1 bg-gold" aria-hidden="true" />
-              The dining room · 17:30
+              The dining room · 18:30
             </div>
           </div>
           <div className="relative flex flex-col justify-center px-6 py-16 md:px-12 lg:col-span-5 lg:px-14 lg:py-20 xl:px-20">
@@ -703,10 +703,10 @@ export default function HomePage() {
 
             <div className="mt-10 flex items-center gap-4 border-t border-ivory/12 pt-5 text-[9px] uppercase tracking-[0.16em] text-ivory/60">
               <span className="flex items-center gap-2">
-                <span className="h-1 w-1 bg-gold" aria-hidden="true" /> Two Michelin stars
+                <span className="h-1 w-1 bg-gold" aria-hidden="true" /> Two-time Fine Dining Award
               </span>
               <span aria-hidden="true">·</span>
-              <span>Tuesday – Saturday</span>
+              <span>Tuesday – Sunday</span>
             </div>
           </div>
         </div>

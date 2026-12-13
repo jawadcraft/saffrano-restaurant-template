@@ -26,7 +26,7 @@ const dietaryFilters: { id: Dietary; label: string }[] = [
 export default function MenuPage() {
   usePageMeta(
     'The menu',
-    'Explore Vespera’s seasonal menu: oysters, fire-cooked meat, garden plates and desserts, with ingredients, allergens and wine pairings.',
+    'Explore Vespera’s seasonal menu: oysters, fire-cooked meat, garden plates and desserts, with ingredients, allergens and house pairings.',
     { image: '/images/dish-oyster-1100.webp' },
   )
   const [query, setQuery] = useState('')
@@ -92,7 +92,7 @@ export default function MenuPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Menu',
-            name: 'Vespera — Hibernal, Winter 2026/27',
+            name: 'Vespera — Sardiyan, Winter 2026/27',
             inLanguage: 'en',
             hasMenuSection: menuCategories.map((category) => ({
               '@type': 'MenuSection',
@@ -103,14 +103,14 @@ export default function MenuPage() {
                   '@type': 'MenuItem',
                   name: dish.name,
                   description: dish.description,
-                  offers: { '@type': 'Offer', price: dish.price, priceCurrency: 'DKK' },
+                  offers: { '@type': 'Offer', price: dish.price, priceCurrency: 'PKR' },
                 })),
             })),
           }),
         }}
       />
       <PageHero
-        eyebrow="The menu · Hibernal"
+        eyebrow="The menu · Sardiyan"
         title={
           <>
             What the
@@ -120,7 +120,7 @@ export default function MenuPage() {
         }
         intro="Our menu is written each morning, after the deliveries arrive. These are the plates of the winter table — some stay for months, others for a week."
         image="dish-oyster"
-        imageAlt="Oyster with caviar, from the winter menu"
+        imageAlt="Balochi oyster with caviar, from the winter menu"
         imageAspect="aspect-[4/5] md:aspect-[4/5]"
         meta={[
           { label: 'Season', value: 'Winter 2026 / 27' },
@@ -151,8 +151,8 @@ export default function MenuPage() {
                   <p className="mt-3 text-[12px] leading-[1.8] text-ivory/65">{menu.description}</p>
                   <div className="mt-auto pt-6">
                     <p className="font-display text-2xl">{formatPrice(menu.price)}</p>
-                    <p className="mt-1 text-[9px] uppercase tracking-[0.16em] text-ivory/60">
-                      Wine pairing {formatPrice(menu.pairing)}
+                    <p className="mt-1 text-[9px] tracking-[0.16em] text-ivory/60">
+                      House pairing {formatPrice(menu.pairing)}
                     </p>
                     <Link
                       to="/seasonal"

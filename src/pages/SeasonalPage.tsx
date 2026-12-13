@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Check, Wine } from 'lucide-react'
+import { Check, GlassWater } from 'lucide-react'
 import { usePageMeta } from '../lib/meta'
 import { cn, formatDate, formatPrice } from '../lib/format'
 import { seasonal, tastingMenus } from '../data/menu'
@@ -24,28 +24,28 @@ interface Course {
 }
 
 const terroirCourses: Course[] = [
-  { no: 'I', title: 'Gougères, aged Comté & truffle honey', dish: 'gougeres-comte-truffle-honey' },
-  { no: 'II', title: 'Sourdough, cultured butter & seaweed salt', dish: 'sourdough-cultured-butter-seaweed-salt' },
+  { no: 'I', title: 'Kashmiri choux, aged cheddar & truffle honey', dish: 'gougeres-comte-truffle-honey' },
+  { no: 'II', title: 'Sourdough naan, cultured butter & kalonji', dish: 'sourdough-cultured-butter-seaweed-salt' },
   { no: 'III', title: 'Charred leek, hazelnut & aged cheese', dish: 'charred-leek-hazelnut-aged-cheese' },
   { no: 'IV', title: 'Celeriac, coffee & truffle', dish: 'celeriac-coffee-truffle' },
   { no: 'V', title: 'Winter squash, sage & brown butter', desc: 'Roasted whole, finished with crisped sage and a brown butter sauce.' },
-  { no: 'VI', title: 'Aged Danish cheese, plum & rye', desc: 'From a small dairy in Vestsjælland, with the last of the autumn plums.' },
-  { no: 'VII', title: 'Sea buckthorn tart, brown butter & marigold', dish: 'sea-buckthorn-tart-brown-butter-marigold' },
-  { no: 'VIII', title: 'Buttermilk, pine & honey', dish: 'buttermilk-pine-honey' },
-  { no: 'IX', title: 'Petits fours & the last glass', desc: 'A small sweetness to finish, and something to drink with it.' },
+  { no: 'VI', title: 'Aged Pakistani cheese, plum & rye', desc: 'From a small dairy in Sahiwal, with the last of the autumn plums.' },
+  { no: 'VII', title: 'Apricot & saffron tart, rabri', dish: 'sea-buckthorn-tart-brown-butter-marigold' },
+  { no: 'VIII', title: 'Rabri, apricot & honey', dish: 'buttermilk-pine-honey' },
+  { no: 'IX', title: 'Petits fours & the last cup', desc: 'A small sweetness to finish, and something to drink with it.' },
 ]
 
 const winterPantry = [
-  { name: 'Oyster', origin: 'Limfjord', image: 'oyster-hand' },
-  { name: 'Sea buckthorn', origin: 'West coast', image: 'harvest' },
-  { name: 'Celeriac', origin: 'Roskilde', image: 'artichoke' },
-  { name: 'Sourdough', origin: 'The kitchen', image: 'bread' },
+  { name: 'Balochi oyster', origin: 'Balochistan coast', image: 'oyster-hand' },
+  { name: 'Sea buckthorn', origin: 'Hunza', image: 'harvest' },
+  { name: 'Celeriac', origin: 'Swat', image: 'artichoke' },
+  { name: 'Sourdough naan', origin: 'The kitchen', image: 'bread' },
 ]
 
 export default function SeasonalPage() {
   usePageMeta(
     'The winter menu',
-    'Hibernal, the winter 2026/27 tasting menu at Vespera: oysters, fire-cooked roots, aged duck and sea buckthorn. Choose Ember, Solstice or Terroir.',
+    'Sardiyan, the winter 2026/27 tasting menu at Vespera: oysters, fire-cooked roots, aged duck and sea buckthorn. Choose Ember, Solstice or Terroir.',
     { image: '/images/dish-scallop-1100.webp' },
   )
   const [selected, setSelected] = useState<MenuSlug>('solstice')
@@ -91,7 +91,7 @@ export default function SeasonalPage() {
             <div className="lg:col-span-8">
               <Eyebrow dark>The seasonal table · {seasonal.season}</Eyebrow>
               <h1 className="display mt-6 text-[clamp(4.3rem,12vw,12rem)] leading-[0.78]">
-                Hibernal
+                Sardiyan
               </h1>
               <p className="mt-8 max-w-xl font-display text-[clamp(1.5rem,2.4vw,2.2rem)] italic leading-[1.4] text-ivory/75">
                 Winter, held over embers.
@@ -102,7 +102,7 @@ export default function SeasonalPage() {
                   <span className="h-1 w-1 bg-gold" aria-hidden="true" /> 1 December – 28 February
                 </span>
                 <span>11 courses · {formatPrice(tastingMenus[1].price)}</span>
-                <span>Wine pairing available</span>
+                <span>House pairing available</span>
               </div>
             </div>
             <div className="lg:col-span-4">
@@ -114,12 +114,12 @@ export default function SeasonalPage() {
               >
                 <div className="arch overflow-hidden border border-ivory/15">
                   <Parallax className="aspect-[3/4] w-full" strength={16}>
-                    <Img name="dish-scallop" alt="Scallop, lovage and brown butter from the winter menu" className="h-full w-full" sizes="340px" priority />
+                    <Img name="dish-scallop" alt="Balochi scallop, lovage and brown butter from the winter menu" className="h-full w-full" sizes="340px" priority />
                   </Parallax>
                 </div>
                 <div className="absolute -bottom-4 left-1/2 flex w-[86%] -translate-x-1/2 items-center justify-between border border-ivory/15 bg-ink/95 px-4 py-3">
                   <p className="text-[8px] uppercase tracking-[0.18em] text-ivory/60">Course IV</p>
-                  <p className="font-display text-lg text-ivory/85">Scallop &amp; lovage</p>
+                  <p className="font-display text-lg text-ivory/85">Balochi scallop &amp; lovage</p>
                 </div>
               </motion.div>
             </div>
@@ -152,7 +152,7 @@ export default function SeasonalPage() {
                     ))}
                   </div>
                 </div>
-                <p className="text-[9px] uppercase tracking-[0.16em] text-ink-muted">Hibernal · Winter 2026/27</p>
+                <p className="text-[9px] uppercase tracking-[0.16em] text-ink-muted">Sardiyan · Winter 2026/27</p>
               </div>
 
               <div className="mt-8">
@@ -212,7 +212,7 @@ export default function SeasonalPage() {
                     <legend className="mb-2 text-[9px] uppercase tracking-[0.18em] text-ink-muted">Pairing</legend>
                     <div className="space-y-2">
                       {[
-                        { id: 'wine' as Pairing, label: 'Wine pairing', price: menu.pairing, note: 'Six glasses, chosen by our sommelier' },
+                        { id: 'wine' as Pairing, label: 'House pairing', price: menu.pairing, note: 'Six pours, chosen by our beverage director' },
                         { id: 'juice' as Pairing, label: 'Juice pairing', price: 450, note: 'Pressed, fermented and infused in-house' },
                         { id: 'none' as Pairing, label: 'No pairing', price: 0, note: 'Water and bread are included' },
                       ].map((option) => (
@@ -260,12 +260,12 @@ export default function SeasonalPage() {
 
                 <div className="mt-6 border border-ink/10 p-5">
                   <div className="flex items-start gap-3">
-                    <Wine size={16} strokeWidth={1.2} className="mt-0.5 shrink-0 text-gold" />
+                    <GlassWater size={16} strokeWidth={1.2} className="mt-0.5 shrink-0 text-gold" />
                     <div>
-                      <p className="font-display text-lg leading-snug">Ingrid’s note</p>
+                      <p className="font-display text-lg leading-snug">Zainab’s note</p>
                       <p className="mt-1 text-[10.5px] italic leading-relaxed text-ink-muted">
                         “Winter is the easiest season to pair. The food is darker, slower and more generous. I tend to
-                        pour something with acidity — Riesling, Chablis, old Champagne.”
+                        pour something with acidity — white tea, sea buckthorn sherbet, aged apricot.”
                       </p>
                     </div>
                   </div>
@@ -322,7 +322,7 @@ export default function SeasonalPage() {
           <div>
             <Eyebrow>The last of the season</Eyebrow>
             <p className="mt-4 max-w-xl font-display text-[clamp(1.8rem,3.4vw,3rem)] leading-tight">
-              Hibernal is served until 28 February. Then we open the windows.
+              Sardiyan is served until 28 February. Then we open the windows.
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap gap-3">

@@ -13,7 +13,7 @@ export function Brand({ className, light = false }: { className?: string; light?
         <span className="font-display text-[23px] font-medium tracking-[0.2em] md:text-[25px]">VESPERA</span>
       </span>
       <span className={cn('mt-1 pl-5 text-[7px] font-medium uppercase tracking-[0.3em]', light ? 'text-ivory/60' : 'text-ink-muted')}>
-        Copenhagen · Fine dining
+        Lahore · Fine dining
       </span>
     </Link>
   )

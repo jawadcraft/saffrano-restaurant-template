@@ -15,7 +15,7 @@ type Sort = 'newest' | 'highest' | 'lowest'
 export default function ReviewsPage() {
   usePageMeta(
     'Reviews',
-    'Read what guests say about Vespera, and share your own evening. Two Michelin stars, three dining rooms and 312 recent reviews.',
+    'Read what guests say about Vespera, and share your own evening. Two-time Fine Dining Award, three dining rooms and 312 recent reviews.',
     { image: '/images/oyster-table-1100.webp' },
   )
   const { reviews, addReview, notify } = useStore()
@@ -26,7 +26,7 @@ export default function ReviewsPage() {
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [form, setForm] = useState({
     name: '',
-    location: 'Copenhagen',
+    location: 'Lahore',
     rating: 0,
     title: '',
     body: '',
@@ -78,7 +78,7 @@ export default function ReviewsPage() {
     })
     setSubmitted(true)
     notify('Thank you — your review is now on the wall.')
-    setForm({ name: '', location: 'Copenhagen', rating: 0, title: '', body: '', visit: new Date().toISOString().slice(0, 7), dish: '' })
+    setForm({ name: '', location: 'Lahore', rating: 0, title: '', body: '', visit: new Date().toISOString().slice(0, 7), dish: '' })
   }
 
   return (

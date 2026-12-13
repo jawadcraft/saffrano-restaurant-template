@@ -13,7 +13,7 @@ export const policies: PolicyDocument[] = [
         id: 'delivery',
         title: 'Delivery',
         paragraphs: [
-          'We deliver within Copenhagen (up to 10 km), Aarhus (up to 8 km) and central Stockholm. Delivery is 45 DKK and complimentary on orders over 750 DKK. Orders placed before 14:00 on a working day are delivered the same day where capacity allows; otherwise on the next working day.',
+          'We deliver within Lahore (up to 10 km), Karachi (up to 8 km) and central Islamabad. Delivery is Rs 250 and complimentary on orders over Rs 7,500. Orders placed before 14:00 on a working day are delivered the same day where capacity allows; otherwise on the next working day.',
           'You will receive a message when your order leaves the kitchen, with a one-hour delivery window. If no one is available, we will attempt delivery once more the following day. Perishable items cannot be left unattended.',
         ],
       },
@@ -35,7 +35,7 @@ export const policies: PolicyDocument[] = [
         id: 'returns',
         title: 'Returns & refunds',
         paragraphs: [
-          'Unopened pantry items can be returned within fourteen days of delivery for a full refund. Perishable items — bread, fresh produce, opened jars, wine and gift boxes containing food — cannot be returned unless faulty.',
+          'Unopened pantry items can be returned within fourteen days of delivery for a full refund. Perishable items — bread, fresh produce, opened jars, house sherbet and gift boxes containing food — cannot be returned unless faulty.',
           'If something arrives damaged, contact us within forty-eight hours with a photograph and your order number. We will replace it or refund you, whichever you prefer.',
         ],
       },
@@ -65,7 +65,7 @@ export const policies: PolicyDocument[] = [
         id: 'contact',
         title: 'Questions',
         paragraphs: [
-          'Write to pantry@vespera.dk or call +45 33 12 41 00 between 10:00 and 17:00, Tuesday to Saturday. We answer every message ourselves.',
+          'Write to pantry@vespera.pk or call +92 42 3577 1234 between 10:00 and 17:00, Tuesday to Saturday. We answer every message ourselves.',
         ],
       },
     ],
@@ -82,7 +82,7 @@ export const policies: PolicyDocument[] = [
         id: 'who-we-are',
         title: 'Who we are',
         paragraphs: [
-          'Vespera ApS, Havnegade 41, 1058 København K, Denmark, is the data controller for information collected through this website and our restaurants. You can reach us at privacy@vespera.dk.',
+          'Vespera Restaurants (Pvt.) Ltd., 12-C, MM Alam Road, Gulberg III, Lahore 54660, Pakistan, is the data controller for information collected through this website and our restaurants. You can reach us at privacy@vespera.pk.',
         ],
       },
       {
@@ -110,7 +110,7 @@ export const policies: PolicyDocument[] = [
         id: 'storage',
         title: 'How we store it',
         paragraphs: [
-          'Restaurant booking and order records are held securely for five years in line with Danish accounting requirements. Marketing preferences are held until you withdraw them. This demonstration site stores account, order and reservation information in your own browser using local storage; it is not transmitted to a server.',
+          'Restaurant booking and order records are held securely for five years in line with Pakistani accounting requirements. Marketing preferences are held until you withdraw them. This demonstration site stores account, order and reservation information in your own browser using local storage; it is not transmitted to a server.',
         ],
       },
       {
@@ -125,7 +125,7 @@ export const policies: PolicyDocument[] = [
         title: 'Your rights',
         paragraphs: [
           'You have the right to access the information we hold about you, to correct it, to ask us to delete it, to restrict how it is used, and to receive a copy in a portable format. You also have the right to object to direct marketing at any time.',
-          'To exercise any of these rights, write to privacy@vespera.dk. We will respond within thirty days. If you are not satisfied, you can complain to Datatilsynet, the Danish Data Protection Agency.',
+          'To exercise any of these rights, write to privacy@vespera.pk. We will respond within thirty days. If you are not satisfied, you can complain to the relevant Pakistani data protection authority.',
         ],
       },
       {
@@ -149,7 +149,7 @@ export const policies: PolicyDocument[] = [
         id: 'reservations',
         title: 'Reservations',
         paragraphs: [
-          'Reservations are confirmed by email. We hold tables for fifteen minutes; after that we may release them. Tables of one to four can be cancelled without charge up to 48 hours before the booking. Within 48 hours, a cancellation fee of 350 DKK per guest may apply.',
+          'Reservations are confirmed by email. We hold tables for fifteen minutes; after that we may release them. Tables of one to four can be cancelled without charge up to 48 hours before the booking. Within 48 hours, a cancellation fee of Rs 2,500 per guest may apply.',
           'For tables of five or more, we ask for seven days notice and a card to confirm the booking. The card is not charged unless the booking is cancelled inside the window.',
         ],
       },
@@ -157,7 +157,7 @@ export const policies: PolicyDocument[] = [
         id: 'menus',
         title: 'Menus & prices',
         paragraphs: [
-          'Our menus change with the season. The menu shown online is the current menu; dishes may vary slightly depending on what arrives from our growers. Prices include Danish VAT and are shown in DKK. A discretionary service charge of 5% is added to tables of six or more across all locations.',
+          'Our menus change with the season. The menu shown online is the current menu; dishes may vary slightly depending on what arrives from our growers. Prices include Pakistani sales tax and are shown in Rs. A discretionary service charge of 5% is added to tables of six or more across all locations.',
         ],
       },
       {
@@ -199,14 +199,14 @@ export const policies: PolicyDocument[] = [
         id: 'liability',
         title: 'Liability',
         paragraphs: [
-          'We are responsible for loss or damage caused by our negligence, but not for indirect or consequential loss. Nothing in these terms limits liability that cannot be limited by law. Danish law applies, and disputes may be brought before the courts of Copenhagen.',
+          'We are responsible for loss or damage caused by our negligence, but not for indirect or consequential loss. Nothing in these terms limits liability that cannot be limited by law. Pakistani law applies, and disputes may be brought before the courts of Lahore.',
         ],
       },
       {
         id: 'contact',
         title: 'Contact',
         paragraphs: [
-          'Vespera ApS · Havnegade 41, 1058 København K · CVR 38 12 44 90 · hello@vespera.dk · +45 33 12 41 00.',
+          'Vespera Restaurants (Pvt.) Ltd. · 12-C, MM Alam Road, Gulberg III, Lahore 54660 · NTN 3812449-0 · hello@vespera.pk · +92 42 3577 1234.',
         ],
       },
     ],

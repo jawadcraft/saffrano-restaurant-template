@@ -29,7 +29,7 @@ function makeIcs(reservation: Reservation, city: string, address: string): strin
     'VERSION:2.0',
     'PRODID:-//Vespera//Reservation//EN',
     'BEGIN:VEVENT',
-    `UID:${reservation.id}@vespera.dk`,
+    `UID:${reservation.id}@vespera.pk`,
     `DTSTAMP:${fmt(new Date())}`,
     `DTSTART:${fmt(start)}`,
     `DTEND:${fmt(end)}`,
@@ -44,7 +44,7 @@ function makeIcs(reservation: Reservation, city: string, address: string): strin
 export default function ReservationsPage() {
   usePageMeta(
     'Reserve a table',
-    'Reserve a table at Vespera Copenhagen, Aarhus or Stockholm. Check live availability, choose your guests and book in under a minute.',
+    'Reserve a table at Vespera Lahore, Karachi or Islamabad. Check live availability, choose your guests and book in under a minute.',
     { image: '/images/dining-window-1100.webp' },
   )
   const [params] = useSearchParams()
@@ -93,7 +93,7 @@ export default function ReservationsPage() {
     if (!isValidDateKey(date)) next.date = 'Choose a date for your evening.'
     else if (isPastDate(new Date(`${date}T12:00:00`))) next.date = 'Please choose a date in the future.'
     else if (date > latestDateKey) next.date = 'Tables open sixty days ahead. Please choose an earlier date.'
-    else if (isClosedDay(date)) next.date = 'We are closed on Sundays and Mondays.'
+    else if (isClosedDay(date)) next.date = 'We are closed on Mondays.'
     if (!time) next.time = 'Choose a time.'
     setErrors(next)
     return Object.keys(next).length === 0
@@ -160,12 +160,12 @@ export default function ReservationsPage() {
             <em className="text-gold">held.</em>
           </>
         }
-        intro="Fourteen tables in Copenhagen, forty-six by the river in Aarhus, thirty-eight in Stockholm. Choose a room and a date; the rest is our pleasure."
+        intro="Fourteen tables in Lahore, forty-six by the sea in Karachi, thirty-eight in Islamabad. Choose a room and a date; the rest is our pleasure."
         image="dining-window"
         imageAlt="A table set by the window at Vespera"
         imageAspect="aspect-[4/5]"
         meta={[
-          { label: 'Dinner', value: 'Tuesday – Saturday, from 17:30' },
+          { label: 'Dinner', value: 'Tuesday – Sunday, from 18:30' },
           { label: 'Menus', value: '7 or 11 courses' },
           { label: 'Bookings', value: '60 days ahead' },
         ]}
@@ -392,7 +392,7 @@ export default function ReservationsPage() {
                       optional
                       value={details.notes}
                       onChange={(event) => setDetails((current) => ({ ...current, notes: event.target.value }))}
-                      placeholder="A quiet table, a birthday, a wheelchair, a favourite wine."
+                      placeholder="A quiet table, a birthday, a wheelchair, a favourite drink."
                       className="sm:col-span-2"
                       rows={3}
                     />
@@ -436,7 +436,7 @@ export default function ReservationsPage() {
                   </div>
                   <h2 className="display mt-5 text-[clamp(2.6rem,4.6vw,4.2rem)]">We will see you soon.</h2>
                   <p className="mt-4 max-w-lg text-[13px] leading-[1.9] text-ink-muted">
-                    A confirmation has been saved to this device. If you need to change anything, call us on +45 33 12
+                    A confirmation has been saved to this device. If you need to change anything, call us on +92 33 12
                     41 00 or quote your reservation number.
                   </p>
 
@@ -513,7 +513,7 @@ export default function ReservationsPage() {
                   <ul className="mt-3 space-y-2 text-[10px] leading-relaxed text-ink-muted">
                     <li>Tables are held for fifteen minutes.</li>
                     <li>Allow three hours for the Solstice menu.</li>
-                    <li>Cancellations within 48 hours may be charged 350 kr. per guest.</li>
+                    <li>Cancellations within 48 hours may be charged Rs 2,500 per guest.</li>
                     <li>Please tell us about allergies at least 48 hours ahead.</li>
                   </ul>
                 </div>

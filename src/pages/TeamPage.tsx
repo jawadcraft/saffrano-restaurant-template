@@ -12,14 +12,14 @@ const day = [
   { time: '10:00', title: 'Prep, in silence', text: 'The kitchen works without music until noon. Stocks are skimmed, vegetables are turned, the menu is written on the pass.' },
   { time: '15:00', title: 'Family meal', text: 'Everyone sits down together. The food is whatever the menu did not use. It is often the best meal of the day.' },
   { time: '16:30', title: 'Tasting the menu', text: 'The kitchen tastes every course, together. Adjustments are made. Service starts in an hour.' },
-  { time: '17:30', title: 'Service', text: 'The doors open. The dining room fills. For the next five hours, the only thing that matters is the next plate.' },
+  { time: '18:30', title: 'Service', text: 'The doors open. The dining room fills. For the next five hours, the only thing that matters is the next plate.' },
   { time: '23:30', title: 'Banking the fire', text: 'The coals are pushed to one side and left to die slowly. Someone checks the starter. Someone locks the door.' },
 ]
 
 export default function TeamPage() {
   usePageMeta(
     'Chef & culinary team',
-    'Meet the people behind Vespera: chef-patron Elias Vestergaard, sommelier Ingrid Løw and the kitchen and floor teams across Copenhagen, Aarhus and Stockholm.',
+    'Meet the people behind Vespera: chef-patron Elias Khan, beverage director Zainab Raza and the kitchen and floor teams across Lahore, Karachi and Islamabad.',
     { image: '/images/chef-elias-1100.webp' },
   )
   const chef = team[0]
@@ -38,12 +38,12 @@ export default function TeamPage() {
         }
         intro="Eleven in the kitchen, nineteen on the floor, three rooms. The restaurant is not the dining room or the menu — it is the people who choose to do this work, night after night."
         image="chef-elias"
-        imageAlt="Chef Elias Vestergaard in the kitchen"
+        imageAlt="Chef Elias Khan in the kitchen"
         tone="ivory"
         imageAspect="aspect-[4/5]"
         meta={[
           { label: 'Kitchen', value: '11 chefs' },
-          { label: 'Floor', value: '19 hosts & sommeliers' },
+          { label: 'Floor', value: '19 hosts & beverage hosts' },
           { label: 'Family meal', value: '15:00, daily' },
         ]}
       />
@@ -71,7 +71,7 @@ export default function TeamPage() {
                 <div className="mt-8 grid grid-cols-2 gap-6 border-t border-ink/12 pt-6 sm:grid-cols-3">
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.18em] text-ink-muted">Trained</p>
-                    <p className="mt-1 text-[12px]">Copenhagen · Burgundy</p>
+                    <p className="mt-1 text-[12px]">Lahore · Burgundy</p>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.18em] text-ink-muted">At Vespera</p>
@@ -188,15 +188,15 @@ export default function TeamPage() {
             <div className="lg:col-span-6 lg:col-start-7">
               <Reveal delay={0.05}>
                 <p className="text-[13px] leading-[1.9] text-ink-muted">
-                  We are always interested in meeting cooks, sommeliers and hosts who care about this kind of work.
+                  We are always interested in meeting cooks, beverage directors and hosts who care about this kind of work.
                   Experience matters less than curiosity, stamina and a good hand. Write to us with a short note
                   about yourself and a dish you love.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-4">
-                  <Button href="mailto:work@vespera.dk" variant="solid">
-                    work@vespera.dk
+                  <Button href="mailto:work@vespera.pk" variant="solid">
+                    work@vespera.pk
                   </Button>
-                  <a href="mailto:work@vespera.dk" className="link-quiet self-center">
+                  <a href="mailto:work@vespera.pk" className="link-quiet self-center">
                     Open positions <ArrowUpRight size={13} strokeWidth={1.2} />
                   </a>
                 </div>

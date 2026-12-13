@@ -1,6 +1,6 @@
 import type { Article } from '../types'
 
-export const journalCategories = ['All', 'Craft', 'Pantry', 'Design', 'Wine', 'Season'] as const
+export const journalCategories = ['All', 'Craft', 'Pantry', 'Design', 'Pairing', 'Season'] as const
 
 export const articles: Article[] = [
   {
@@ -11,12 +11,12 @@ export const articles: Article[] = [
     readTime: '6 min read',
     excerpt: 'Hilda is our sourdough starter. She is ten years old, has outlived two kitchens, and is fed twice a day. This is what she has taught us about time.',
     image: 'bread',
-    author: 'Maja Skov',
-    authorRole: 'Head chef, Aarhus',
+    author: 'Zara Khan',
+    authorRole: 'Head chef, Karachi',
     content: [
       {
         type: 'paragraph',
-        text: 'There is a plastic tub in the corner of the Aarhus kitchen with a name on it. Hilda. She is ten years old, the colour of wet sand, and smells faintly of apples and vinegar. Twice a day someone feeds her. If we forget, the whole room knows by the morning.',
+        text: 'There is a plastic tub in the corner of the Karachi kitchen with a name on it. Hilda. She is ten years old, the colour of wet sand, and smells faintly of apples and vinegar. Twice a day someone feeds her. If we forget, the whole room knows by the morning.',
       },
       {
         type: 'paragraph',
@@ -25,12 +25,12 @@ export const articles: Article[] = [
       { type: 'heading', text: 'Twenty-eight hours' },
       {
         type: 'paragraph',
-        text: 'Our loaf begins two mornings before it is served. The flour is a heritage wheat from a farm outside Roskilde, milled a few days before it reaches us. We add rye for depth, water, salt, and a spoon of Hilda. Then we wait.',
+        text: 'Our loaf begins two mornings before it is served. The flour is a heritage wheat from a farm outside Swat, milled a few days before it reaches us. We add rye for depth, water, salt, and a spoon of Hilda. Then we wait.',
       },
       {
         type: 'quote',
         text: 'You cannot hurry a loaf. You can only give it the right conditions, then get out of the way.',
-        attribution: 'Maja Skov',
+        attribution: 'Zara Khan',
       },
       {
         type: 'paragraph',
@@ -39,7 +39,7 @@ export const articles: Article[] = [
       { type: 'image', image: 'kitchen-plating', caption: 'The pass at four, before service.' },
       {
         type: 'paragraph',
-        text: 'We serve the bread with butter churned that morning and salt smoked over oak. It is the simplest thing on the menu, and the one we spend the most time on. A guest once asked whether it was worth it. Maja said, without looking up, that it was the only honest answer we could give to the question of why we are here.',
+        text: 'We serve the bread with butter churned that morning and salt smoked over oak. It is the simplest thing on the menu, and the one we spend the most time on. A guest once asked whether it was worth it. Zara said, without looking up, that it was the only honest answer we could give to the question of why we are here.',
       },
       { type: 'heading', text: 'What Hilda knows' },
       {
@@ -67,9 +67,9 @@ export const articles: Article[] = [
     category: 'Craft',
     date: '2026-10-02',
     readTime: '5 min read',
-    excerpt: 'The ember oven in Copenhagen has been burning, in one form or another, since 2016. Elias on why fire is a method and a mood.',
+    excerpt: 'The ember oven in Lahore has been burning, in one form or another, since 2016. Elias on why fire is a method and a mood.',
     image: 'hero-fire',
-    author: 'Elias Vestergaard',
+    author: 'Elias Khan',
     authorRole: 'Chef & co-founder',
     content: [
       {
@@ -83,7 +83,7 @@ export const articles: Article[] = [
       {
         type: 'quote',
         text: 'Fire does not make food taste of smoke. It makes food taste of itself.',
-        attribution: 'Elias Vestergaard',
+        attribution: 'Elias Khan',
       },
       {
         type: 'image',
@@ -101,7 +101,7 @@ export const articles: Article[] = [
       },
       {
         type: 'paragraph',
-        text: 'I like that continuity. It reminds me that we are not starting from nothing each day. We are tending something. That is true of the fire, the starter, the cellar, and the people who work here.',
+        text: 'I like that continuity. It reminds me that we are not starting from nothing each day. We are tending something. That is true of the fire, the starter, the pantry, and the people who work here.',
       },
     ],
   },
@@ -111,14 +111,14 @@ export const articles: Article[] = [
     category: 'Season',
     date: '2026-09-14',
     readTime: '4 min read',
-    excerpt: 'The best things we serve in winter are barely cooked. Ingrid on the cold pantry, and what the sea gives us when it is at its quietest.',
+    excerpt: 'The best things we serve in winter are barely cooked. Zainab on the cold pantry, and what the sea gives us when it is at its quietest.',
     image: 'oyster-table',
-    author: 'Ingrid Løw',
-    authorRole: 'Sommelier & co-founder',
+    author: 'Zainab Løw',
+    authorRole: 'Beverage director & co-founder',
     content: [
       {
         type: 'paragraph',
-        text: 'In winter, the kitchen gets quieter. The cold pantry fills up: oysters from the Limfjord, scallops from the west coast, trout roe, seaweed, sea buckthorn in the freezer. The plates get simpler. A little acid, a little salt, a little fat. The sea does most of the work.',
+        text: 'In winter, the kitchen gets quieter. The cold pantry fills up: oysters from the Indus delta, scallops from the west coast, trout roe, seaweed, sea buckthorn in the freezer. The plates get simpler. A little acid, a little salt, a little fat. The sea does most of the work.',
       },
       {
         type: 'paragraph',
@@ -126,26 +126,26 @@ export const articles: Article[] = [
       },
       {
         type: 'quote',
-        text: 'Cold water makes a sweet oyster. It is one of the few mercies of a Danish winter.',
-        attribution: 'Ingrid Løw',
+        text: 'Cold water makes a sweet oyster. It is one of the few mercies of a Pakistani winter.',
+        attribution: 'Zainab Løw',
       },
       {
         type: 'image',
         image: 'oyster-hand',
-        caption: 'An oyster from the Limfjord, opened to order.',
+        caption: 'An oyster from the Indus delta, opened to order.',
       },
       {
         type: 'paragraph',
-        text: 'The pairing for the oyster is usually something austere: a Chablis, a Champagne with no dosage, or a young Riesling from the Mosel. The wine should not compete. It should make the oyster taste more like itself. That is the whole trick.',
+        text: 'The pairing for the oyster is usually something austere: a chilled white tea, a dry sea buckthorn sherbet, or a young apricot drink from Hunza. The drink should not compete. It should make the oyster taste more like itself. That is the whole trick.',
       },
       { type: 'heading', text: 'What to drink with the cold pantry' },
       {
         type: 'list',
         items: [
-          'Champagne, blanc de blancs, with a little age.',
-          'Chablis from the left bank, if you can find it.',
-          'Riesling, dry, from the Mosel or Alsace.',
-          'If you prefer red: a very light Poulsard, served cold.',
+          'White tea, first flush, served cold.',
+          'Sea buckthorn sherbet, dry and sharp.',
+          'Apricot kernel cooler from Hunza.',
+          'If you prefer something warm: green cardamom tea.',
         ],
       },
       {
@@ -160,9 +160,9 @@ export const articles: Article[] = [
     category: 'Design',
     date: '2026-08-21',
     readTime: '7 min read',
-    excerpt: 'How we turned a 19th-century grain warehouse into a dining room that feels like an evening, with help from Studio Kyst.',
+    excerpt: 'How we turned a 19th-century grain warehouse into a dining room that feels like an evening, with help from Studio Ravi.',
     image: 'dining-sunlit',
-    author: 'Studio Kyst',
+    author: 'Studio Ravi',
     authorRole: 'Interior architects',
     content: [
       {
@@ -181,7 +181,7 @@ export const articles: Article[] = [
       {
         type: 'quote',
         text: 'A dining room is not designed to be looked at. It is designed to be sat in.',
-        attribution: 'Studio Kyst',
+        attribution: 'Studio Ravi',
       },
       {
         type: 'image',
@@ -204,42 +204,42 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: 'what-the-cellar-keeps',
-    title: 'What the cellar keeps',
-    category: 'Wine',
+    slug: 'what-the-pantry-keeps',
+    title: 'What the pantry keeps',
+    category: 'Pairing',
     date: '2026-07-09',
     readTime: '5 min read',
-    excerpt: 'Four thousand bottles, a stone cellar under Havnegade, and a list built on relationships rather than points.',
+    excerpt: 'Four hundred jars, a stone vault under MM Alam Road, and a pairing list built on relationships rather than labels.',
     image: 'wine-pour',
-    author: 'Ingrid Løw',
-    authorRole: 'Sommelier & co-founder',
+    author: 'Zainab Raza',
+    authorRole: 'Beverage director & co-founder',
     content: [
       {
         type: 'paragraph',
-        text: 'The cellar under Havnegade was used to store grain. It is cool, damp in one corner, and completely silent at night. It holds just over four thousand bottles. I know roughly where every one of them is, which is either impressive or slightly worrying.',
+        text: 'The vault under MM Alam Road was used to store grain. It is cool, damp in one corner, and completely silent at night. It holds just over four hundred jars: spice blends, dried fruit, teas, sherbet bases and preserves. I know roughly where every one of them is, which is either impressive or slightly worrying.',
       },
       {
         type: 'paragraph',
-        text: 'We buy from growers we have visited, usually in small quantities. There are producers on our list who make fewer than two thousand bottles a year. If we like a wine, we take what we can and put it away. The list changes slowly. Some bottles are held for five years before they are ready to serve.',
+        text: 'We buy from growers we have visited, usually in small quantities. There are producers on our list who make fewer than two hundred jars a year. If we like a blend, we take what we can and put it away. The list changes slowly. Some jars are held for five years before they are ready to serve.',
       },
       {
         type: 'quote',
         text: 'We are not collecting labels. We are collecting evenings we have not had yet.',
-        attribution: 'Ingrid Løw',
+        attribution: 'Zainab Raza',
       },
       {
         type: 'image',
         image: 'wine-glasses',
-        caption: 'Two glasses from the pairing, before service.',
+        caption: 'Two glasses from the house pairing, before service.',
       },
       {
         type: 'paragraph',
-        text: 'The pairing menu is written by hand for each season. It is not a wine list in the traditional sense: there are no scores, no famous names on the cover. The point is to make the food taste more like itself. Sometimes that means a grand cru. Sometimes it means a cider from Normandy, or a sake from a small brewery in Niigata.',
+        text: 'The pairing menu is written by hand for each season. It is not a pairing list in the traditional sense: there are no scores, no famous names on the cover. The point is to make the food taste more like itself. Sometimes that means a single-estate tea from Hunza. Sometimes it means a sherbet from Multan, or a coffee from the hills above Abbottabad.',
       },
       { type: 'heading', text: 'How to choose' },
       {
         type: 'paragraph',
-        text: 'If you are unsure, tell us what you usually drink and how you want the evening to feel. That is more useful than a grape. We will find something. The cellar is there to be opened, not admired.',
+        text: 'If you are unsure, tell us what you usually enjoy and how you want the evening to feel. That is more useful than a grape or a region. We will find something. The pantry is there to be opened, not admired.',
       },
     ],
   },
@@ -251,7 +251,7 @@ export const articles: Article[] = [
     readTime: '4 min read',
     excerpt: 'A morning on the west coast with the foragers who supply our kitchen, and a recipe for what to do with the last of the winter fruit.',
     image: 'oyster-hand',
-    author: 'Elias Vestergaard',
+    author: 'Elias Khan',
     authorRole: 'Chef & co-founder',
     content: [
       {
@@ -265,7 +265,7 @@ export const articles: Article[] = [
       {
         type: 'quote',
         text: 'A season is not a marketing idea. It is a countdown. You cook against the clock.',
-        attribution: 'Elias Vestergaard',
+        attribution: 'Elias Khan',
       },
       {
         type: 'image',

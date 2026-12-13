@@ -161,7 +161,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       if (subtotal < found.minSubtotal) {
         return {
           ok: false,
-          message: `This code needs a subtotal of ${new Intl.NumberFormat('da-DK').format(found.minSubtotal)} kr.`,
+          message: `This code needs a subtotal of Rs ${new Intl.NumberFormat('en-PK').format(found.minSubtotal)}`,
         }
       }
       setCoupon(found)

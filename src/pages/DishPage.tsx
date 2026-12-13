@@ -53,7 +53,7 @@ export default function DishPage() {
             '@type': 'MenuItem',
             name: dish.name,
             description: dish.description,
-            offers: { '@type': 'Offer', price: dish.price, priceCurrency: 'DKK' },
+            offers: { '@type': 'Offer', price: dish.price, priceCurrency: 'PKR' },
             suitableForDiet: dish.dietary.includes('vegetarian') ? 'https://schema.org/VegetarianDiet' : undefined,
           }),
         }}
@@ -168,7 +168,7 @@ export default function DishPage() {
                   </p>
                 </div>
                 <div className="bg-cream p-5">
-                  <h2 className="eyebrow text-olive">Ingrid suggests</h2>
+                  <h2 className="eyebrow text-olive">Zainab suggests</h2>
                   <p className="mt-2 font-display text-[1.2rem] leading-tight">{dish.pairing.name}</p>
                   <p className="mt-1 text-[10px] uppercase tracking-[0.12em] text-ink-muted">{dish.pairing.producer}</p>
                   <p className="mt-2 text-[11px] italic leading-relaxed text-ink-muted">{dish.pairing.notes}</p>
@@ -179,7 +179,7 @@ export default function DishPage() {
               <div className="mt-8 border-l border-gold/50 pl-5">
                 <p className="eyebrow text-gold">From the chef</p>
                 <p className="mt-2 font-display text-[1.25rem] italic leading-snug text-ink/70">“{dish.chefNote}”</p>
-                <p className="mt-3 text-[10px] uppercase tracking-[0.16em] text-ink-muted">Elias Vestergaard</p>
+                <p className="mt-3 text-[10px] uppercase tracking-[0.16em] text-ink-muted">Elias Khan</p>
               </div>
 
               <div className="mt-8 border-t border-ink/12 pt-7">

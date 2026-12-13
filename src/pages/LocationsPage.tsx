@@ -12,7 +12,7 @@ import { Eyebrow, SectionNumber, StarMark } from '../components/ui/Eyebrow'
 export default function LocationsPage() {
   usePageMeta(
     'Our locations',
-    'Visit Vespera in Copenhagen, Aarhus and Stockholm. Addresses, opening hours, transport and table reservations for each room.',
+    'Visit Vespera in Lahore, Karachi and Islamabad. Addresses, opening hours, transport and table reservations for each room.',
     { image: '/images/dining-grand-1100.webp' },
   )
 
@@ -27,15 +27,15 @@ export default function LocationsPage() {
             one <em className="text-gold">fire.</em>
           </>
         }
-        intro="Copenhagen on the harbour, Aarhus by the river, Stockholm in the low light of Södermalm. The menus change with the room; the welcome does not."
+        intro="Lahore beside the Ravi, Karachi by the sea, Islamabad in the low light of F-7. The menus change with the room; the welcome does not."
         image="dining-grand"
-        imageAlt="The dining room at Vespera Copenhagen"
+        imageAlt="The dining room at Vespera Lahore"
         imageAspect="aspect-[5/4]"
         layout="editorial"
         meta={[
-          { label: 'Copenhagen', value: 'Havnegade 41 · 34 seats' },
-          { label: 'Aarhus', value: 'Åboulevarden 19 · 46 seats' },
-          { label: 'Stockholm', value: 'Hornsgatan 28 · 38 seats' },
+          { label: 'Lahore', value: '12-C, MM Alam Road · 34 seats' },
+          { label: 'Karachi', value: 'Dolmen Mall Clifton · 46 seats' },
+          { label: 'Islamabad', value: 'F-7 Markaz · 38 seats' },
         ]}
       />
 
@@ -125,9 +125,9 @@ export default function LocationsPage() {
             <div className="md:col-span-2">
               <div className="grid gap-5 sm:grid-cols-3">
                 {[
-                  { route: 'Copenhagen → Aarhus', time: '3 h 05', mode: 'Train, hourly' },
-                  { route: 'Copenhagen → Stockholm', time: '5 h 15', mode: 'Direct train' },
-                  { route: 'Aarhus → Stockholm', time: '6 h 40', mode: 'Train, one change' },
+                  { route: 'Lahore → Karachi', time: '3 h 05', mode: 'Train, hourly' },
+                  { route: 'Lahore → Islamabad', time: '5 h 15', mode: 'Direct train' },
+                  { route: 'Karachi → Islamabad', time: '6 h 40', mode: 'Train, one change' },
                 ].map((item) => (
                   <div key={item.route}>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ivory/60">{item.route}</p>

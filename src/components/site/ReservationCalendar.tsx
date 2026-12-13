@@ -149,7 +149,7 @@ export function ReservationCalendar({
           <span className="h-2.5 w-2.5 border border-ink/25" aria-hidden="true" /> Available
         </span>
         <span className="flex items-center gap-2">
-          <span className="h-2.5 w-2.5 bg-ink/5" aria-hidden="true" /> Closed Sunday &amp; Monday
+          <span className="h-2.5 w-2.5 bg-ink/5" aria-hidden="true" /> Closed Monday
         </span>
       </div>
     </div>

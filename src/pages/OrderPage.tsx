@@ -18,7 +18,7 @@ const categories: { id: Filter; label: string }[] = [
   { id: 'dish', label: 'From the kitchen' },
   { id: 'pantry', label: 'Pantry' },
   { id: 'tableware', label: 'Tableware' },
-  { id: 'cellar', label: 'Cellar' },
+  { id: 'cellar', label: 'House drinks' },
   { id: 'gifts', label: 'Gifts' },
 ]
 
@@ -31,7 +31,7 @@ const steps = [
 export default function OrderPage() {
   usePageMeta(
     'Order online',
-    'Order sourdough, house provisions and dishes from Vespera’s kitchen for collection or delivery in Copenhagen, Aarhus and Stockholm.',
+    'Order sourdough, house provisions and dishes from Vespera’s kitchen for collection or delivery in Lahore, Karachi and Islamabad.',
     { image: '/images/oil-1100.webp' },
   )
   const [filter, setFilter] = useState<Filter>('all')
@@ -77,13 +77,13 @@ export default function OrderPage() {
             <em className="text-gold">brought home.</em>
           </>
         }
-        intro="Sourdough baked at dawn, butter churned by hand, dishes from the winter kitchen. Collect from one of our rooms or have it delivered to your door."
+        intro="Naan baked at dawn, butter churned by hand, dishes from the winter kitchen. Collect from one of our rooms or have it delivered to your door."
         image="oil"
         imageAlt="Cold-pressed rapeseed oil, one of the Vespera pantry provisions"
         imageAspect="aspect-[4/5]"
         meta={[
-          { label: 'Collection', value: 'Copenhagen · Aarhus · Stockholm' },
-          { label: 'Delivery', value: '45 kr. · free over 750' },
+          { label: 'Collection', value: 'Lahore · Karachi · Islamabad' },
+          { label: 'Delivery', value: 'Rs 250 · free over Rs 7,500' },
           { label: 'Next dispatch', value: 'Tomorrow, 12:00' },
         ]}
       />
@@ -185,7 +185,7 @@ export default function OrderPage() {
             <div className="mt-16 flex flex-col items-start justify-between gap-5 border-t border-ink/12 pt-6 sm:flex-row sm:items-center">
               <p className="max-w-md text-[10px] leading-relaxed text-ink-muted">
                 All orders are packed by the kitchen. Fresh bread is baked on the day of collection. Delivery is
-                available Tuesday to Saturday within 10 km of each restaurant.
+                available Tuesday to Sunday within 10 km of each restaurant.
               </p>
               <div className="flex flex-wrap items-center gap-5 text-[9px] uppercase tracking-[0.16em] text-ink-muted">
                 <Link to="/delivery-returns" className="link-line hover:text-ink">Delivery &amp; returns</Link>

@@ -83,7 +83,7 @@ export default function WishlistPage() {
           <aside className="lg:col-span-3 lg:col-start-10">
             <div className="sticky top-28">
               <div className="relative">
-                <Img name="dish-sea-buckthorn" alt="Sea buckthorn tart from the winter menu" className="mx-auto aspect-[3/4] w-full max-w-[420px] lg:max-w-none" sizes="(max-width: 1024px) 100vw, 24vw" />
+                <Img name="dish-sea-buckthorn" alt="Apricot and saffron tart from the winter menu" className="mx-auto aspect-[3/4] w-full max-w-[420px] lg:max-w-none" sizes="(max-width: 1024px) 100vw, 24vw" />
                 <div className="absolute -bottom-4 -left-4 flex h-20 w-20 flex-col items-center justify-center rounded-full border border-gold/40 bg-ivory">
                   <span className="font-display text-2xl">{items.length}</span>
                   <span className="text-[7px] uppercase tracking-[0.16em] text-ink-muted">saved</span>

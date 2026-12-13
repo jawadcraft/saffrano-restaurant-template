@@ -92,9 +92,9 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
                   className="lg:col-span-5 lg:pl-10"
                 >
                   <div className="relative mb-10 hidden aspect-[4/3] overflow-hidden lg:block">
-                    <Img name="dining-sunlit" alt="The dining room at Vespera Copenhagen" className="h-full w-full" sizes="40vw" />
+                    <Img name="dining-sunlit" alt="The dining room at Vespera Lahore" className="h-full w-full" sizes="40vw" />
                     <div className="absolute bottom-4 left-4 bg-ink/80 px-3 py-2 text-[9px] uppercase tracking-[0.2em] text-ivory/80">
-                      The dining room · Havnegade
+                      The dining room · MM Alam Road
                     </div>
                   </div>
 
@@ -118,17 +118,17 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
                   <div className="grid grid-cols-2 gap-6 border-t border-ivory/10 pt-6 text-[11px] leading-relaxed text-ivory/65">
                     <div>
                       <p className="mb-2 text-[9px] uppercase tracking-[0.2em] text-ivory/60">Visit</p>
-                      Havnegade 41
+                      12-C, MM Alam Road
                       <br />
-                      1058 København K
+                      Gulberg III, Lahore 54660
                     </div>
                     <div>
                       <p className="mb-2 text-[9px] uppercase tracking-[0.2em] text-ivory/60">Speak to us</p>
-                      <a href="tel:+4533124100" className="block transition-colors hover:text-ivory">
-                        +45 33 12 41 00
+                      <a href="tel:+9233124100" className="block transition-colors hover:text-ivory">
+                        +92 42 3577 1234
                       </a>
-                      <a href="mailto:hello@vespera.dk" className="block transition-colors hover:text-ivory">
-                        hello@vespera.dk
+                      <a href="mailto:hello@vespera.pk" className="block transition-colors hover:text-ivory">
+                        hello@vespera.pk
                       </a>
                     </div>
                   </div>
@@ -137,7 +137,7 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
             </div>
 
             <div className="mt-16 flex flex-col gap-4 border-t border-ivory/10 pt-6 text-[9px] uppercase tracking-[0.2em] text-ivory/60 sm:flex-row sm:items-center sm:justify-between">
-              <span>Copenhagen · Aarhus · Stockholm</span>
+              <span>Lahore · Karachi · Islamabad</span>
               <div className="flex items-center gap-6">
                 <Link to="/wishlist" className="transition-colors hover:text-ivory">
                   Saved

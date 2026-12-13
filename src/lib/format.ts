@@ -1,11 +1,10 @@
 export function formatPrice(amount: number): string {
   const hasFraction = Math.round(amount) !== amount
-  return new Intl.NumberFormat('da-DK', {
-    style: 'currency',
-    currency: 'DKK',
+  const value = new Intl.NumberFormat('en-PK', {
     minimumFractionDigits: hasFraction ? 2 : 0,
     maximumFractionDigits: hasFraction ? 2 : 0,
   }).format(amount)
+  return `Rs ${value}`
 }
 
 export function formatDate(date: string | Date, opts?: Intl.DateTimeFormatOptions): string {

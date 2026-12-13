@@ -5,13 +5,13 @@ export const faqs: Faq[] = [
     category: 'Reservations',
     question: 'How far in advance can I book?',
     answer:
-      'Tables open exactly sixty days ahead at 09:00 Copenhagen time. Weekend evenings in December and February are usually the first to go. For parties of five or more, please write to us directly so we can plan the table properly.',
+      'Tables open exactly sixty days ahead at 09:00 Lahore time. Weekend evenings in December and February are usually the first to go. For parties of five or more, please write to us directly so we can plan the table properly.',
   },
   {
     category: 'Reservations',
     question: 'What is your cancellation policy?',
     answer:
-      'We ask for forty-eight hours notice for tables of one to four, and seven days for larger parties. Cancellations inside that window may be charged 350 DKK per guest, or the full deposit for private dining. If plans change, call us — we will always try to find a solution.',
+      'We ask for forty-eight hours notice for tables of one to four, and seven days for larger parties. Cancellations inside that window may be charged Rs 2,500 per guest, or the full deposit for private dining. If plans change, call us — we will always try to find a solution.',
   },
   {
     category: 'Reservations',
@@ -41,13 +41,13 @@ export const faqs: Faq[] = [
     category: 'Dining',
     question: 'Can children dine at Vespera?',
     answer:
-      'We welcome guests over twelve for dinner. Younger children are welcome at lunch in Aarhus, where we offer a shorter menu. The intimacy of the Copenhagen room makes it less suited to small children in the evening.',
+      'We welcome guests over twelve for dinner. Younger children are welcome at lunch in Karachi, where we offer a shorter menu. The intimacy of the Lahore room makes it less suited to small children in the evening.',
   },
   {
     category: 'Orders & Delivery',
     question: 'Where do you deliver?',
     answer:
-      'We deliver pantry orders within Copenhagen (10 km), Aarhus (8 km) and central Stockholm. Delivery is 45 DKK, free over 750 DKK. Orders placed before 14:00 can be delivered the same day; otherwise the next working day.',
+      'We deliver pantry orders within Lahore (10 km), Karachi (8 km) and central Islamabad. Delivery is Rs 250, free over Rs 7,500. Orders placed before 14:00 can be delivered the same day; otherwise the next working day.',
   },
   {
     category: 'Orders & Delivery',
@@ -65,25 +65,25 @@ export const faqs: Faq[] = [
     category: 'Orders & Delivery',
     question: 'Do you offer gift boxes?',
     answer:
-      'Yes. The Vespera Table gift box includes five house provisions and a cellar bottle, wrapped in linen with a handwritten card. We can deliver directly to the recipient with no price information included.',
+      'Yes. The Vespera Table gift box includes five house provisions and a bottle of house sherbet, wrapped in linen with a handwritten card. We can deliver directly to the recipient with no price information included.',
   },
   {
     category: 'Private Dining',
     question: 'What private rooms do you have?',
     answer:
-      'Copenhagen has The Cellar (up to 10 guests) and The Grain Room (up to 18). Aarhus has a private courtyard and four smaller rooms. Stockholm has The Salon (up to 12) and a chef’s table for six. Full buyouts are possible on selected dates.',
+      'Lahore has The Vault (up to 10 guests) and The Grain Room (up to 18). Karachi has a private courtyard and four smaller rooms. Islamabad has The Salon (up to 12) and a chef’s table for six. Full buyouts are possible on selected dates.',
   },
   {
     category: 'Private Dining',
     question: 'Can you host a wedding or a large event?',
     answer:
-      'We host intimate weddings and celebrations of up to forty guests across our rooms, and full buyouts of up to sixty. Our events team will build a menu and wine plan with you. Please allow at least eight weeks for larger events.',
+      'We host intimate weddings and celebrations of up to forty guests across our rooms, and full buyouts of up to sixty. Our events team will build a menu and beverage plan with you. Please allow at least eight weeks for larger events.',
   },
   {
     category: 'Accessibility',
     question: 'Is the restaurant wheelchair accessible?',
     answer:
-      'Copenhagen and Aarhus have step-free entrances and accessible toilets. The Stockholm dining room is on the ground floor, though the doorway is narrow (78 cm) — please call ahead so we can prepare the entrance. Service dogs are always welcome.',
+      'Lahore and Karachi have step-free entrances and accessible toilets. The Islamabad dining room is on the ground floor, though the doorway is narrow (78 cm) — please call ahead so we can prepare the entrance. Service dogs are always welcome.',
   },
   {
     category: 'Accessibility',
@@ -95,7 +95,7 @@ export const faqs: Faq[] = [
     category: 'Gift Cards',
     question: 'Do you sell gift cards?',
     answer:
-      'Gift cards can be bought in denominations from 500 DKK and are valid for twelve months. They can be used across all three restaurants, or on the online pantry. Order online and we will send a printed card by post.',
+      'Gift cards can be bought in denominations from Rs 5,000 and are valid for twelve months. They can be used across all three restaurants, or on the online pantry. Order online and we will send a printed card by post.',
   },
 ]
 

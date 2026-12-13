@@ -11,12 +11,12 @@ const milestones = [
   {
     year: '2016',
     title: 'A grain warehouse, a single fire',
-    text: 'In November, Elias Vestergaard and Ingrid Løw open a fourteen-table restaurant on Havnegade. The room is a former grain warehouse. The kitchen is a fire and a pass. There is no à la carte and no sign above the door.',
+    text: 'In November, Elias Khan and Zainab Løw open a fourteen-table restaurant on MM Alam Road. The room is a former grain warehouse. The kitchen is a fire and a pass. There is no à la carte and no sign above the door.',
   },
   {
     year: '2018',
-    title: 'The cellar, beneath the room',
-    text: 'We excavate the old grain store beneath the dining room and move the wine there. Ingrid begins buying in small parcels from growers she has visited. The first bottles are laid down for a future list.',
+    title: 'The vault, beneath the room',
+    text: 'We excavate the old grain store beneath the dining room and move the spice pantry there. Zainab begins buying in small parcels from growers she has visited. The first jars are laid down for a future pairing list.',
   },
   {
     year: '2020',
@@ -25,23 +25,23 @@ const milestones = [
   },
   {
     year: '2021',
-    title: 'Two stars',
-    text: 'The Michelin Guide awards Vespera two stars. Elias cooks the same menu that evening. The only change is that the staff meal is served an hour earlier, so everyone can be on the floor when the doors open.',
+    title: 'Two awards',
+    text: 'The Pakistan Fine Dining Guide names Vespera Restaurant of the Year. Elias cooks the same menu that evening. The only change is that the staff meal is served an hour earlier, so everyone can be on the floor when the doors open.',
   },
   {
     year: '2022',
-    title: 'A second room, by the river',
-    text: 'Vespera Aarhus opens in a former printing works on Åboulevarden: a long marble bar, charcoal hearth and a courtyard. Maja Skov, then a commis in Copenhagen, returns home to lead the kitchen.',
+    title: 'A second room, by the sea',
+    text: 'Vespera Karachi opens in a former printing works in Clifton: a long marble bar, charcoal hearth and a courtyard. Zara Khan, then a commis in Lahore, returns home to lead the kitchen.',
   },
   {
     year: '2023',
-    title: 'A Green Star, and the market garden',
-    text: 'We receive a Michelin Green Star. A three-year partnership begins with a market garden outside Roskilde, growing the varieties that do not travel well and the roots that take a winter to sweeten.',
+    title: 'A Green Kitchen, and the market garden',
+    text: 'We receive a Sustainable Kitchen Award. A three-year partnership begins with a market garden outside Swat, growing the varieties that do not travel well and the roots that take a winter to sweeten.',
   },
   {
     year: '2024',
-    title: 'Stockholm, after dark',
-    text: 'Our third room opens on Hornsgatan: dark oak, mirrors, a Champagne cellar and a menu that leans further north. It is the first Vespera with a chef’s table for six, and the first without a harbour.',
+    title: 'Islamabad, after dark',
+    text: 'Our third room opens in F-7 Markaz: dark oak, mirrors, a sparkling pantry and a menu that leans further north. It is the first Vespera with a chef’s table for six, and the first without a river view.',
   },
   {
     year: '2026',
@@ -71,7 +71,7 @@ const values = [
 export default function StoryPage() {
   usePageMeta(
     'Our story',
-    'The story of Vespera: a former grain warehouse on Copenhagen’s harbour, two Michelin stars, three rooms and ten winters of fire-led cooking.',
+    'The story of Vespera: a former grain warehouse in Lahore, two Fine Dining Awards, three rooms and ten winters of fire-led cooking.',
     { image: '/images/dining-sunlit-1100.webp' },
   )
 
@@ -86,14 +86,14 @@ export default function StoryPage() {
             <em className="text-gold">remembers.</em>
           </>
         }
-        intro="Vespera began with a fire, fourteen tables and a view of the harbour. A decade later, the fire is still lit, the tables are still fourteen, and the view has not changed."
+        intro="Vespera began with a fire, fourteen tables and a view of the Ravi. A decade later, the fire is still lit, the tables are still fourteen, and the view has not changed."
         image="dining-sunlit"
         imageAlt="The Vespera dining room in soft daylight"
         imageAspect="aspect-[4/5]"
         meta={[
           { label: 'Founded', value: 'November 2016' },
-          { label: 'Rooms', value: 'Copenhagen · Aarhus · Stockholm' },
-          { label: 'Recognition', value: 'Two stars · Green Star' },
+          { label: 'Rooms', value: 'Lahore · Karachi · Islamabad' },
+          { label: 'Recognition', value: 'Two-time award · Green Kitchen' },
         ]}
       />
 
@@ -107,7 +107,7 @@ export default function StoryPage() {
               </Reveal>
               <Reveal delay={0.1}>
                 <p className="mt-6 text-[13px] leading-[1.95] text-ink-muted">
-                  The building was built in 1834 to store grain for the harbour. By the time we found it, it had been
+                  The building was built in 1834 to store grain for the city. By the time we found it, it had been
                   an office, a print works and a storage room for someone else’s furniture. The windows were
                   painted shut. The floor was carpet. Beneath it, the stone was still there.
                 </p>
@@ -119,7 +119,7 @@ export default function StoryPage() {
               <Reveal delay={0.15}>
                 <div className="mt-8 flex items-center gap-3 border-t border-ink/12 pt-5">
                   <StarMark className="h-3 w-3 text-gold" />
-                  <p className="text-[9px] uppercase tracking-[0.2em] text-ink-muted">Havnegade 41 · 1834</p>
+                  <p className="text-[9px] uppercase tracking-[0.2em] text-ink-muted">12-C, MM Alam Road · 1834</p>
                 </div>
               </Reveal>
             </div>
@@ -150,24 +150,24 @@ export default function StoryPage() {
           <div className="grid items-center gap-12 lg:grid-cols-12">
             <Reveal className="relative mx-auto w-full max-w-[520px] lg:col-span-5 lg:mx-0 lg:max-w-none">
               <Parallax className="aspect-[4/5] w-full" strength={18}>
-                <Img name="chef-elias" alt="Elias Vestergaard, chef and co-founder" className="h-full w-full" sizes="(max-width: 1024px) 100vw, 38vw" />
+                <Img name="chef-elias" alt="Elias Khan, chef and co-founder" className="h-full w-full" sizes="(max-width: 1024px) 100vw, 38vw" />
               </Parallax>
               <div className="absolute -bottom-6 -right-2 hidden w-[42%] border-[6px] border-[#DDE1D4] sm:block">
-                <Img name="wine-glasses" alt="Two glasses from the wine pairing" className="aspect-square w-full" sizes="180px" />
+                <Img name="wine-glasses" alt="Two glasses from the house pairing" className="aspect-square w-full" sizes="180px" />
               </div>
             </Reveal>
             <div className="lg:col-span-6 lg:col-start-7">
               <Reveal>
                 <SectionNumber number="02" label="Two people" />
-                <h2 className="display mt-6 text-[clamp(2.7rem,4.7vw,4.6rem)]">Elias &amp; Ingrid</h2>
+                <h2 className="display mt-6 text-[clamp(2.7rem,4.7vw,4.6rem)]">Elias &amp; Zainab</h2>
                 <p className="mt-6 font-display text-[clamp(1.4rem,2vw,1.8rem)] italic leading-[1.5] text-ink/75">
                   “We wanted a restaurant where the food and the room were not competing. Where the evening was the
                   point.”
                 </p>
                 <div className="mt-6 space-y-4 text-[13px] leading-[1.9] text-ink-muted">
                   <p>
-                    Elias trained in Copenhagen and Burgundy, and came home with a preference for cooking over fire
-                    and ingredients that have had a hard life. Ingrid built the cellar from growers she knows, and
+                    Elias trained in Lahore and Istanbul, and came home with a preference for cooking over fire
+                    and ingredients that have had a hard life. Zainab built the vault from growers she knows, and
                     writes every pairing by hand.
                   </p>
                   <p>
@@ -198,15 +198,15 @@ export default function StoryPage() {
                 <h2 className="display mt-6 text-[clamp(2.8rem,4.8vw,4.6rem)]">
                   Stone walls,
                   <br />
-                  <em className="text-gold">harbour light.</em>
+                  <em className="text-gold">river light.</em>
                 </h2>
                 <p className="mt-6 max-w-md text-[13px] leading-[1.95] text-ivory/65">
-                  We worked with Studio Kyst to bring the room back. No downlights, no black tablecloths, no marble
+                  We worked with Studio Ravi to bring the room back. No downlights, no black tablecloths, no marble
                   that would show every crumb. Oak, wool, stone, and a single pendant low enough to see the filament.
                   The room has aged with us: the oak has darkened, the brass has gone dull.
                 </p>
                 <p className="mt-4 max-w-md text-[13px] leading-[1.95] text-ivory/65">
-                  In 2018 we opened the cellar beneath it. In 2021 we added a small bar for six, where you can eat the
+                  In 2018 we opened the vault beneath it. In 2021 we added a small bar for six, where you can eat the
                   full menu without a reservation if you arrive early enough.
                 </p>
               </Reveal>
@@ -220,7 +220,7 @@ export default function StoryPage() {
                   </div>
                 </div>
                 <p className="mt-4 text-right text-[8px] uppercase tracking-[0.2em] text-ivory/60">
-                  The stair, the salon · Studio Kyst, 2019
+                  The stair, the salon · Studio Ravi, 2019
                 </p>
               </Reveal>
             </div>

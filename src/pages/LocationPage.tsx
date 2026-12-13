@@ -12,19 +12,19 @@ import NotFoundPage from './NotFoundPage'
 
 const neighbourhood: Record<string, { name: string; note: string }[]> = {
   copenhagen: [
-    { name: 'Nyhavn', note: 'A five-minute walk along the water. Go early, before the tour boats.' },
-    { name: 'Designmuseum Danmark', note: 'Danish furniture and craft, ten minutes inland.' },
-    { name: 'The Opera House', note: 'Across the harbour; a beautiful walk after dinner.' },
+    { name: 'Liberty Market', note: 'A five-minute walk from the restaurant. Go early, before the crowds.' },
+    { name: 'Lahore Museum', note: 'Pakistani furniture and craft, ten minutes inland.' },
+    { name: 'Lahore Fort', note: 'A beautiful walk after dinner, along the old city wall.' },
   ],
   aarhus: [
-    { name: 'ARoS', note: 'Your Rainbow Panorama, eight minutes on foot.' },
-    { name: 'The Latin Quarter', note: 'Small streets, old bookshops and good coffee.' },
-    { name: 'Havnebadet', note: 'The harbour bath, for a swim before dinner in summer.' },
+    { name: 'Dolmen Mall', note: 'Eight minutes on foot, with a view of the sea.' },
+    { name: 'Saddar Bazaar', note: 'Small streets, old bookshops and good coffee.' },
+    { name: 'Clifton Beach', note: 'The sea, for a walk before dinner in summer.' },
   ],
   stockholm: [
-    { name: 'Fotografiska', note: 'Photography and a view across the water, twenty minutes away.' },
-    { name: 'Mariaberget', note: 'The best empty streets in Södermalm, just behind us.' },
-    { name: 'Monteliusvägen', note: 'A short walk for the view at dusk. Worth the detour.' },
+    { name: 'Faisal Mosque', note: 'A quiet, extraordinary building, twenty minutes away.' },
+    { name: 'Margalla Hills', note: 'The best empty trails above the city, just behind us.' },
+    { name: 'F-7 Markaz', note: 'A short walk for coffee at dusk. Worth the detour.' },
   ],
 }
 
@@ -62,10 +62,10 @@ export default function LocationPage() {
               streetAddress: location.address,
               postalCode: location.postal.split(' ')[0],
               addressLocality: location.city,
-              addressCountry: location.country === 'Denmark' ? 'DK' : 'SE',
+              addressCountry: 'PK',
             },
             telephone: location.phone,
-            servesCuisine: 'Nordic',
+            servesCuisine: 'Pakistani',
             priceRange: '$$$$',
           }),
         }}
@@ -244,7 +244,7 @@ export default function LocationPage() {
           <div className="mt-10 flex flex-col justify-between gap-5 border-t border-ink/12 pt-6 sm:flex-row sm:items-center">
             <div className="flex items-center gap-4 text-[10px] text-ink-muted">
               <Mail size={13} strokeWidth={1.2} className="text-gold" />
-              <span>Questions about a visit? Write to <a href="mailto:hello@vespera.dk" className="underline underline-offset-4 hover:text-ink">hello@vespera.dk</a></span>
+              <span>Questions about a visit? Write to <a href="mailto:hello@vespera.pk" className="underline underline-offset-4 hover:text-ink">hello@vespera.pk</a></span>
             </div>
             <Button to={`/reservations?location=${location.slug}`} variant="solid">Reserve at {location.city}</Button>
           </div>

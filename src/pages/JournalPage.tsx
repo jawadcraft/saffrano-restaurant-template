@@ -10,7 +10,7 @@ import { Eyebrow, StarMark } from '../components/ui/Eyebrow'
 import { Newsletter } from '../components/site/Newsletter'
 
 export default function JournalPage() {
-  usePageMeta('Journal', 'Notes from the Vespera kitchen, cellar and garden: fire, fermentation, design and the seasons.', {
+  usePageMeta('Journal', 'Notes from the Vespera kitchen, pantry and garden: fire, fermentation, design and the seasons.', {
     image: '/images/bread-1100.webp',
     type: 'article',
   })
@@ -32,7 +32,7 @@ export default function JournalPage() {
               <StarMark className="h-3 w-3 text-gold" />
               <p className="eyebrow text-olive">Issue 08 · Winter 2026</p>
             </div>
-            <p className="text-[9px] uppercase tracking-[0.18em] text-ink-muted">Copenhagen · Aarhus · Stockholm</p>
+            <p className="text-[9px] uppercase tracking-[0.18em] text-ink-muted">Lahore · Karachi · Islamabad</p>
           </div>
           <div className="grid gap-8 pt-12 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
@@ -42,7 +42,7 @@ export default function JournalPage() {
             </div>
             <div className="lg:col-span-4 lg:pb-3">
               <p className="font-display text-[clamp(1.25rem,1.8vw,1.6rem)] italic leading-snug text-ink-muted">
-                Notes from the pass, the cellar, the garden and the people who keep the fire.
+                Notes from the pass, the vault, the garden and the people who keep the fire.
               </p>
               <p className="mt-3 text-[10px] uppercase tracking-[0.16em] text-ink-muted">Published a few times a season</p>
             </div>

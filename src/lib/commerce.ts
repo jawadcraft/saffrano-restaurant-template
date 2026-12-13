@@ -9,15 +9,15 @@ export const dishPortions: OptionGroup = {
   required: true,
   choices: [
     { id: 'tasting', label: 'Tasting portion', delta: 0, note: 'As served in the dining room' },
-    { id: 'full', label: 'Full portion', delta: 120, note: 'A little more generous' },
-    { id: 'share', label: 'To share', delta: 180, note: 'Serves two' },
+    { id: 'full', label: 'Full portion', delta: 1200, note: 'A little more generous' },
+    { id: 'share', label: 'To share', delta: 1800, note: 'Serves two' },
   ],
 }
 
 export const dishAddons: Addon[] = [
-  { id: 'caviar', label: 'Oscietra caviar, 10g', price: 180 },
-  { id: 'truffle', label: 'Winter truffle, shaved', price: 95 },
-  { id: 'pairing', label: 'Two-glass wine pairing', price: 295, note: 'Chosen by Ingrid' },
+  { id: 'caviar', label: 'Oscietra caviar, 10g', price: 1800 },
+  { id: 'truffle', label: 'Winter truffle, shaved', price: 950 },
+  { id: 'pairing', label: 'Two-glass house pairing', price: 1950, note: 'Chosen by Zainab' },
 ]
 
 export function getDish(slug: string): Dish | undefined {
@@ -172,11 +172,11 @@ export function discountFor(coupon: Coupon | null, subtotal: number): number {
 export function deliveryFor(subtotal: number, method: 'pickup' | 'delivery', coupon: Coupon | null): number {
   if (method === 'pickup') return 0
   if (coupon?.type === 'shipping') return 0
-  if (subtotal >= 750) return 0
-  return 45
+  if (subtotal >= 7500) return 0
+  return 250
 }
 
-export const reservationTimes = ['17:30', '18:00', '18:30', '19:00', '19:30', '20:00', '20:30', '21:00']
+export const reservationTimes = ['18:30', '19:00', '19:30', '20:00', '20:30', '21:00', '21:30', '22:00']
 
 export function slotsFor(branchSlug: string, date: string): { time: string; available: boolean }[] {
   let seed = 0
@@ -191,7 +191,7 @@ export function slotsFor(branchSlug: string, date: string): { time: string; avai
 export function isClosedDay(date: string): boolean {
   const d = new Date(`${date}T12:00:00`)
   const day = d.getDay()
-  return day === 0 || day === 1
+  return day === 1
 }
 
 export const orderStatusSteps = [

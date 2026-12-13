@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: 'Can you create a bespoke menu?',
-    a: 'Yes. Every private menu is written with the host. We can work within a price per guest, adapt for allergies and build a wine pairing to match. Menu choices are confirmed seven days before the event.',
+    a: 'Yes. Every private menu is written with the host. We can work within a price per guest, adapt for allergies and build a house pairing to match. Menu choices are confirmed seven days before the event.',
   },
   {
     q: 'What is required to confirm a booking?',
@@ -26,14 +26,14 @@ const faqs = [
   },
   {
     q: 'Do rooms have audio-visual equipment?',
-    a: 'The River Room has a projector and screen. The Grain Room can be set with a screen and microphone on request. The Cellar and The Salon are intentionally without screens.',
+    a: 'The River Room has a projector and screen. The Grain Room can be set with a screen and microphone on request. The Vault and The Salon are intentionally without screens.',
   },
 ]
 
 export default function PrivateDiningPage() {
   usePageMeta(
     'Private dining & events',
-    'Private dining at Vespera: The Grain Room and The Cellar in Copenhagen, The River Room in Aarhus and The Salon in Stockholm. Menus from 1,450 kr.',
+    'Private dining at Vespera: The Grain Room and The Vault in Lahore, The Sea Room in Karachi and The Salon in Islamabad. Menus from Rs 9,500',
     { image: '/images/long-table-1100.webp' },
   )
   const [preferred, setPreferred] = useState('')
@@ -55,14 +55,14 @@ export default function PrivateDiningPage() {
             of <em className="text-gold">your own.</em>
           </>
         }
-        intro="Dinner for ten in the cellar, a long lunch by the river, a celebration that takes the whole room. We have four private spaces and one fire to share."
+        intro="Dinner for ten in the vault, a long lunch by the sea, a celebration that takes the whole room. We have four private spaces and one fire to share."
         image="long-table"
         imageAlt="A long private dining table set for a celebration"
         imageAspect="aspect-[5/4]"
         meta={[
           { label: 'Private rooms', value: 'Four rooms · three cities' },
-          { label: 'Menus from', value: '1,450 kr. per guest' },
-          { label: 'Enquiries', value: 'events@vespera.dk' },
+          { label: 'Menus from', value: 'Rs 9,500 per guest' },
+          { label: 'Enquiries', value: 'events@vespera.pk' },
         ]}
       />
 
@@ -78,7 +78,7 @@ export default function PrivateDiningPage() {
                 quiet attention — with no one else at the next table.
               </p>
               <p className="mt-5 max-w-xl text-[12.5px] leading-[1.9] text-ink-muted">
-                Our events team works with you on the menu, the wine and the pace of the evening. Rooms are available
+                Our events team works with you on the menu, the pairings and the pace of the evening. Rooms are available
                 for lunch and dinner, and the full restaurant can be taken for larger celebrations.
               </p>
             </div>
@@ -145,10 +145,10 @@ export default function PrivateDiningPage() {
           <div className="lg:col-span-6 lg:col-start-7">
             <div className="grid gap-5 sm:grid-cols-2">
               {[
-                { title: 'Menus', text: 'From 1,450 kr. per guest for lunch, 1,650 kr. for dinner. Wine pairing from 950 kr.' },
+                { title: 'Menus', text: 'From Rs 9,500 per guest for lunch, Rs 12,500 for dinner. House pairing from Rs 4,500' },
                 { title: 'Deposit', text: '25% on booking, balance fourteen days before. Guest numbers confirmed seven days ahead.' },
-                { title: 'Timings', text: 'Lunch from 12:00, dinner from 17:30. Rooms are yours for three hours unless agreed otherwise.' },
-                { title: 'Buyouts', text: 'The full Copenhagen room seats 34. Larger celebrations can be arranged across rooms.' },
+                { title: 'Timings', text: 'Lunch from 12:00, dinner from 18:30. Rooms are yours for three hours unless agreed otherwise.' },
+                { title: 'Buyouts', text: 'The full Lahore room seats 34. Larger celebrations can be arranged across rooms.' },
               ].map((item) => (
                 <div key={item.title} className="border-t border-ink/15 pt-4">
                   <div className="flex items-center gap-2">
@@ -187,8 +187,8 @@ export default function PrivateDiningPage() {
                   <StarMark className="h-2.5 w-2.5 text-gold" />
                   <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Prefer to speak?</p>
                 </div>
-                <p className="mt-2 text-[12px]">+45 33 12 41 00</p>
-                <a href="mailto:events@vespera.dk" className="text-[12px] underline underline-offset-4 hover:text-olive">events@vespera.dk</a>
+                <p className="mt-2 text-[12px]">+92 42 3577 1234</p>
+                <a href="mailto:events@vespera.pk" className="text-[12px] underline underline-offset-4 hover:text-olive">events@vespera.pk</a>
               </div>
             </div>
             <div className="lg:col-span-7 lg:col-start-6">

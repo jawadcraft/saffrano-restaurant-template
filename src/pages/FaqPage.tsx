@@ -156,7 +156,7 @@ export default function FaqPage() {
             <Eyebrow dark>Still wondering</Eyebrow>
             <h2 className="display mt-3 text-[clamp(2.2rem,3.8vw,3.4rem)]">Ask a person, not a form.</h2>
             <p className="mt-3 max-w-lg text-[12px] leading-relaxed text-ivory/60">
-              Call +45 33 12 41 00 between 10:00 and 17:00, Tuesday to Saturday, or write to hello@vespera.dk. We
+              Call +92 42 3577 1234 between 10:00 and 17:00, Tuesday to Saturday, or write to hello@vespera.pk. We
               answer every message ourselves.
             </p>
           </div>

@@ -156,7 +156,7 @@ export function CartDrawer() {
                     </Link>
                   </div>
                   <p className="mt-4 text-center text-[9px] uppercase tracking-[0.16em] text-ink-muted">
-                    Secure checkout · Copenhagen · Aarhus · Stockholm
+                    Secure checkout · Lahore · Karachi · Islamabad
                   </p>
                 </div>
               </>

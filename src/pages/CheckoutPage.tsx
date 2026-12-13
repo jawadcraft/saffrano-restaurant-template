@@ -94,7 +94,7 @@ export default function CheckoutPage() {
     if (target === 0) {
       if (!form.date) next.date = 'Choose a collection or delivery date.'
       else if (isPastDate(new Date(`${form.date}T12:00:00`))) next.date = 'Please choose a date in the future.'
-      else if (isClosedDay(form.date)) next.date = 'We are closed on Sundays and Mondays. Please choose another day.'
+      else if (isClosedDay(form.date)) next.date = 'We are closed on Mondays. Please choose another day.'
       if (!form.time) next.time = 'Choose a time.'
       if (form.method === 'delivery') {
         if (!form.address.trim()) next.address = 'Enter a street address.'
@@ -247,7 +247,7 @@ export default function CheckoutPage() {
                     <div className="mt-6 grid gap-3 sm:grid-cols-2">
                       {[
                         { id: 'pickup' as FulfilmentMethod, title: 'Collect', note: 'From any Vespera room. No charge.', icon: Store },
-                        { id: 'delivery' as FulfilmentMethod, title: 'Delivery', note: '45 kr. Free over 750 kr.', icon: Truck },
+                        { id: 'delivery' as FulfilmentMethod, title: 'Delivery', note: 'Rs 250 · Free over Rs 7,500', icon: Truck },
                       ].map((option) => (
                         <button
                           key={option.id}
@@ -295,7 +295,7 @@ export default function CheckoutPage() {
                         max={dateKey(addDays(new Date(), 30))}
                         onChange={(event) => update({ date: event.target.value })}
                         error={errors.date}
-                        hint="We are closed Sunday and Monday."
+                        hint="We are closed on Mondays."
                       />
                       <div>
                         <label htmlFor="checkout-time" className="field-label">
@@ -332,7 +332,7 @@ export default function CheckoutPage() {
                           onChange={(event) => update({ postal: event.target.value })}
                           error={errors.postal}
                           autoComplete="postal-code"
-                          placeholder="1058"
+                          placeholder="54660"
                         />
                         <Field
                           label="City"
@@ -340,7 +340,7 @@ export default function CheckoutPage() {
                           onChange={(event) => update({ city: event.target.value })}
                           error={errors.city}
                           autoComplete="address-level2"
-                          placeholder="København K"
+                          placeholder="Lahore"
                         />
                       </div>
                     )}

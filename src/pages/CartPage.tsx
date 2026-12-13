@@ -63,8 +63,8 @@ export default function CartPage() {
                 </div>
               </div>
               <div className="lg:col-span-5 lg:col-start-8">
-                <Img name="bread" alt="Sourdough from the morning bake" className="aspect-[4/5] w-full" sizes="(max-width: 1024px) 100vw, 38vw" />
-                <p className="mt-3 text-right text-[9px] uppercase tracking-[0.18em] text-ink-muted">Sourdough · baked at 06:30</p>
+                <Img name="bread" alt="Sourdough naan from the morning bake" className="aspect-[4/5] w-full" sizes="(max-width: 1024px) 100vw, 38vw" />
+                <p className="mt-3 text-right text-[9px] uppercase tracking-[0.18em] text-ink-muted">Sourdough naan · baked at 06:30</p>
               </div>
             </div>
 
@@ -218,7 +218,7 @@ export default function CartPage() {
                 )}
                 <div className="mt-2 flex items-baseline justify-between">
                   <span className="text-[11px] text-ink-muted">Delivery</span>
-                  <span className="text-[10px] text-ink-muted">{coupon?.type === 'shipping' ? 'Free' : 'From 45 kr.'}</span>
+                  <span className="text-[10px] text-ink-muted">{coupon?.type === 'shipping' ? 'Free' : 'From Rs 250'}</span>
                 </div>
                 <div className="mt-4 flex items-baseline justify-between border-t border-ink/12 pt-4">
                   <span className="text-[10px] uppercase tracking-[0.18em] text-ink-muted">Estimated total</span>
@@ -278,7 +278,7 @@ export default function CartPage() {
             <div className="mt-5 flex items-start gap-3 px-1">
               <StarMark className="mt-1 h-2.5 w-2.5 shrink-0 text-gold" />
               <p className="text-[10px] leading-relaxed text-ink-muted">
-                Need to change your order? Call us on +45 33 12 41 00 between 10:00 and 17:00, Tuesday to Saturday.
+                Need to change your order? Call us on +92 42 3577 1234 between 10:00 and 17:00, Tuesday to Saturday.
               </p>
             </div>
           </div>

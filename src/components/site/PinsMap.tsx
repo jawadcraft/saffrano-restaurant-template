@@ -9,7 +9,7 @@ export function PinsMap({ className }: { className?: string }) {
 
   return (
     <div className={cn('relative overflow-hidden bg-[#D9DECF]', className)}>
-      <svg viewBox="0 0 800 560" className="h-full w-full" role="img" aria-label="An illustrated map of Vespera's three Nordic locations">
+      <svg viewBox="0 0 800 560" className="h-full w-full" role="img" aria-label="An illustrated map of Vespera's three Pakistani locations">
         <rect width="800" height="560" fill="#D9DECF" />
         <g opacity="0.35" stroke="#9EA88E" strokeWidth="0.7" fill="none">
           {[0, 1, 2, 3, 4, 5].map((i) => (
@@ -45,10 +45,10 @@ export function PinsMap({ className }: { className?: string }) {
           <ellipse cx="170" cy="430" rx="45" ry="22" />
         </g>
         <text x="330" y="255" fontFamily="Manrope, sans-serif" fontSize="9" letterSpacing="4" fill="#7A8570" style={{ textTransform: 'uppercase' }}>
-          THE BALTIC
+          PAKISTAN
         </text>
         <text x="565" y="455" fontFamily="Manrope, sans-serif" fontSize="9" letterSpacing="4" fill="#7A8570">
-          THE NORTH SEA
+          ARABIAN SEA
         </text>
         <g stroke="#41483A" strokeWidth="1" opacity="0.4">
           <line x1="700" y1="60" x2="700" y2="92" />
@@ -104,7 +104,7 @@ export function PinsMap({ className }: { className?: string }) {
         Illustration, not to scale
       </div>
       <div className="absolute bottom-5 right-5 text-[8px] uppercase tracking-[0.2em] text-olive">
-        55°40′N · 12°34′E
+        30°00′N · 70°00′E
       </div>
     </div>
   )

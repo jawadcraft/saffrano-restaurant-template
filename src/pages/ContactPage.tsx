@@ -15,7 +15,7 @@ const subjects = ['General enquiry', 'Reservations', 'Private dining', 'Catering
 export default function ContactPage() {
   usePageMeta(
     'Contact',
-    'Contact Vespera in Copenhagen, Aarhus or Stockholm. Reservations, private dining, press and general enquiries.',
+    'Contact Vespera in Lahore, Karachi or Islamabad. Reservations, private dining, press and general enquiries.',
     { image: '/images/dining-sunlit-1100.webp' },
   )
   const { saveEnquiry, notify } = useStore()
@@ -84,7 +84,7 @@ export default function ContactPage() {
                   <h3 className="display mt-4 text-[2rem]">Thank you, {form.name.split(' ')[0]}.</h3>
                   <p className="mt-2 text-[12px] leading-relaxed text-ink-muted">
                     Your message is with us. We reply to every enquiry within two working days. If it is urgent, call
-                    +45 33 12 41 00.
+                    +92 42 3577 1234.
                   </p>
                   <p className="mt-4 text-[9px] uppercase tracking-[0.16em] text-ink-muted">Reference {reference}</p>
                   <button type="button" onClick={() => { setReference(''); setForm({ name: '', email: '', subject: subjects[0], message: '' }) }} className="mt-5 text-[9px] font-semibold uppercase tracking-[0.16em] text-olive hover:text-ink">
@@ -147,20 +147,20 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-4">
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Reservations &amp; general</p>
-                    <a href="mailto:hello@vespera.dk" className="mt-1 block font-display text-lg underline-offset-4 hover:underline">hello@vespera.dk</a>
-                    <a href="tel:+4533124100" className="mt-1 flex items-center gap-2 text-[11px] text-ink-muted hover:text-ink"><Phone size={11} strokeWidth={1.3} /> +45 33 12 41 00</a>
+                    <a href="mailto:hello@vespera.pk" className="mt-1 block font-display text-lg underline-offset-4 hover:underline">hello@vespera.pk</a>
+                    <a href="tel:+9233124100" className="mt-1 flex items-center gap-2 text-[11px] text-ink-muted hover:text-ink"><Phone size={11} strokeWidth={1.3} /> +92 42 3577 1234</a>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Private dining &amp; events</p>
-                    <a href="mailto:events@vespera.dk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">events@vespera.dk</a>
+                    <a href="mailto:events@vespera.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">events@vespera.pk</a>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">The pantry &amp; orders</p>
-                    <a href="mailto:pantry@vespera.dk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">pantry@vespera.dk</a>
+                    <a href="mailto:pantry@vespera.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">pantry@vespera.pk</a>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Press</p>
-                    <a href="mailto:press@vespera.dk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">press@vespera.dk</a>
+                    <a href="mailto:press@vespera.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">press@vespera.pk</a>
                   </div>
                 </div>
                 <div className="mt-5 border-t border-ink/10 pt-4">
@@ -197,7 +197,7 @@ export default function ContactPage() {
         <div className="container-editorial">
           <div className="border-t border-ink/12 pt-8">
             <div className="flex items-center justify-between gap-4 pb-4">
-              <Eyebrow>Copenhagen · Havnegade</Eyebrow>
+              <Eyebrow>Lahore · MM Alam Road</Eyebrow>
               <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Illustration map for orientation</p>
             </div>
             <RoomMap location={locations[0]} />

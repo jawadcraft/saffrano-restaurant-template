@@ -58,7 +58,7 @@ export function Footer() {
               <a href={`mailto:${brand.email}`} className="block py-1 transition-colors hover:text-ivory">
                 {brand.email}
               </a>
-              <a href="tel:+4533124100" className="block py-1 transition-colors hover:text-ivory">
+              <a href="tel:+9233124100" className="block py-1 transition-colors hover:text-ivory">
                 {brand.phone}
               </a>
               <p className="pt-2">{brand.address}</p>
@@ -70,7 +70,7 @@ export function Footer() {
           <div className="lg:col-span-3">
             <Brand light />
             <p className="mt-6 max-w-[220px] text-[11px] leading-relaxed text-ivory/60">
-              Two Michelin stars and a Green Star. Cooking over fire on the Copenhagen harbour since 2016.
+              Two-time Fine Dining Award and a Green Kitchen. Cooking over fire on the Lahore?s Ravi since 2016.
             </p>
             <div className="mt-6 flex flex-col items-start gap-2">
               <Link
@@ -130,7 +130,7 @@ export function Footer() {
                 </a>
               </li>
             </ul>
-            <p className="mt-8 text-[9px] uppercase tracking-[0.18em] text-ivory/60">Copenhagen · Aarhus · Stockholm</p>
+            <p className="mt-8 text-[9px] uppercase tracking-[0.18em] text-ivory/60">Lahore · Karachi · Islamabad</p>
           </div>
         </div>
 

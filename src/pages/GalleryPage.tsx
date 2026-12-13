@@ -20,30 +20,30 @@ interface GalleryItem {
 }
 
 const gallery: GalleryItem[] = [
-  { image: 'dish-oyster', category: 'Food', caption: 'Oyster, sea buckthorn and Oscietra', aspect: 'aspect-[4/5]' },
+  { image: 'dish-oyster', category: 'Food', caption: 'Balochi oyster, sea buckthorn and Oscietra', aspect: 'aspect-[4/5]' },
   { image: 'dining-sunlit', category: 'Room', caption: 'The dining room, before service', aspect: 'aspect-[3/4]' },
   { image: 'chef-elias', category: 'At work', caption: 'Elias, at the pass', aspect: 'aspect-[4/5]' },
   { image: 'dish-duck', category: 'Food', caption: 'Aged duck, quince and juniper', aspect: 'aspect-[5/4]' },
   { image: 'dining-window', category: 'Room', caption: 'Table nine, set for the evening', aspect: 'aspect-[3/4]' },
   { image: 'service-canapes', category: 'At work', caption: 'Canapés, passed at dusk', aspect: 'aspect-[4/5]' },
-  { image: 'bread', category: 'Details', caption: 'Sourdough, from the morning bake', aspect: 'aspect-[4/3]' },
-  { image: 'dish-sea-buckthorn', category: 'Food', caption: 'Sea buckthorn tart and marigold', aspect: 'aspect-[5/4]' },
+  { image: 'bread', category: 'Details', caption: 'Sourdough naan, from the morning bake', aspect: 'aspect-[4/3]' },
+  { image: 'dish-sea-buckthorn', category: 'Food', caption: 'Apricot and saffron tart', aspect: 'aspect-[5/4]' },
   { image: 'bar-ceiling', category: 'Room', caption: 'The lantern bar, after dark', aspect: 'aspect-[3/4]' },
   { image: 'plating-tweezers', category: 'At work', caption: 'The last detail before service', aspect: 'aspect-[4/3]' },
   { image: 'wine-glasses', category: 'Details', caption: 'Two glasses from the pairing', aspect: 'aspect-[4/3]' },
-  { image: 'dish-turbot', category: 'Food', caption: 'Turbot, cauliflower and seaweed butter', aspect: 'aspect-[5/4]' },
-  { image: 'dining-mirror', category: 'Room', caption: 'The mirrored salon, Stockholm', aspect: 'aspect-[4/5]' },
+  { image: 'dish-turbot', category: 'Food', caption: 'Indus sole, cauliflower and seaweed butter', aspect: 'aspect-[5/4]' },
+  { image: 'dining-mirror', category: 'Room', caption: 'The mirrored salon, Islamabad', aspect: 'aspect-[4/5]' },
   { image: 'kitchen-plating', category: 'At work', caption: 'Pre-service, at the stove', aspect: 'aspect-[4/3]' },
   { image: 'oyster-hand', category: 'Details', caption: 'An oyster, opened to order', aspect: 'aspect-[3/4]' },
   { image: 'dish-charred', category: 'Food', caption: 'Charred leek and hazelnut', aspect: 'aspect-[5/4]' },
   { image: 'dining-reflection', category: 'Room', caption: 'Glassware and candlelight', aspect: 'aspect-[4/3]' },
-  { image: 'ceramics', category: 'Details', caption: 'Hand-thrown stoneware, Aarhus', aspect: 'aspect-[4/3]' },
+  { image: 'ceramics', category: 'Details', caption: 'Hand-thrown stoneware, Karachi', aspect: 'aspect-[4/3]' },
   { image: 'team-cooking', category: 'At work', caption: 'Service, in motion', aspect: 'aspect-[4/3]' },
   { image: 'dish-chocolate', category: 'Food', caption: 'Dark chocolate, rye and smoked cream', aspect: 'aspect-[4/5]' },
   { image: 'stairs', category: 'Room', caption: 'The stair to the private rooms', aspect: 'aspect-[3/4]' },
   { image: 'bar-lanterns', category: 'Room', caption: 'The bar, at dusk', aspect: 'aspect-[5/4]' },
   { image: 'hand-plate', category: 'At work', caption: 'At the pass, before service', aspect: 'aspect-[4/3]' },
-  { image: 'dish-gougeres-2', category: 'Food', caption: 'Gougères, warm from the oven', aspect: 'aspect-[4/5]' },
+  { image: 'dish-gougeres-2', category: 'Food', caption: 'Kashmiri choux, warm from the oven', aspect: 'aspect-[4/5]' },
 ]
 
 const filters = ['All', 'Food', 'Room', 'At work', 'Details'] as const
@@ -97,7 +97,7 @@ export default function GalleryPage() {
         tone="ivory"
         meta={[
           { label: 'Photography', value: 'House archive' },
-          { label: 'Rooms', value: 'Copenhagen · Aarhus · Stockholm' },
+          { label: 'Rooms', value: 'Lahore · Karachi · Islamabad' },
           { label: 'Editions', value: '2026' },
         ]}
       />
@@ -181,7 +181,7 @@ export default function GalleryPage() {
               All photographs from the Vespera archive. Please ask before reproducing them. The food in these images
               may no longer be on the menu.
             </p>
-            <p className="text-[9px] uppercase tracking-[0.2em] text-ink-muted">Copenhagen · 55°40′N</p>
+            <p className="text-[9px] uppercase tracking-[0.2em] text-ink-muted">Lahore · 55°40′N</p>
           </Reveal>
         </div>
       </section>

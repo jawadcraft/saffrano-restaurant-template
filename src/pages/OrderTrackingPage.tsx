@@ -44,7 +44,7 @@ export default function OrderTrackingPage() {
   const downloadReceipt = (entry: Order) => {
     const lines = [
       'VESPERA',
-      'Havnegade 41, 1058 København K',
+      '12-C, MM Alam Road, Gulberg III, Lahore 54660',
       '',
       `Order: ${entry.id}`,
       `Placed: ${formatDate(entry.createdAt, { hour: '2-digit', minute: '2-digit' })}`,
@@ -151,7 +151,7 @@ export default function OrderTrackingPage() {
                 <Img name="service-canapes" alt="Canapés being prepared for service" className="mx-auto aspect-[3/4] w-full max-w-[420px] lg:max-w-none" sizes="(max-width: 1024px) 100vw, 32vw" />
                 <div className="mt-4 border-t border-ink/12 pt-4">
                   <p className="font-display text-lg italic leading-snug text-ink-muted">“Everything is packed by hand. If something is not right, call us and we will fix it.”</p>
-                  <p className="mt-2 text-[8px] uppercase tracking-[0.18em] text-ink-muted">The pantry · Havnegade</p>
+                  <p className="mt-2 text-[8px] uppercase tracking-[0.18em] text-ink-muted">The pantry · MM Alam Road</p>
                 </div>
               </div>
             </div>
@@ -277,7 +277,7 @@ export default function OrderTrackingPage() {
                 </div>
                 <div className="mt-4 flex items-center gap-2 border-t border-ink/10 pt-3">
                   <Phone size={12} strokeWidth={1.3} className="text-gold" />
-                  <a href="tel:+4533124100" className="text-[10px] text-ink-muted transition-colors hover:text-ink">+45 33 12 41 00</a>
+                  <a href="tel:+9233124100" className="text-[10px] text-ink-muted transition-colors hover:text-ink">+92 42 3577 1234</a>
                 </div>
               </div>
             </div>
@@ -295,7 +295,7 @@ export default function OrderTrackingPage() {
                     </Link>
                     <div className="min-w-0 flex-1">
                       <Link to={`/order/${line.slug}`} className="font-display text-[1.1rem] leading-tight hover:text-olive">{line.name}</Link>
-                      <p className="mt-0.5 truncate text-[9px] uppercase tracking-[0.12em] text-ink-muted">
+                      <p className="mt-0.5 truncate text-[9px] tracking-[0.12em] text-ink-muted">
                         {line.qty} × {formatPrice(line.unitPrice)} · {[...line.selections.map((s) => s.choiceLabel), ...line.addons.map((a) => a.label)].join(' · ') || 'Standard'}
                       </p>
                     </div>

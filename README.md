@@ -2,7 +2,7 @@
 
 ![Vespera — a free luxury restaurant website template](public/images/dining-sunlit-1100.webp)
 
-A complete luxury restaurant experience built with React, TypeScript, Vite, Tailwind CSS, React Router and Framer Motion. Vespera is a fictional two-Michelin-star restaurant on Copenhagen's harbour.
+A complete luxury restaurant experience built with React, TypeScript, Vite, Tailwind CSS, React Router and Framer Motion. Vespera is a fictional fine-dining restaurant in Lahore, Pakistan, with rooms in Karachi and Islamabad.
 
 **Free to download, MIT licensed and ready to make yours.**  
 **Assets:** photography, fonts and icons are documented in [`ASSET-LICENSES.md`](ASSET-LICENSES.md).
@@ -36,7 +36,7 @@ Node 20+ is recommended.
 - **Gallery** — editorial masonry, category filtering, keyboard-accessible lightbox with focus trapping and prev/next controls.
 - **Reservations** — custom two-month calendar, party size, deterministic availability, guest details validation, confirmation, downloadable `.ics` calendar invitation and account history.
 - **Private dining & catering** — four distinct rooms, format selection and a real enquiry form with validation and a reference code.
-- **Locations** — custom illustrated Nordic map, three room pages, real OpenStreetMap embeds and structured data.
+- **Locations** — custom illustrated Pakistani map, three room pages, real OpenStreetMap embeds and structured data.
 - **Reviews** — dynamic average and distribution, filters, sorting, verified labels and a working review form persisted locally.
 - **Journal** — category-filtered editorial index, long-form articles, reading progress, pull quotes and related stories.
 - **Commerce** — pantry/kitchen browsing, customisation (portions, sizes, add-ons, gift notes), wishlist, cart drawer, coupon engine, delivery/pickup, multi-step checkout, card validation (simulated), order tracking, receipts and order history.
@@ -82,7 +82,7 @@ src/
 This is a fictional restaurant and a front-end demonstration. The demo account is:
 
 ```
-email: demo@vespera.dk
+email: demo@vespera.pk
 password: vespera
 ```
 

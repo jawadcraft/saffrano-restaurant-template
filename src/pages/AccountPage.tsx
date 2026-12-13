@@ -49,7 +49,7 @@ export default function AccountPage() {
     }
 
     const demoLogin = () => {
-      const result = signIn('demo@vespera.dk', 'vespera')
+      const result = signIn('demo@vespera.pk', 'vespera')
       notify(result.ok ? 'Welcome back, Alex. Your table is waiting.' : result.message, result.ok ? 'success' : 'error')
     }
 
@@ -69,14 +69,14 @@ export default function AccountPage() {
                   <p className="font-display text-[clamp(2rem,3.5vw,3.3rem)] leading-tight">
                     “Your table is kept,
                     <br />
-                    your wine remembered.”
+                    your pairing remembered.”
                   </p>
                   <p className="mt-4 max-w-xs text-[11px] leading-relaxed text-ivory/65">
                     An account keeps your orders and reservations in one place, and saves the dishes you loved for the
                     next evening.
                   </p>
                   <div className="mt-6 flex items-center gap-3 border-t border-ivory/15 pt-4 text-[8px] uppercase tracking-[0.18em] text-ivory/60">
-                    <span>Copenhagen</span><span>·</span><span>Aarhus</span><span>·</span><span>Stockholm</span>
+                    <span>Lahore</span><span>·</span><span>Karachi</span><span>·</span><span>Islamabad</span>
                   </div>
                 </div>
               </div>
@@ -159,7 +159,7 @@ export default function AccountPage() {
                 <button type="button" onClick={demoLogin} className="flex w-full items-center justify-between gap-4 text-left">
                   <span>
                     <span className="block text-[9px] font-semibold uppercase tracking-[0.16em] text-olive">Try the demo account</span>
-                    <span className="mt-1 block text-[10px] text-ink-muted">demo@vespera.dk · password: vespera</span>
+                    <span className="mt-1 block text-[10px] text-ink-muted">demo@vespera.pk · password: vespera</span>
                   </span>
                   <ArrowRight size={14} strokeWidth={1.2} className="shrink-0 text-ink-muted" />
                 </button>
@@ -303,7 +303,7 @@ export default function AccountPage() {
                   </div>
                 ) : (
                   <div className="mt-6 border border-dashed border-ink/20 p-6">
-                    <p className="text-[12px] leading-relaxed text-ink-muted">The fire is lit Tuesday to Saturday. Choose an evening and we will keep a table.</p>
+                    <p className="text-[12px] leading-relaxed text-ink-muted">The fire is lit Tuesday to Sunday. Choose an evening and we will keep a table.</p>
                     <Button to="/reservations" variant="solid" className="mt-5">Reserve a table</Button>
                   </div>
                 )}
@@ -447,7 +447,7 @@ export default function AccountPage() {
                   <Link to="/reservations" className="link-quiet text-[9px]">Book</Link>
                 </div>
                 {userReservations.length === 0 ? (
-                  <p className="py-10 text-[12px] text-ink-muted">No reservations yet. The fire is lit Tuesday to Saturday.</p>
+                  <p className="py-10 text-[12px] text-ink-muted">No reservations yet. The fire is lit Tuesday to Sunday.</p>
                 ) : (
                   userReservations.map((reservation) => {
                     const past = isPastDate(new Date(`${reservation.date}T12:00:00`))
@@ -493,7 +493,7 @@ export default function AccountPage() {
                   <ul className="mt-3 space-y-2 text-[10px] leading-relaxed text-ink-muted">
                     <li>Tables are held for fifteen minutes.</li>
                     <li>Allergies can be adapted with 48 hours notice.</li>
-                    <li>Call +45 33 12 41 00 if plans change.</li>
+                    <li>Call +92 42 3577 1234 if plans change.</li>
                   </ul>
                 </div>
               </aside>

@@ -1,6 +1,6 @@
 # Asset Licences & Credits
 
-**Vespera — Copenhagen Fine Dining**  
+**Vespera — Lahore Fine Dining**  
 Copyright © 2026 **Jawad Iftikhar**. All rights reserved.
 
 This document covers every font, icon, image, brand asset and third-party component used in this project. It is provided so the ownership of each asset is unambiguous.
