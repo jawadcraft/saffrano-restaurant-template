@@ -156,7 +156,7 @@ export const repository = {
   owner: 'jawadcraft',
   name: 'saffrano-restaurant-template',
   url: 'https://github.com/jawadcraft/saffrano-restaurant-template',
-  download: 'https://github.com/jawadcraft/saffrano-restaurant-template/archive/refs/heads/main.zip',
+  download: 'https://github.com/jawadcraft/saffrano-restaurant-template',
   live: 'https://saffrano.jawadiftikhar.com/',
   author: {
     name: 'Jawad Iftikhar',

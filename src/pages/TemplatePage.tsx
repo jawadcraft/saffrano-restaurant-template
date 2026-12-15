@@ -57,7 +57,7 @@ const stack = ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'React Router', 'F
 const templateFaqs = [
   {
     q: 'Is this really free to download?',
-    a: 'Yes. The source code is published under the MIT licence. Download the ZIP or clone the repository, use it for a personal or client project, and change anything you like.',
+    a: 'Yes. The source code is published under the MIT licence. Clone the repository, use it for a personal or client project, and change anything you like.',
   },
   {
     q: 'Can I use it for a client restaurant?',
@@ -76,7 +76,7 @@ const templateFaqs = [
 export default function TemplatePage() {
   usePageMeta(
     'Free Restaurant Website Template — React, TypeScript & Tailwind',
-    'Download Saffrano, a free open-source restaurant website template built with React, TypeScript, Tailwind CSS and Framer Motion. Full source, live demo, SEO, accessibility and customisation by Jawad Iftikhar.',
+    'Saffrano, a free open-source restaurant website template built with React, TypeScript, Tailwind CSS and Framer Motion. Full source, live demo, SEO, accessibility and customisation by Jawad Iftikhar.',
     { image: '/images/dining-sunlit-1100.webp' },
   )
   const [copied, setCopied] = useState(false)
@@ -167,7 +167,7 @@ npm run dev`
                 <div className="mt-8 flex flex-wrap items-center gap-4">
                   <Button href={repository.download} variant="gold" size="lg">
                     <Download size={15} strokeWidth={1.4} />
-                    Download the source
+                    View the source
                   </Button>
                   <Button href={repository.url} variant="outline">
                     View on GitHub
@@ -221,7 +221,7 @@ npm run dev`
                       href={repository.download}
                       className="mt-6 flex w-full items-center justify-center gap-2 border border-gold bg-gold px-4 py-3 text-[9px] font-semibold uppercase tracking-[0.18em] text-ink transition-colors hover:bg-ivory"
                     >
-                      <Download size={13} strokeWidth={1.5} /> Download ZIP
+                      <Download size={13} strokeWidth={1.5} /> View source
                     </a>
                     <a
                       href={repository.url}
