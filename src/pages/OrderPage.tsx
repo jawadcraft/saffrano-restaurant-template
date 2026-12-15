@@ -31,7 +31,7 @@ const steps = [
 export default function OrderPage() {
   usePageMeta(
     'Order online',
-    'Order sourdough, house provisions and dishes from Vespera’s kitchen for collection or delivery in Lahore, Karachi and Islamabad.',
+    'Order sourdough, house provisions and dishes from Saffrano’s kitchen for collection or delivery in Lahore, Karachi and Islamabad.',
     { image: '/images/oil-1100.webp' },
   )
   const [filter, setFilter] = useState<Filter>('all')
@@ -79,7 +79,7 @@ export default function OrderPage() {
         }
         intro="Naan baked at dawn, butter churned by hand, dishes from the winter kitchen. Collect from one of our rooms or have it delivered to your door."
         image="oil"
-        imageAlt="Cold-pressed rapeseed oil, one of the Vespera pantry provisions"
+        imageAlt="Cold-pressed rapeseed oil, one of the Saffrano pantry provisions"
         imageAspect="aspect-[4/5]"
         meta={[
           { label: 'Collection', value: 'Lahore · Karachi · Islamabad' },

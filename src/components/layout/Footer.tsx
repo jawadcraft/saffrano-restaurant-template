@@ -86,7 +86,7 @@ export function Footer() {
                 rel="noreferrer noopener"
                 className="max-w-full break-all text-[9px] normal-case tracking-normal text-ivory/60 underline-offset-4 transition-colors hover:text-ivory hover:underline"
               >
-                github.com/jawadiftikhar-dev/vespera-fine-dining ↗
+                github.com/jawadiftikhar-dev/saffrano-restaurant-template ↗
               </a>
             </div>
           </div>
@@ -142,7 +142,7 @@ export function Footer() {
               55°40′N · 12°34′E
             </p>
             <span className="display flex-1 whitespace-nowrap text-center text-[clamp(3.7rem,14.6vw,14rem)] leading-[0.72] tracking-[0.02em] text-ivory/90">
-              VESPERA
+              SAFFRANO
             </span>
             <StarMark className="mb-6 hidden h-5 w-5 shrink-0 text-gold md:block" />
           </div>
@@ -150,7 +150,7 @@ export function Footer() {
 
         <div className="flex flex-col gap-4 border-t border-ivory/10 py-6 text-[9px] uppercase tracking-[0.16em] text-ivory/60">
           <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-            <span>© 2026 Vespera · Concept project</span>
+            <span>© 2026 Saffrano · Concept project</span>
             <span className="normal-case tracking-normal text-ivory/60">A fictional restaurant, made with care.</span>
             <a href="#top" className="transition-colors hover:text-ivory">
               Back to top ↑

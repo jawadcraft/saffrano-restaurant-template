@@ -16,7 +16,7 @@ function orderStatusLabel(order: Order) {
 }
 
 export default function OrderTrackingPage() {
-  usePageMeta('Order tracking', 'Follow your Vespera order from the kitchen to collection or delivery.', { noindex: true })
+  usePageMeta('Order tracking', 'Follow your Saffrano order from the kitchen to collection or delivery.', { noindex: true })
   const { id } = useParams()
   const [params] = useSearchParams()
   const navigate = useNavigate()
@@ -43,14 +43,14 @@ export default function OrderTrackingPage() {
 
   const downloadReceipt = (entry: Order) => {
     const lines = [
-      'VESPERA',
+      'SAFFRANO',
       '12-C, MM Alam Road, Gulberg III, Lahore 54660',
       '',
       `Order: ${entry.id}`,
       `Placed: ${formatDate(entry.createdAt, { hour: '2-digit', minute: '2-digit' })}`,
       `${entry.fulfilment.method === 'pickup' ? 'Collection' : 'Delivery'}: ${entry.fulfilment.date} at ${entry.fulfilment.time}`,
       entry.fulfilment.method === 'pickup'
-        ? `From: ${locations.find((location) => location.slug === entry.fulfilment.location)?.name ?? 'Vespera'}`
+        ? `From: ${locations.find((location) => location.slug === entry.fulfilment.location)?.name ?? 'Saffrano'}`
         : `To: ${entry.fulfilment.address}, ${entry.fulfilment.postal} ${entry.fulfilment.city}`,
       '',
       'Items',
@@ -68,7 +68,7 @@ export default function OrderTrackingPage() {
     const url = URL.createObjectURL(blob)
     const anchor = document.createElement('a')
     anchor.href = url
-    anchor.download = `vespera-${entry.id}.txt`
+    anchor.download = `saffrano-${entry.id}.txt`
     document.body.appendChild(anchor)
     anchor.click()
     anchor.remove()
@@ -105,7 +105,7 @@ export default function OrderTrackingPage() {
                     id="order-lookup"
                     value={query}
                     onChange={(event) => { setQuery(event.target.value.toUpperCase()); setLookupError('') }}
-                    placeholder="e.g. VSP-2621"
+                    placeholder="e.g. SAF-2621"
                     className="w-full border-0 bg-transparent px-3 py-3 text-[14px] uppercase tracking-[0.08em] outline-none placeholder:normal-case placeholder:tracking-normal placeholder:text-ink-muted"
                     aria-invalid={Boolean(lookupError)}
                     aria-describedby={lookupError ? 'lookup-error' : undefined}

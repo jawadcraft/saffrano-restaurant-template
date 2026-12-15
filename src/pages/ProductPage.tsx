@@ -26,7 +26,7 @@ export default function ProductPage() {
 
   usePageMeta(
     item ? item.name : 'Pantry item',
-    item ? `${item.description} Order from the Vespera pantry for collection or delivery.` : 'Vespera pantry item',
+    item ? `${item.description} Order from the Saffrano pantry for collection or delivery.` : 'Saffrano pantry item',
     {
       image: item ? `/images/${item.image}-1100.webp` : undefined,
       type: 'product',
@@ -147,7 +147,7 @@ export default function ProductPage() {
                 <Eyebrow>{item.kind === 'dish' ? 'From the kitchen' : item.categoryLabel}</Eyebrow>
                 <div className="flex items-center gap-1">
                   <StarMark className="h-2.5 w-2.5 text-gold" />
-                  <span className="text-[8px] uppercase tracking-[0.14em] text-ink-muted">Vespera house</span>
+                  <span className="text-[8px] uppercase tracking-[0.14em] text-ink-muted">Saffrano house</span>
                 </div>
               </div>
               <h1 className="display mt-4 text-[clamp(2.6rem,4.8vw,4.6rem)] leading-[0.95]">{item.name}</h1>

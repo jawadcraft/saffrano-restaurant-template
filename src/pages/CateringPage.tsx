@@ -19,7 +19,7 @@ const process = [
 
 const testimonials = [
   {
-    quote: 'Vespera catered our wedding for sixty. It felt like the restaurant had been moved into the garden — the same warmth, the same precision, none of the stress.',
+    quote: 'Saffrano catered our wedding for sixty. It felt like the restaurant had been moved into the garden — the same warmth, the same precision, none of the stress.',
     name: 'Freya & Thomas',
     detail: 'Wedding · Lahore · August 2026',
   },
@@ -33,7 +33,7 @@ const testimonials = [
 export default function CateringPage() {
   usePageMeta(
     'Catering',
-    'Vespera catering for offices, celebrations and weddings: morning tables, long lunches, evening menus and full-service events across Lahore, Karachi and Islamabad.',
+    'Saffrano catering for offices, celebrations and weddings: morning tables, long lunches, evening menus and full-service events across Lahore, Karachi and Islamabad.',
     { image: '/images/service-canapes-1100.webp' },
   )
   const [preferred, setPreferred] = useState('')
@@ -55,9 +55,9 @@ export default function CateringPage() {
             <em className="text-gold">anywhere.</em>
           </>
         }
-        intro="The Vespera kitchen, brought to your office, garden or dining room. Simple mornings, long lunches and evenings that feel like the restaurant — without the journey."
+        intro="The Saffrano kitchen, brought to your office, garden or dining room. Simple mornings, long lunches and evenings that feel like the restaurant — without the journey."
         image="service-canapes"
-        imageAlt="Canapés being prepared for a Vespera event"
+        imageAlt="Canapés being prepared for a Saffrano event"
         imageAspect="aspect-[4/5]"
         meta={[
           { label: 'Minimum', value: '8 – 20 guests' },

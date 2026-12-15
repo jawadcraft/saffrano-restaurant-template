@@ -1,15 +1,15 @@
-# Vespera · Free Restaurant Website Template
+# Saffrano · Free Restaurant Website Template
 
-![Vespera — a free luxury restaurant website template](public/images/dining-sunlit-1100.webp)
+![Saffrano — a free luxury restaurant website template](public/images/dining-sunlit-1100.webp)
 
-A complete luxury restaurant experience built with React, TypeScript, Vite, Tailwind CSS, React Router and Framer Motion. Vespera is a fictional fine-dining restaurant in Lahore, Pakistan, with rooms in Karachi and Islamabad.
+A complete luxury restaurant experience built with React, TypeScript, Vite, Tailwind CSS, React Router and Framer Motion. Saffrano is a fictional fine-dining restaurant in Lahore, Pakistan, with rooms in Karachi and Islamabad.
 
 **Free to download, MIT licensed and ready to make yours.**  
 **Assets:** photography, fonts and icons are documented in [`ASSET-LICENSES.md`](ASSET-LICENSES.md).
 
-**Live site:** [jawadiftikhar-dev.github.io/vespera-fine-dining](https://jawadiftikhar-dev.github.io/vespera-fine-dining/)  
-**Download / template page:** [Free restaurant website template](https://jawadiftikhar-dev.github.io/vespera-fine-dining/free-restaurant-website-template)  
-**Source:** [github.com/jawadiftikhar-dev/vespera-fine-dining](https://github.com/jawadiftikhar-dev/vespera-fine-dining)  
+**Live site:** [saffrano.jawadiftikhar.com](https://saffrano.jawadiftikhar.com/)  
+**Download / template page:** [Free restaurant website template](https://saffrano.jawadiftikhar.com/free-restaurant-website-template)  
+**Source:** [github.com/jawadiftikhar-dev/saffrano-restaurant-template](https://github.com/jawadiftikhar-dev/saffrano-restaurant-template)  
 **Design & build:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 The design direction is **luxury editorial + contemporary fine dining + architectural minimalism**: warm ivory as the canvas, deep charcoal for contrast, muted sage for quieter rooms and burnished gold for restrained details. Typography pairs Cormorant Garamond with Manrope.
@@ -82,8 +82,8 @@ src/
 This is a fictional restaurant and a front-end demonstration. The demo account is:
 
 ```
-email: demo@vespera.pk
-password: vespera
+email: demo@saffrano.pk
+password: saffrano
 ```
 
 Account data, orders, saved dishes and reservations live only in the browser. Use fictional details only.
@@ -94,7 +94,7 @@ Typography: Cormorant Garamond and Manrope, both under the SIL Open Font License
 
 ## Deployment
 
-- **GitHub Pages:** pushed to `main`; `.github/workflows/deploy.yml` builds with the `/vespera-fine-dining/` base path, creates `404.html` as the SPA fallback, and deploys through GitHub Pages.
+- **GitHub Pages:** pushed to `main`; `.github/workflows/deploy.yml` builds for the repository root (`base: '/'`), creates `404.html` as the SPA fallback, and deploys through GitHub Pages. The custom domain `saffrano.jawadiftikhar.com` is set with `public/CNAME` and a Hostinger CNAME record pointing to `jawadiftikhar-dev.github.io`.
 - **Netlify:** `public/_redirects` handles the SPA rewrite.
 - **Vercel:** `vercel.json` handles the SPA rewrite.
 - Any other static host needs an SPA rewrite of all routes to `/index.html`.
@@ -120,4 +120,4 @@ Free restaurant website template, open-source restaurant website, React restaura
 
 The **source code is MIT licensed** — see [LICENSE](LICENSE). Use it for personal or client projects, modify it, and make it yours.
 
-Vespera, its people, menus and policies are fictional. Photography © 2026 Jawad Iftikhar, all rights reserved. Typography is Cormorant Garamond and Manrope under the SIL Open Font License; icons are Lucide under the ISC License. Full details: [`ASSET-LICENSES.md`](ASSET-LICENSES.md).
+Saffrano, its people, menus and policies are fictional. Photography © 2026 Jawad Iftikhar, all rights reserved. Typography is Cormorant Garamond and Manrope under the SIL Open Font License; icons are Lucide under the ISC License. Full details: [`ASSET-LICENSES.md`](ASSET-LICENSES.md).

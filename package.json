@@ -1,9 +1,9 @@
 {
-  "name": "vespera-fine-dining",
+  "name": "saffrano-restaurant-template",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Vespera — a fire-led luxury restaurant experience built with React, TypeScript and Tailwind CSS.",
+  "description": "Saffrano — a fire-led luxury restaurant experience built with React, TypeScript and Tailwind CSS.",
   "scripts": {
     "dev": "vite",
     "build": "npm run typecheck && vite build",

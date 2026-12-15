@@ -62,7 +62,7 @@ export const products: Product[] = [
     description: 'Pear, thyme and sea buckthorn — the taste of the winter table, in a jar.',
     longDescription:
       'A small-batch preserve made from pears grown in our courtyard garden, cooked slowly with sea buckthorn, thyme and a little raw sugar. It is the same preserve we serve with the cheese course, only jarrred in larger quantities.',
-    details: ['220g jar', 'No pectin or additives', 'Made in the Vespera kitchen', 'Refrigerate after opening'],
+    details: ['220g jar', 'No pectin or additives', 'Made in the Saffrano kitchen', 'Refrigerate after opening'],
     optionGroups: [],
     addons: [
       { id: 'set', label: 'Set of three jars', price: 1650 },
@@ -122,8 +122,8 @@ export const products: Product[] = [
     badge: 'House pour',
   },
   {
-    slug: 'vespera-table-gift',
-    name: 'The Vespera Table',
+    slug: 'saffrano-table-gift',
+    name: 'The Saffrano Table',
     price: 8950,
     category: 'gifts',
     image: 'service-canapes',
@@ -157,7 +157,7 @@ export const products: Product[] = [
     image: 'oyster-table',
     description: 'Sea salt, sugar kelp and a little oak smoke. The finishing touch from our pass.',
     longDescription:
-      'We dry sugar kelp from Gwadar, smoke it lightly over oak and fold it through flaky sea salt. It is the salt you will find on the table at Vespera — bright, savoury and just smoky enough. Use it on eggs, oysters, tomatoes, or the rim of a lemonade.',
+      'We dry sugar kelp from Gwadar, smoke it lightly over oak and fold it through flaky sea salt. It is the salt you will find on the table at Saffrano — bright, savoury and just smoky enough. Use it on eggs, oysters, tomatoes, or the rim of a lemonade.',
     details: ['120g jar', 'Flaky sea salt', 'Smoked over oak', 'Made in Lahore'],
     optionGroups: [],
     addons: [],

@@ -74,7 +74,7 @@ export default function LocationPage() {
         eyebrow={`Room 0${locations.findIndex((entry) => entry.slug === location.slug) + 1} · ${location.country}`}
         title={
           <>
-            Vespera
+            Saffrano
             <br />
             <em className="text-gold">{location.city}</em>
           </>
@@ -244,7 +244,7 @@ export default function LocationPage() {
           <div className="mt-10 flex flex-col justify-between gap-5 border-t border-ink/12 pt-6 sm:flex-row sm:items-center">
             <div className="flex items-center gap-4 text-[10px] text-ink-muted">
               <Mail size={13} strokeWidth={1.2} className="text-gold" />
-              <span>Questions about a visit? Write to <a href="mailto:hello@vespera.pk" className="underline underline-offset-4 hover:text-ink">hello@vespera.pk</a></span>
+              <span>Questions about a visit? Write to <a href="mailto:hello@saffrano.pk" className="underline underline-offset-4 hover:text-ink">hello@saffrano.pk</a></span>
             </div>
             <Button to={`/reservations?location=${location.slug}`} variant="solid">Reserve at {location.city}</Button>
           </div>

@@ -76,7 +76,7 @@ const templateFaqs = [
 export default function TemplatePage() {
   usePageMeta(
     'Free Restaurant Website Template — React, TypeScript & Tailwind',
-    'Download Vespera, a free open-source restaurant website template built with React, TypeScript, Tailwind CSS and Framer Motion. Full source, live demo, SEO, accessibility and customisation by Jawad Iftikhar.',
+    'Download Saffrano, a free open-source restaurant website template built with React, TypeScript, Tailwind CSS and Framer Motion. Full source, live demo, SEO, accessibility and customisation by Jawad Iftikhar.',
     { image: '/images/dining-sunlit-1100.webp' },
   )
   const [copied, setCopied] = useState(false)
@@ -104,7 +104,7 @@ npm run dev`
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'SoftwareSourceCode',
-            name: 'Vespera — Free Restaurant Website Template',
+            name: 'Saffrano — Free Restaurant Website Template',
             description:
               'A free, open-source luxury restaurant website template built with React, TypeScript, Tailwind CSS and Framer Motion.',
             codeRepository: repository.url,
@@ -161,7 +161,7 @@ npm run dev`
                   website <em className="text-gold">template.</em>
                 </h1>
                 <p className="mt-7 max-w-xl text-[14px] leading-[1.95] text-ink-muted">
-                  Vespera is a complete, art-directed restaurant website built with React and TypeScript. Download the
+                  Saffrano is a complete, art-directed restaurant website built with React and TypeScript. Download the
                   whole thing, make it yours, or work with me to turn it into a bespoke experience for your restaurant.
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -245,13 +245,13 @@ npm run dev`
             <div className="relative overflow-hidden border-y border-ink/12">
               <Img
                 name="dining-sunlit"
-                alt="The Vespera restaurant website template, showing the dining room"
+                alt="The Saffrano restaurant website template, showing the dining room"
                 className="aspect-[16/8] w-full"
                 sizes="100vw"
               />
               <div className="absolute inset-0 bg-ink/10" aria-hidden="true" />
               <div className="absolute bottom-5 left-5 flex flex-wrap items-center gap-4 bg-ivory/95 px-4 py-3">
-                <p className="text-[8px] uppercase tracking-[0.18em] text-ink-muted">Live preview · Vespera</p>
+                <p className="text-[8px] uppercase tracking-[0.18em] text-ink-muted">Live preview · Saffrano</p>
                 <a
                   href={repository.live}
                   target="_blank"
@@ -331,7 +331,7 @@ npm run dev`
               </Button>
             </div>
             <p className="mt-5 text-[9px] leading-relaxed text-ink-muted">
-              Code: MIT · Photography: © Jawad Iftikhar · Vespera brand and copy: fictional.
+              Code: MIT · Photography: © Jawad Iftikhar · Saffrano brand and copy: fictional.
             </p>
           </div>
           <div className="min-w-0 lg:col-span-6 lg:col-start-7">

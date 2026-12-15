@@ -19,7 +19,7 @@ const day = [
 export default function TeamPage() {
   usePageMeta(
     'Chef & culinary team',
-    'Meet the people behind Vespera: chef-patron Elias Khan, beverage director Zainab Raza and the kitchen and floor teams across Lahore, Karachi and Islamabad.',
+    'Meet the people behind Saffrano: chef-patron Elias Khan, beverage director Zainab Raza and the kitchen and floor teams across Lahore, Karachi and Islamabad.',
     { image: '/images/chef-elias-1100.webp' },
   )
   const chef = team[0]
@@ -74,7 +74,7 @@ export default function TeamPage() {
                     <p className="mt-1 text-[12px]">Lahore · Burgundy</p>
                   </div>
                   <div>
-                    <p className="text-[8px] uppercase tracking-[0.18em] text-ink-muted">At Vespera</p>
+                    <p className="text-[8px] uppercase tracking-[0.18em] text-ink-muted">At Saffrano</p>
                     <p className="mt-1 text-[12px]">Since the first service</p>
                   </div>
                   <div>
@@ -193,10 +193,10 @@ export default function TeamPage() {
                   about yourself and a dish you love.
                 </p>
                 <div className="mt-7 flex flex-wrap gap-4">
-                  <Button href="mailto:work@vespera.pk" variant="solid">
-                    work@vespera.pk
+                  <Button href="mailto:work@saffrano.pk" variant="solid">
+                    work@saffrano.pk
                   </Button>
-                  <a href="mailto:work@vespera.pk" className="link-quiet self-center">
+                  <a href="mailto:work@saffrano.pk" className="link-quiet self-center">
                     Open positions <ArrowUpRight size={13} strokeWidth={1.2} />
                   </a>
                 </div>

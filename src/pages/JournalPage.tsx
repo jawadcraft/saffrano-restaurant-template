@@ -10,7 +10,7 @@ import { Eyebrow, StarMark } from '../components/ui/Eyebrow'
 import { Newsletter } from '../components/site/Newsletter'
 
 export default function JournalPage() {
-  usePageMeta('Journal', 'Notes from the Vespera kitchen, pantry and garden: fire, fermentation, design and the seasons.', {
+  usePageMeta('Journal', 'Notes from the Saffrano kitchen, pantry and garden: fire, fermentation, design and the seasons.', {
     image: '/images/bread-1100.webp',
     type: 'article',
   })

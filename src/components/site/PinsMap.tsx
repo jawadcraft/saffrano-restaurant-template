@@ -9,7 +9,7 @@ export function PinsMap({ className }: { className?: string }) {
 
   return (
     <div className={cn('relative overflow-hidden bg-[#D9DECF]', className)}>
-      <svg viewBox="0 0 800 560" className="h-full w-full" role="img" aria-label="An illustrated map of Vespera's three Pakistani locations">
+      <svg viewBox="0 0 800 560" className="h-full w-full" role="img" aria-label="An illustrated map of Saffrano's three Pakistani locations">
         <rect width="800" height="560" fill="#D9DECF" />
         <g opacity="0.35" stroke="#9EA88E" strokeWidth="0.7" fill="none">
           {[0, 1, 2, 3, 4, 5].map((i) => (
@@ -72,7 +72,7 @@ export function PinsMap({ className }: { className?: string }) {
           onFocus={() => setActive(location.slug)}
           onBlur={() => setActive(null)}
           data-cursor-label="Visit"
-          aria-label={`Visit Vespera ${location.city}`}
+          aria-label={`Visit Saffrano ${location.city}`}
         >
           <span className="relative flex h-12 w-12 items-center justify-center">
             <span className="absolute inset-0 rounded-full border border-olive/20 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />

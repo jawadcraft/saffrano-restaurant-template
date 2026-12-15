@@ -14,15 +14,15 @@ function line(
 
 export const demoUser: UserAccount = {
   name: 'Ayesha Khan',
-  email: 'demo@vespera.pk',
-  password: 'vespera',
+  email: 'demo@saffrano.pk',
+  password: 'saffrano',
   phone: '+92 300 1234567',
   joined: '2024-03-12',
 }
 
 export const demoOrders: Order[] = [
   {
-    id: 'VSP-2621',
+    id: 'SAF-2621',
     createdAt: '2026-12-06T18:10:00.000Z',
     status: 'preparing',
     fulfilment: {
@@ -34,7 +34,7 @@ export const demoOrders: Order[] = [
     customer: {
       firstName: 'Ayesha',
       lastName: 'Khan',
-      email: 'demo@vespera.pk',
+      email: 'demo@saffrano.pk',
       phone: '+92 300 1234567',
     },
     items: [
@@ -43,11 +43,11 @@ export const demoOrders: Order[] = [
     ],
     totals: { subtotal: 2200, discount: 220, delivery: 0, total: 1980 },
     couponCode: 'WELCOME10',
-    userEmail: 'demo@vespera.pk',
+    userEmail: 'demo@saffrano.pk',
     notes: 'Leave with the host desk, thank you.',
   },
   {
-    id: 'VSP-2608',
+    id: 'SAF-2608',
     createdAt: '2026-11-21T09:42:00.000Z',
     status: 'completed',
     fulfilment: {
@@ -61,32 +61,32 @@ export const demoOrders: Order[] = [
     customer: {
       firstName: 'Ayesha',
       lastName: 'Khan',
-      email: 'demo@vespera.pk',
+      email: 'demo@saffrano.pk',
       phone: '+92 300 1234567',
     },
     items: [
-      line('seq-gift', 'vespera-table-gift', 'The Vespera Table', 'provision', 'service-canapes', 8950, 1),
+      line('seq-gift', 'saffrano-table-gift', 'The Saffrano Table', 'provision', 'service-canapes', 8950, 1),
     ],
     totals: { subtotal: 8950, discount: 0, delivery: 0, total: 8950 },
-    userEmail: 'demo@vespera.pk',
+    userEmail: 'demo@saffrano.pk',
   },
 ]
 
 export const demoReservations: Reservation[] = [
   {
-    id: 'VSP-R-2038',
+    id: 'SAF-R-2038',
     location: 'copenhagen',
     guests: 2,
     date: '2026-12-18',
     time: '19:30',
     name: 'Ayesha Khan',
-    email: 'demo@vespera.pk',
+    email: 'demo@saffrano.pk',
     phone: '+92 300 1234567',
     occasion: 'Anniversary',
     dietary: 'No shellfish',
     notes: 'Quiet corner if possible.',
     createdAt: '2026-11-30T10:15:00.000Z',
     status: 'confirmed',
-    userEmail: 'demo@vespera.pk',
+    userEmail: 'demo@saffrano.pk',
   },
 ]

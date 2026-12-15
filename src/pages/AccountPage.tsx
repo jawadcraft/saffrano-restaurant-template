@@ -15,7 +15,7 @@ import { Button } from '../components/ui/Button'
 type Tab = 'overview' | 'orders' | 'reservations' | 'profile'
 
 export default function AccountPage() {
-  usePageMeta('Your account', 'Sign in to your Vespera account to see orders, reservations and saved dishes.', { noindex: true })
+  usePageMeta('Your account', 'Sign in to your Saffrano account to see orders, reservations and saved dishes.', { noindex: true })
   const { user, signIn, signUp, signOut, orders, reservations, wishlist, cancelReservation, updateProfile, notify } = useStore()
   const [mode, setMode] = useState<'signin' | 'signup'>('signin')
   const [form, setForm] = useState({ name: '', email: '', password: '', confirm: '' })
@@ -49,7 +49,7 @@ export default function AccountPage() {
     }
 
     const demoLogin = () => {
-      const result = signIn('demo@vespera.pk', 'vespera')
+      const result = signIn('demo@saffrano.pk', 'saffrano')
       notify(result.ok ? 'Welcome back, Alex. Your table is waiting.' : result.message, result.ok ? 'success' : 'error')
     }
 
@@ -58,7 +58,7 @@ export default function AccountPage() {
         <div className="container-editorial">
           <div className="grid min-h-[70vh] items-stretch gap-0 border border-ink/10 lg:grid-cols-2">
             <div className="relative min-h-[320px] overflow-hidden bg-ink">
-              <Img name="dining-sunlit" alt="The Vespera dining room" className="absolute inset-0 h-full w-full" sizes="(max-width: 1024px) 100vw, 50vw" />
+              <Img name="dining-sunlit" alt="The Saffrano dining room" className="absolute inset-0 h-full w-full" sizes="(max-width: 1024px) 100vw, 50vw" />
               <div className="absolute inset-0 bg-ink/45" aria-hidden="true" />
               <div className="relative flex h-full flex-col justify-between p-7 text-ivory md:p-10">
                 <div className="flex items-center gap-2">
@@ -159,7 +159,7 @@ export default function AccountPage() {
                 <button type="button" onClick={demoLogin} className="flex w-full items-center justify-between gap-4 text-left">
                   <span>
                     <span className="block text-[9px] font-semibold uppercase tracking-[0.16em] text-olive">Try the demo account</span>
-                    <span className="mt-1 block text-[10px] text-ink-muted">demo@vespera.pk · password: vespera</span>
+                    <span className="mt-1 block text-[10px] text-ink-muted">demo@saffrano.pk · password: saffrano</span>
                   </span>
                   <ArrowRight size={14} strokeWidth={1.2} className="shrink-0 text-ink-muted" />
                 </button>

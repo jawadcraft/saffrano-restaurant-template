@@ -1,9 +1,9 @@
 import type { Coupon } from '../types'
 
 export const brand = {
-  name: 'Vespera',
+  name: 'Saffrano',
   tagline: 'An evening, considered.',
-  email: 'hello@vespera.pk',
+  email: 'hello@saffrano.pk',
   phone: '+92 42 3577 1234',
   address: '12-C, MM Alam Road, Gulberg III, Lahore 54660, Pakistan',
   instagram: 'https://instagram.com',
@@ -154,10 +154,10 @@ export const cateringPackages = [
 
 export const repository = {
   owner: 'jawadiftikhar-dev',
-  name: 'vespera-fine-dining',
-  url: 'https://github.com/jawadiftikhar-dev/vespera-fine-dining',
-  download: 'https://github.com/jawadiftikhar-dev/vespera-fine-dining/archive/refs/heads/main.zip',
-  live: 'https://jawadiftikhar-dev.github.io/vespera-fine-dining/',
+  name: 'saffrano-restaurant-template',
+  url: 'https://github.com/jawadiftikhar-dev/saffrano-restaurant-template',
+  download: 'https://github.com/jawadiftikhar-dev/saffrano-restaurant-template/archive/refs/heads/main.zip',
+  live: 'https://saffrano.jawadiftikhar.com/',
   author: {
     name: 'Jawad Iftikhar',
     url: 'https://www.jawadiftikhar.com',

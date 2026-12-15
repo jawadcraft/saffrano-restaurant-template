@@ -17,14 +17,14 @@ export function writeStorage<T>(key: string, value: T): void {
 }
 
 export const STORAGE_KEYS = {
-  cart: 'vespera.cart.v1',
-  wishlist: 'vespera.wishlist.v1',
-  users: 'vespera.users.v1',
-  session: 'vespera.session.v1',
-  orders: 'vespera.orders.v1',
-  reservations: 'vespera.reservations.v1',
-  reviews: 'vespera.reviews.v1',
-  newsletter: 'vespera.newsletter.v1',
-  enquiries: 'vespera.enquiries.v1',
-  coupon: 'vespera.coupon.v1',
+  cart: 'saffrano.cart.v1',
+  wishlist: 'saffrano.wishlist.v1',
+  users: 'saffrano.users.v1',
+  session: 'saffrano.session.v1',
+  orders: 'saffrano.orders.v1',
+  reservations: 'saffrano.reservations.v1',
+  reviews: 'saffrano.reviews.v1',
+  newsletter: 'saffrano.newsletter.v1',
+  enquiries: 'saffrano.enquiries.v1',
+  coupon: 'saffrano.coupon.v1',
 } as const

@@ -45,7 +45,7 @@ const winterPantry = [
 export default function SeasonalPage() {
   usePageMeta(
     'The winter menu',
-    'Sardiyan, the winter 2026/27 tasting menu at Vespera: oysters, fire-cooked roots, aged duck and sea buckthorn. Choose Ember, Solstice or Terroir.',
+    'Sardiyan, the winter 2026/27 tasting menu at Saffrano: oysters, fire-cooked roots, aged duck and sea buckthorn. Choose Ember, Solstice or Terroir.',
     { image: '/images/dish-scallop-1100.webp' },
   )
   const [selected, setSelected] = useState<MenuSlug>('solstice')

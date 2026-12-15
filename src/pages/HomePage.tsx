@@ -17,8 +17,8 @@ import { Eyebrow, SectionNumber, StarMark } from '../components/ui/Eyebrow'
 
 export default function HomePage() {
   usePageMeta(
-    'Vespera',
-    'Vespera is a fire-led fine dining restaurant in Lahore. Seasonal tasting menus, fourteen tables and a pantry worth lingering in.',
+    'Saffrano',
+    'Saffrano is a fire-led fine dining restaurant in Lahore. Seasonal tasting menus, fourteen tables and a pantry worth lingering in.',
     { image: '/images/hero-fire-1100.webp' },
   )
   const navigate = useNavigate()
@@ -78,7 +78,7 @@ export default function HomePage() {
               <Reveal delay={0.1}>
                 <div className="mt-10 max-w-lg text-[13.5px] leading-[1.95] text-ink-muted">
                   <p>
-                    Vespera began in a former grain warehouse on MM Alam Road, with a single open fire and fourteen
+                    Saffrano began in a former grain warehouse on MM Alam Road, with a single open fire and fourteen
                     tables. We kept the stone walls, the river light and the quiet. Everything else is written
                     each morning.
                   </p>
@@ -115,7 +115,7 @@ export default function HomePage() {
                 <div className="relative">
                   <ImageReveal className="relative aspect-[4/5] w-full">
                     <Parallax className="absolute inset-0" strength={18}>
-                      <Img name="dining-sunlit" alt="The Vespera dining room in warm afternoon light" className="h-full w-full" sizes="(max-width: 1024px) 100vw, 38vw" />
+                      <Img name="dining-sunlit" alt="The Saffrano dining room in warm afternoon light" className="h-full w-full" sizes="(max-width: 1024px) 100vw, 38vw" />
                     </Parallax>
                     <span className="absolute left-4 top-4 z-10 flex items-center gap-2 bg-ivory/92 px-3 py-2 text-[8px] uppercase tracking-[0.18em] text-ink">
                       <StarMark className="h-2 w-2 text-gold" />
@@ -305,7 +305,7 @@ export default function HomePage() {
               <Reveal delay={0.1}>
                 <div className="mt-8 max-w-md text-[13px] leading-[1.95] text-ivory/65">
                   <p>
-                    There are no induction hobs at Vespera, no sous-vide drawers, no short cuts. There is fire,
+                    There are no induction hobs at Saffrano, no sous-vide drawers, no short cuts. There is fire,
                     salt, time, and a team of eleven who have chosen to work this way. The menu is written after the
                     deliveries arrive, not before.
                   </p>

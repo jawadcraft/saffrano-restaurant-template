@@ -33,7 +33,7 @@ const faqs = [
 export default function PrivateDiningPage() {
   usePageMeta(
     'Private dining & events',
-    'Private dining at Vespera: The Grain Room and The Vault in Lahore, The Sea Room in Karachi and The Salon in Islamabad. Menus from Rs 9,500',
+    'Private dining at Saffrano: The Grain Room and The Vault in Lahore, The Sea Room in Karachi and The Salon in Islamabad. Menus from Rs 9,500',
     { image: '/images/long-table-1100.webp' },
   )
   const [preferred, setPreferred] = useState('')
@@ -62,7 +62,7 @@ export default function PrivateDiningPage() {
         meta={[
           { label: 'Private rooms', value: 'Four rooms · three cities' },
           { label: 'Menus from', value: 'Rs 9,500 per guest' },
-          { label: 'Enquiries', value: 'events@vespera.pk' },
+          { label: 'Enquiries', value: 'events@saffrano.pk' },
         ]}
       />
 
@@ -188,7 +188,7 @@ export default function PrivateDiningPage() {
                   <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Prefer to speak?</p>
                 </div>
                 <p className="mt-2 text-[12px]">+92 42 3577 1234</p>
-                <a href="mailto:events@vespera.pk" className="text-[12px] underline underline-offset-4 hover:text-olive">events@vespera.pk</a>
+                <a href="mailto:events@saffrano.pk" className="text-[12px] underline underline-offset-4 hover:text-olive">events@saffrano.pk</a>
               </div>
             </div>
             <div className="lg:col-span-7 lg:col-start-6">

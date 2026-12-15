@@ -15,7 +15,7 @@ const subjects = ['General enquiry', 'Reservations', 'Private dining', 'Catering
 export default function ContactPage() {
   usePageMeta(
     'Contact',
-    'Contact Vespera in Lahore, Karachi or Islamabad. Reservations, private dining, press and general enquiries.',
+    'Contact Saffrano in Lahore, Karachi or Islamabad. Reservations, private dining, press and general enquiries.',
     { image: '/images/dining-sunlit-1100.webp' },
   )
   const { saveEnquiry, notify } = useStore()
@@ -69,7 +69,7 @@ export default function ContactPage() {
         <div className="container-editorial">
           <Img
             name="dining-sunlit"
-            alt="The Vespera dining room in daylight"
+            alt="The Saffrano dining room in daylight"
             className="aspect-[16/7] w-full"
             sizes="100vw"
           />
@@ -147,20 +147,20 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-4">
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Reservations &amp; general</p>
-                    <a href="mailto:hello@vespera.pk" className="mt-1 block font-display text-lg underline-offset-4 hover:underline">hello@vespera.pk</a>
+                    <a href="mailto:hello@saffrano.pk" className="mt-1 block font-display text-lg underline-offset-4 hover:underline">hello@saffrano.pk</a>
                     <a href="tel:+9233124100" className="mt-1 flex items-center gap-2 text-[11px] text-ink-muted hover:text-ink"><Phone size={11} strokeWidth={1.3} /> +92 42 3577 1234</a>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Private dining &amp; events</p>
-                    <a href="mailto:events@vespera.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">events@vespera.pk</a>
+                    <a href="mailto:events@saffrano.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">events@saffrano.pk</a>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">The pantry &amp; orders</p>
-                    <a href="mailto:pantry@vespera.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">pantry@vespera.pk</a>
+                    <a href="mailto:pantry@saffrano.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">pantry@saffrano.pk</a>
                   </div>
                   <div>
                     <p className="text-[8px] uppercase tracking-[0.16em] text-ink-muted">Press</p>
-                    <a href="mailto:press@vespera.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">press@vespera.pk</a>
+                    <a href="mailto:press@saffrano.pk" className="mt-1 block text-[12px] underline-offset-4 hover:underline">press@saffrano.pk</a>
                   </div>
                 </div>
                 <div className="mt-5 border-t border-ink/10 pt-4">

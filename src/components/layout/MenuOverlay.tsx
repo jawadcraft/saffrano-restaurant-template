@@ -92,7 +92,7 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
                   className="lg:col-span-5 lg:pl-10"
                 >
                   <div className="relative mb-10 hidden aspect-[4/3] overflow-hidden lg:block">
-                    <Img name="dining-sunlit" alt="The dining room at Vespera Lahore" className="h-full w-full" sizes="40vw" />
+                    <Img name="dining-sunlit" alt="The dining room at Saffrano Lahore" className="h-full w-full" sizes="40vw" />
                     <div className="absolute bottom-4 left-4 bg-ink/80 px-3 py-2 text-[9px] uppercase tracking-[0.2em] text-ivory/80">
                       The dining room · MM Alam Road
                     </div>
@@ -127,8 +127,8 @@ export function MenuOverlay({ open, onClose }: { open: boolean; onClose: () => v
                       <a href="tel:+9233124100" className="block transition-colors hover:text-ivory">
                         +92 42 3577 1234
                       </a>
-                      <a href="mailto:hello@vespera.pk" className="block transition-colors hover:text-ivory">
-                        hello@vespera.pk
+                      <a href="mailto:hello@saffrano.pk" className="block transition-colors hover:text-ivory">
+                        hello@saffrano.pk
                       </a>
                     </div>
                   </div>

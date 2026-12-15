@@ -26,7 +26,7 @@ const dietaryFilters: { id: Dietary; label: string }[] = [
 export default function MenuPage() {
   usePageMeta(
     'The menu',
-    'Explore Vespera’s seasonal menu: oysters, fire-cooked meat, garden plates and desserts, with ingredients, allergens and house pairings.',
+    'Explore Saffrano’s seasonal menu: oysters, fire-cooked meat, garden plates and desserts, with ingredients, allergens and house pairings.',
     { image: '/images/dish-oyster-1100.webp' },
   )
   const [query, setQuery] = useState('')
@@ -92,7 +92,7 @@ export default function MenuPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Menu',
-            name: 'Vespera — Sardiyan, Winter 2026/27',
+            name: 'Saffrano — Sardiyan, Winter 2026/27',
             inLanguage: 'en',
             hasMenuSection: menuCategories.map((category) => ({
               '@type': 'MenuSection',

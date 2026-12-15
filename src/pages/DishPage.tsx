@@ -18,7 +18,7 @@ export default function DishPage() {
 
   usePageMeta(
     dish ? dish.name : 'Dish not found',
-    dish ? `${dish.description} A dish from the Vespera winter menu.` : 'This dish is no longer on the menu.',
+    dish ? `${dish.description} A dish from the Saffrano winter menu.` : 'This dish is no longer on the menu.',
     {
       image: dish ? `/images/${dish.image}-1100.webp` : undefined,
       type: 'product',

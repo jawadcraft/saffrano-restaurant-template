@@ -3,16 +3,16 @@ import type { BranchLocation } from '../types'
 export const locations: BranchLocation[] = [
   {
     slug: 'copenhagen',
-    name: 'Vespera Lahore',
+    name: 'Saffrano Lahore',
     city: 'Lahore',
     country: 'Pakistan',
     address: '12-C, MM Alam Road, Gulberg III',
     postal: 'Lahore 54660',
     phone: '+92 42 3577 1234',
-    email: 'lahore@vespera.pk',
+    email: 'lahore@saffrano.pk',
     description: 'The original room. Fourteen tables, an open fire, and a view of the Ravi.',
     longDescription:
-      'Vespera began in this room in 2016: a restored 1930s grain warehouse off MM Alam Road, with brick walls, tall arched windows and a single open fire. We kept the bones and changed almost everything else. There are fourteen tables, a bar of six seats, and a spice vault beneath the dining room that holds just over four hundred jars. It is the smallest of our three rooms, and the one we still call home.',
+      'Saffrano began in this room in 2016: a restored 1930s grain warehouse off MM Alam Road, with brick walls, tall arched windows and a single open fire. We kept the bones and changed almost everything else. There are fourteen tables, a bar of six seats, and a spice vault beneath the dining room that holds just over four hundred jars. It is the smallest of our three rooms, and the one we still call home.',
     image: 'dining-grand',
     seats: 34,
     opened: 'November 2016',
@@ -28,13 +28,13 @@ export const locations: BranchLocation[] = [
   },
   {
     slug: 'aarhus',
-    name: 'Vespera Karachi',
+    name: 'Saffrano Karachi',
     city: 'Karachi',
     country: 'Pakistan',
     address: 'Dolmen Mall Clifton, Block 4',
     postal: 'Karachi 75600',
     phone: '+92 21 3583 1234',
-    email: 'karachi@vespera.pk',
+    email: 'karachi@saffrano.pk',
     description: 'A lighter room by the sea, with a long marble bar and a garden courtyard.',
     longDescription:
       'Our Karachi room opened in 2022 by the sea, in a building that once housed a printing works. It is brighter than Lahore — a long marble bar, pale oak, and windows that open onto the water in summer. The kitchen is led by Chef Zara Khan and cooks over a single charcoal hearth. There is a courtyard garden for evening drinks, and four rooms upstairs for private dining.',
@@ -53,13 +53,13 @@ export const locations: BranchLocation[] = [
   },
   {
     slug: 'stockholm',
-    name: 'Vespera Islamabad',
+    name: 'Saffrano Islamabad',
     city: 'Islamabad',
     country: 'Pakistan',
     address: 'F-7 Markaz, Jinnah Super',
     postal: 'Islamabad 44000',
     phone: '+92 51 265 1234',
-    email: 'islamabad@vespera.pk',
+    email: 'islamabad@saffrano.pk',
     description: 'A low-lit salon in F-7, with a mirrored ceiling and a menu of its own.',
     longDescription:
       'Islamabad is our most recent room, opened in 2024 in F-7 Markaz. It is a low-lit salon of dark oak and mirrors, with a menu that leans further north: Hunza trout, preserved apricots, long-aged beef and a pantry focused on house pairings and Pakistani growers. The kitchen is open to the room. There are two private rooms behind the bar.',

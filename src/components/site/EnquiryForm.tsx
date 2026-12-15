@@ -159,14 +159,14 @@ export function EnquiryForm({ kind, preset }: { kind: Kind; preset?: string }) {
         optional
       />
       <Checkbox
-        label={<span>I am happy for Vespera to contact me about this enquiry. Details stay on this device in this demonstration.</span>}
+        label={<span>I am happy for Saffrano to contact me about this enquiry. Details stay on this device in this demonstration.</span>}
         checked={form.consent}
         onChange={(event) => setForm((current) => ({ ...current, consent: event.target.checked }))}
         error={errors.consent}
       />
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
         <p className="text-[9px] leading-relaxed text-ink-muted">
-          Or write directly to <a href="mailto:events@vespera.pk" className="underline underline-offset-2 hover:text-ink">events@vespera.pk</a>.
+          Or write directly to <a href="mailto:events@saffrano.pk" className="underline underline-offset-2 hover:text-ink">events@saffrano.pk</a>.
         </p>
         <button
           type="submit"

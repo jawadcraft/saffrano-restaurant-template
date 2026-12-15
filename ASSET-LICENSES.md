@@ -1,6 +1,6 @@
 # Asset Licences & Credits
 
-**Vespera — Lahore Fine Dining**  
+**Saffrano — Lahore Fine Dining**  
 Copyright © 2026 **Jawad Iftikhar**. All rights reserved.
 
 This document covers every font, icon, image, brand asset and third-party component used in this project. It is provided so the ownership of each asset is unambiguous.
@@ -9,7 +9,7 @@ This document covers every font, icon, image, brand asset and third-party compon
 
 ## 1. Photography & imagery
 
-Every photographic image used across the Vespera website was **created by Jawad Iftikhar specifically for this project**.
+Every photographic image used across the Saffrano website was **created by Jawad Iftikhar specifically for this project**.
 
 - **Owner:** Jawad Iftikhar
 - **Copyright:** © 2026 Jawad Iftikhar. All rights reserved.
@@ -19,11 +19,11 @@ Every photographic image used across the Vespera website was **created by Jawad 
 
 ### Image set
 
-The following 44 images, in all their responsive sizes, are original works created for Vespera:
+The following 44 images, in all their responsive sizes, are original works created for Saffrano:
 
 `artichoke`, `bar-ceiling`, `bar-lanterns`, `bar-warm`, `bread`, `ceramics`, `chef-elias`, `dining-aarhus`, `dining-grand`, `dining-mirror`, `dining-modern`, `dining-reflection`, `dining-sunlit`, `dining-window`, `dish-buttermilk`, `dish-char`, `dish-charred`, `dish-chocolate`, `dish-duck`, `dish-gougeres`, `dish-gougeres-2`, `dish-oyster`, `dish-ribeye`, `dish-scallop`, `dish-sea-buckthorn`, `dish-turbot`, `hand-plate`, `harvest`, `hero-fire`, `kitchen-plating`, `long-table`, `oil`, `oyster-hand`, `oyster-table`, `pastry-canapes`, `pendant`, `plate-flowers`, `plating-tweezers`, `service-canapes`, `stairs`, `table-setting`, `team-cooking`, `wine-glasses`, `wine-pour`.
 
-**Credit line for the portfolio:** Photography created by Jawad Iftikhar for Vespera.
+**Credit line for the portfolio:** Photography created by Jawad Iftikhar for Saffrano.
 
 ---
 
@@ -56,7 +56,7 @@ Icons are imported individually through `lucide-react`; no icon font, sprite she
 
 ## 4. Brand assets
 
-The **Vespera** name, wordmark, star mark, favicon, app icons and social-share artwork are custom brand assets created by **Jawad Iftikhar** for this project.
+The **Saffrano** name, wordmark, star mark, favicon, app icons and social-share artwork are custom brand assets created by **Jawad Iftikhar** for this project.
 
 - © 2026 Jawad Iftikhar. All rights reserved.
 - They are not part of the MIT-licensed source code and may not be reused as another brand's identity.
@@ -72,7 +72,7 @@ The **source code only** is released under the **MIT License**.
 
 - Copyright © 2026 Jawad Iftikhar.
 - Full text: [`LICENSE`](LICENSE).
-- This licence does **not** grant rights to the photography, brand assets or the Vespera identity.
+- This licence does **not** grant rights to the photography, brand assets or the Saffrano identity.
 
 Third-party open-source packages are used under their own licences (React — MIT, React Router — MIT, Vite — MIT, Tailwind CSS — MIT, Framer Motion — MIT, Lucide — ISC). Their licence files remain in `node_modules` when dependencies are installed.
 

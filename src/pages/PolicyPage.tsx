@@ -7,7 +7,7 @@ import { Button } from '../components/ui/Button'
 
 export default function PolicyPage({ slug }: { slug: string }) {
   const policy = policies.find((entry) => entry.slug === slug)
-  usePageMeta(policy ? policy.title : 'Policy', policy ? policy.intro : 'Vespera policy information.', { noindex: !policy })
+  usePageMeta(policy ? policy.title : 'Policy', policy ? policy.intro : 'Saffrano policy information.', { noindex: !policy })
 
   if (!policy) {
     return (
@@ -65,7 +65,7 @@ export default function PolicyPage({ slug }: { slug: string }) {
                 </nav>
                 <div className="mt-6 border-t border-ink/12 pt-4">
                   <p className="text-[10px] leading-relaxed text-ink-muted">Questions about this document?</p>
-                  <a href="mailto:hello@vespera.pk" className="mt-1 block text-[11px] underline underline-offset-4 hover:text-ink">hello@vespera.pk</a>
+                  <a href="mailto:hello@saffrano.pk" className="mt-1 block text-[11px] underline underline-offset-4 hover:text-ink">hello@saffrano.pk</a>
                 </div>
               </div>
             </aside>

@@ -27,13 +27,13 @@ function makeIcs(reservation: Reservation, city: string, address: string): strin
   return [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Vespera//Reservation//EN',
+    'PRODID:-//Saffrano//Reservation//EN',
     'BEGIN:VEVENT',
-    `UID:${reservation.id}@vespera.pk`,
+    `UID:${reservation.id}@saffrano.pk`,
     `DTSTAMP:${fmt(new Date())}`,
     `DTSTART:${fmt(start)}`,
     `DTEND:${fmt(end)}`,
-    `SUMMARY:Dinner at Vespera ${city}`,
+    `SUMMARY:Dinner at Saffrano ${city}`,
     `LOCATION:${address}, ${city}`,
     `DESCRIPTION:Reservation ${reservation.id} for ${reservation.guests} guests. Please arrive five minutes before.`,
     'END:VEVENT',
@@ -44,7 +44,7 @@ function makeIcs(reservation: Reservation, city: string, address: string): strin
 export default function ReservationsPage() {
   usePageMeta(
     'Reserve a table',
-    'Reserve a table at Vespera Lahore, Karachi or Islamabad. Check live availability, choose your guests and book in under a minute.',
+    'Reserve a table at Saffrano Lahore, Karachi or Islamabad. Check live availability, choose your guests and book in under a minute.',
     { image: '/images/dining-window-1100.webp' },
   )
   const [params] = useSearchParams()
@@ -141,7 +141,7 @@ export default function ReservationsPage() {
     const url = URL.createObjectURL(blob)
     const anchor = document.createElement('a')
     anchor.href = url
-    anchor.download = `vespera-${confirmation.id}.ics`
+    anchor.download = `saffrano-${confirmation.id}.ics`
     document.body.appendChild(anchor)
     anchor.click()
     anchor.remove()
@@ -162,7 +162,7 @@ export default function ReservationsPage() {
         }
         intro="Fourteen tables in Lahore, forty-six by the sea in Karachi, thirty-eight in Islamabad. Choose a room and a date; the rest is our pleasure."
         image="dining-window"
-        imageAlt="A table set by the window at Vespera"
+        imageAlt="A table set by the window at Saffrano"
         imageAspect="aspect-[4/5]"
         meta={[
           { label: 'Dinner', value: 'Tuesday – Sunday, from 18:30' },

@@ -108,7 +108,7 @@ export function PageHero({
                 <Img name={image} alt={imageAlt} className="h-full w-full" sizes="(max-width: 1024px) 100vw, 40vw" priority />
                 <div className="absolute bottom-4 left-4 flex items-center gap-2 bg-ivory/90 px-3 py-2 text-[9px] uppercase tracking-[0.2em] text-ink">
                   <span className="h-1 w-1 bg-gold" aria-hidden="true" />
-                  Vespera · Est. 2016
+                  Saffrano · Est. 2016
                 </div>
               </ImageReveal>
             </div>

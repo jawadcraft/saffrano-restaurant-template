@@ -8,7 +8,7 @@ import { Eyebrow, StarMark } from '../components/ui/Eyebrow'
 import { Watermark } from '../components/ui/Watermark'
 
 export default function NotFoundPage() {
-  usePageMeta('Page not found', 'This table is not set. Return to Vespera’s home, menu or reservations.', { noindex: true })
+  usePageMeta('Page not found', 'This table is not set. Return to Saffrano’s home, menu or reservations.', { noindex: true })
   const suggestion = dishes[2]
 
   return (

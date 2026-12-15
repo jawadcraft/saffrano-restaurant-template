@@ -22,7 +22,7 @@ export const dishes: Dish[] = [
     ingredients: ['Cultured butter', 'Aged cheddar', 'Heritage wheat', 'Winter truffle', 'Wildflower honey', 'Kashmiri chilli'],
     allergens: ['Gluten', 'Milk', 'Egg'],
     dietary: [],
-    pairing: { name: 'Kashmiri chai, saffron & almond', producer: 'Vespera pantry', notes: 'Cream, saffron, warm spice.', price: 950 },
+    pairing: { name: 'Kashmiri chai, saffron & almond', producer: 'Saffrano pantry', notes: 'Cream, saffron, warm spice.', price: 950 },
     chefNote: 'The first plate should feel like an arrival. Warm, generous, and gone too quickly.',
     story:
       'The choux has been on the menu since our first week in 2016. It survived a fire, two refurbishments and a change of flour. We have stopped trying to improve it.',
@@ -42,7 +42,7 @@ export const dishes: Dish[] = [
     ingredients: ['Heritage wheat', 'Kalonji', 'Sea salt', 'Cultured cream', 'Sugar kelp'],
     allergens: ['Gluten', 'Milk'],
     dietary: ['vegetarian'],
-    pairing: { name: 'Salted lassi, roasted cumin', producer: 'Vespera pantry', notes: 'Yogurt, cumin, sea salt.', price: 850 },
+    pairing: { name: 'Salted lassi, roasted cumin', producer: 'Saffrano pantry', notes: 'Yogurt, cumin, sea salt.', price: 850 },
     chefNote: 'Hospitality is a warm naan. Everything else is detail.',
     story:
       'Hilda, the starter, is older than some of our cooks. She is fed twice a day, kept at eighteen degrees, and has travelled between three kitchens.',
@@ -62,7 +62,7 @@ export const dishes: Dish[] = [
     ingredients: ['Balochi oyster no. 3', 'Sea buckthorn', 'Oscietra caviar', 'Rapeseed oil', 'Lemon', 'Edible flower'],
     allergens: ['Molluscs', 'Fish'],
     dietary: ['gluten-free', 'dairy-free', 'signature'],
-    pairing: { name: 'Sea buckthorn & white tea', producer: 'Vespera pantry', notes: 'Citrus, mineral, clean finish.', price: 1450 },
+    pairing: { name: 'Sea buckthorn & white tea', producer: 'Saffrano pantry', notes: 'Citrus, mineral, clean finish.', price: 1450 },
     chefNote: 'Cold, bright, and a little indulgent. The sea, in one spoonful.',
     story:
       'We take oysters from the Balochistan coast between September and April, when the water is coldest and the flesh is at its sweetest. The sea buckthorn is frozen at the moment of picking so the acidity stays sharp through the winter.',
@@ -83,7 +83,7 @@ export const dishes: Dish[] = [
     ingredients: ['Hand-dived scallop', 'Lovage', 'Cultured butter', 'Rye', 'Lemon', 'Fleur de sel'],
     allergens: ['Molluscs', 'Milk', 'Gluten'],
     dietary: ['new'],
-    pairing: { name: 'Pomegranate & rose sherbet', producer: 'Vespera pantry', notes: 'Rose, pomegranate, bright acid.', price: 1550 },
+    pairing: { name: 'Pomegranate & rose sherbet', producer: 'Saffrano pantry', notes: 'Rose, pomegranate, bright acid.', price: 1550 },
     chefNote: 'We wait for the scallops to arrive alive. If they do not, we do not serve them.',
     story:
       'Our scallops are dived by a father and son on the Balochistan coast. They send us four kilos at a time, three times a week, and we build the menu around what the sea gives us.',
@@ -103,7 +103,7 @@ export const dishes: Dish[] = [
     ingredients: ['Hunza trout', 'Buttermilk', 'Dill', 'Trout roe', 'Sea salt', 'Applewood'],
     allergens: ['Fish', 'Milk'],
     dietary: ['gluten-free'],
-    pairing: { name: 'Smoked apricot & pine', producer: 'Vespera pantry', notes: 'Apricot, smoke, resin.', price: 1250 },
+    pairing: { name: 'Smoked apricot & pine', producer: 'Saffrano pantry', notes: 'Apricot, smoke, resin.', price: 1250 },
     chefNote: 'Smoke should season a dish, never announce it.',
     story:
       'The trout comes from a spring-fed farm in Hunza that recycles its water and feeds the fish on locally grown rapeseed. It is the only farmed fish we serve.',
@@ -123,7 +123,7 @@ export const dishes: Dish[] = [
     ingredients: ['Indus sole', 'Cauliflower', 'Brown crab', 'Sugar kelp', 'Sea lettuce', 'Bitter orange'],
     allergens: ['Fish', 'Crustaceans', 'Milk'],
     dietary: ['gluten-free'],
-    pairing: { name: 'Green cardamom & lime soda', producer: 'Vespera pantry', notes: 'Cardamom, lime, long finish.', price: 1150 },
+    pairing: { name: 'Green cardamom & lime soda', producer: 'Saffrano pantry', notes: 'Cardamom, lime, long finish.', price: 1150 },
     chefNote: 'Cook it on the bone. Always on the bone.',
     story:
       'Sole is landed at Gwadar and sent north on ice. It arrives with the head on, which means we can use every part: bones for the sauce, cheeks for the staff meal, and the collar for a late-night snack.',
@@ -143,7 +143,7 @@ export const dishes: Dish[] = [
     ingredients: ['Aged duck', 'Aloo bukhara', 'Juniper', 'Pomegranate molasses', 'Duck liver', 'Thyme'],
     allergens: ['Sulphites'],
     dietary: ['gluten-free', 'signature'],
-    pairing: { name: 'Quince & black tea', producer: 'Vespera pantry', notes: 'Quince, tannin, spice.', price: 1350 },
+    pairing: { name: 'Quince & black tea', producer: 'Saffrano pantry', notes: 'Quince, tannin, spice.', price: 1350 },
     chefNote: 'Age it longer than feels comfortable. Duck reveals itself in the last week.',
     story:
       'We began ageing duck in 2019, in a small humidity-controlled room behind the spice pantry. It was an experiment that went wrong twice before it went right. The third attempt is still on the menu.',
@@ -164,7 +164,7 @@ export const dishes: Dish[] = [
     ingredients: ['Dry-aged ribeye', 'Bone marrow', 'Onion', 'Acacia charcoal', 'Aged vinegar', 'Mustard seed'],
     allergens: ['Milk'],
     dietary: ['gluten-free'],
-    pairing: { name: 'Tamarind & jaggery', producer: 'Vespera pantry', notes: 'Tamarind, caramel, anise.', price: 1250 },
+    pairing: { name: 'Tamarind & jaggery', producer: 'Saffrano pantry', notes: 'Tamarind, caramel, anise.', price: 1250 },
     chefNote: 'A steak is not a statement. It is a pleasure. We treat it accordingly.',
     story:
       'The beef comes from a farm of fewer than forty cattle. We buy the whole animal and use every cut; what cannot be served is aged for the staff table.',
@@ -184,7 +184,7 @@ export const dishes: Dish[] = [
     ingredients: ['Leeks', 'Hazelnut', 'Aged cheese', 'Onion', 'Rosemary', 'Seaweed salt'],
     allergens: ['Nuts', 'Milk'],
     dietary: ['vegetarian', 'gluten-free'],
-    pairing: { name: 'Charred lemon & mint', producer: 'Vespera pantry', notes: 'Lemon, mint, salt.', price: 950 },
+    pairing: { name: 'Charred lemon & mint', producer: 'Saffrano pantry', notes: 'Lemon, mint, salt.', price: 950 },
     chefNote: 'Burn it. The whole flavour of the garden is in the black edges.',
     story:
       'Our leeks come from a market garden outside Swat, where they are harvested after the first frost. The ember oven runs at service temperature all evening; anything that fits goes in.',
@@ -204,7 +204,7 @@ export const dishes: Dish[] = [
     ingredients: ['Celeriac', 'Coffee', 'Winter truffle', 'Buckwheat', 'Cream', 'Salt'],
     allergens: ['Milk'],
     dietary: ['vegetarian', 'gluten-free'],
-    pairing: { name: 'Coffee & cardamom', producer: 'Vespera pantry', notes: 'Coffee, cardamom, clean finish.', price: 950 },
+    pairing: { name: 'Coffee & cardamom', producer: 'Saffrano pantry', notes: 'Coffee, cardamom, clean finish.', price: 950 },
     chefNote: 'The best thing you can do to celeriac is leave it alone for four hours.',
     story:
       'This dish began as a staff meal. It was too good to keep downstairs. The salt crust is broken open at the table, which is the only theatrical thing we allow ourselves.',
@@ -224,7 +224,7 @@ export const dishes: Dish[] = [
     ingredients: ['Hunza apricot', 'Saffron', 'Egg', 'Heritage wheat', 'Marigold', 'Rabri'],
     allergens: ['Gluten', 'Milk', 'Egg'],
     dietary: ['vegetarian'],
-    pairing: { name: 'Apricot & saffron', producer: 'Vespera pantry', notes: 'Apricot, honey, acidity.', price: 850 },
+    pairing: { name: 'Apricot & saffron', producer: 'Saffrano pantry', notes: 'Apricot, honey, acidity.', price: 850 },
     chefNote: 'Winter needs a little acid. This is the plate that ends the evening properly.',
     story:
       'Apricots grow in the high valleys of Hunza. We buy what we can in early autumn and freeze it; the last batch carries us to the end of February.',
@@ -245,7 +245,7 @@ export const dishes: Dish[] = [
     ingredients: ['Rabri', 'Apricot', 'Honey', 'Rye', 'Cream', 'Egg'],
     allergens: ['Milk', 'Gluten', 'Egg'],
     dietary: ['vegetarian'],
-    pairing: { name: 'Pine & honey', producer: 'Vespera pantry', notes: 'Pine, honey, apricot.', price: 850 },
+    pairing: { name: 'Pine & honey', producer: 'Saffrano pantry', notes: 'Pine, honey, apricot.', price: 850 },
     chefNote: 'A dessert can be cold and still feel like a welcome.',
     story:
       'Pine shoots are collected in May, when they are still soft, and steeped in sugar for a syrup we keep all year. The honey comes from hives on the roof of our Karachi restaurant.',
@@ -265,7 +265,7 @@ export const dishes: Dish[] = [
     ingredients: ['Dark chocolate', 'Rye', 'Cream', 'Applewood smoke', 'Sea salt'],
     allergens: ['Milk', 'Gluten'],
     dietary: ['vegetarian'],
-    pairing: { name: 'Cocoa & cherry', producer: 'Vespera pantry', notes: 'Cocoa, cherry, mountain herbs.', price: 750 },
+    pairing: { name: 'Cocoa & cherry', producer: 'Saffrano pantry', notes: 'Cocoa, cherry, mountain herbs.', price: 750 },
     chefNote: 'The last bite should leave you wanting one more evening.',
     story:
       'This dessert was written the week our pastry chef, Tobias, joined in 2020. It has not changed since. He says changing it would be like rewriting a good ending.',
@@ -292,7 +292,7 @@ export const tastingMenus: TastingMenu[] = [
     courses: 7,
     price: 12500,
     pairing: 4500,
-    description: 'The essential Vespera. Seven courses drawn from the fire, the sea and the winter garden.',
+    description: 'The essential Saffrano. Seven courses drawn from the fire, the sea and the winter garden.',
     includes: ['Kashmiri choux', 'Balochi oyster & caviar', 'Hunza trout', 'Celeriac', 'Aged duck', 'Apricot tart', 'Petits fours'],
     note: 'Served Tuesday to Sunday, 18:30–22:00.',
   },

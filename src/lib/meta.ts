@@ -35,7 +35,7 @@ export function usePageMeta(title: string, description: string, options: MetaOpt
   const location = useLocation()
 
   useEffect(() => {
-    const fullTitle = title === 'Vespera' ? 'Vespera · An evening, considered' : `${title} · Vespera`
+    const fullTitle = title === 'Saffrano' ? 'Saffrano · An evening, considered' : `${title} · Saffrano`
     const canonical = `${SITE_URL}${location.pathname === '/' ? '/' : location.pathname}`
     const image = options.image
       ? options.image.startsWith('http')

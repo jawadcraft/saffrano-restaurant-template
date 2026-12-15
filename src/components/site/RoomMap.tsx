@@ -5,7 +5,7 @@ export function RoomMap({ location }: { location: BranchLocation }) {
   const d = 0.006
   const bbox = `${lng - d},${lat - d / 2},${lng + d},${lat + d / 2}`
   const src = `https://www.openstreetmap.org/export/embed.html?bbox=${encodeURIComponent(bbox)}&layer=mapnik&marker=${lat}%2C${lng}`
-  const external = `https://www.google.com/maps/search/?api=1&query=Vespera+${encodeURIComponent(location.city)}`
+  const external = `https://www.google.com/maps/search/?api=1&query=Saffrano+${encodeURIComponent(location.city)}`
 
   return (
     <div className="relative border border-ink/10">

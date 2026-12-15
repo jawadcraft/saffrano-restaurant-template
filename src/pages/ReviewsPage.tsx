@@ -15,7 +15,7 @@ type Sort = 'newest' | 'highest' | 'lowest'
 export default function ReviewsPage() {
   usePageMeta(
     'Reviews',
-    'Read what guests say about Vespera, and share your own evening. Two-time Fine Dining Award, three dining rooms and 312 recent reviews.',
+    'Read what guests say about Saffrano, and share your own evening. Two-time Fine Dining Award, three dining rooms and 312 recent reviews.',
     { image: '/images/oyster-table-1100.webp' },
   )
   const { reviews, addReview, notify } = useStore()
@@ -88,7 +88,7 @@ export default function ReviewsPage() {
         <div className="container-editorial relative">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-ivory/12 pb-5">
             <div className="flex items-center gap-2 text-[9px] uppercase tracking-[0.18em] text-ivory/60">
-              <span>Vespera</span><span aria-hidden="true">/</span><span className="text-ivory/70">Reviews</span>
+              <span>Saffrano</span><span aria-hidden="true">/</span><span className="text-ivory/70">Reviews</span>
             </div>
             <button type="button" onClick={() => document.getElementById('review-form')?.scrollIntoView({ behavior: 'smooth' })} className="flex items-center gap-2 text-[9px] uppercase tracking-[0.16em] text-gold transition-colors hover:text-ivory">
               <PenLine size={12} strokeWidth={1.3} /> Write a review
@@ -211,7 +211,7 @@ export default function ReviewsPage() {
             <aside className="lg:col-span-3 lg:col-start-10">
               <div className="sticky top-28">
                 <div className="overflow-hidden">
-                  <Img name="oyster-table" alt="The cold pantry at Vespera" className="mx-auto aspect-[4/5] w-full max-w-[420px] lg:max-w-none" sizes="(max-width: 1024px) 100vw, 24vw" />
+                  <Img name="oyster-table" alt="The cold pantry at Saffrano" className="mx-auto aspect-[4/5] w-full max-w-[420px] lg:max-w-none" sizes="(max-width: 1024px) 100vw, 24vw" />
                 </div>
                 <div className="mt-5">
                   <Quote size={20} strokeWidth={1} className="text-gold" />

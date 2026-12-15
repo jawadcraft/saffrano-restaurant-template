@@ -17,7 +17,7 @@ export class ErrorBoundary extends Component<Props, State> {
 
   componentDidCatch(error: Error, info: ErrorInfo) {
     if (import.meta.env.DEV) {
-      console.error('Vespera application error', error, info)
+      console.error('Saffrano application error', error, info)
     }
   }
 

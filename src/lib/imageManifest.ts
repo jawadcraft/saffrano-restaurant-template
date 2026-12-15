@@ -14,7 +14,7 @@ export function imageAssetUrl(file: string): string {
 
 export const images: Record<string, ImageAsset> = {
   "hero-fire": {
-    "alt": "This is Vespera — smoke, fire, and a quiet kitchen",
+    "alt": "This is Saffrano — smoke, fire, and a quiet kitchen",
     "width": 1100,
     "height": 629,
     "aspect": 1.7488,
@@ -386,7 +386,7 @@ export const images: Record<string, ImageAsset> = {
     ]
   },
   "dining-aarhus": {
-    "alt": "Vespera Karachi, facing the water",
+    "alt": "Saffrano Karachi, facing the water",
     "width": 1100,
     "height": 715,
     "aspect": 1.5385,

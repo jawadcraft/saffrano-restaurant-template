@@ -26,12 +26,12 @@ const milestones = [
   {
     year: '2021',
     title: 'Two awards',
-    text: 'The Pakistan Fine Dining Guide names Vespera Restaurant of the Year. Elias cooks the same menu that evening. The only change is that the staff meal is served an hour earlier, so everyone can be on the floor when the doors open.',
+    text: 'The Pakistan Fine Dining Guide names Saffrano Restaurant of the Year. Elias cooks the same menu that evening. The only change is that the staff meal is served an hour earlier, so everyone can be on the floor when the doors open.',
   },
   {
     year: '2022',
     title: 'A second room, by the sea',
-    text: 'Vespera Karachi opens in a former printing works in Clifton: a long marble bar, charcoal hearth and a courtyard. Zara Khan, then a commis in Lahore, returns home to lead the kitchen.',
+    text: 'Saffrano Karachi opens in a former printing works in Clifton: a long marble bar, charcoal hearth and a courtyard. Zara Khan, then a commis in Lahore, returns home to lead the kitchen.',
   },
   {
     year: '2023',
@@ -41,7 +41,7 @@ const milestones = [
   {
     year: '2024',
     title: 'Islamabad, after dark',
-    text: 'Our third room opens in F-7 Markaz: dark oak, mirrors, a sparkling pantry and a menu that leans further north. It is the first Vespera with a chef’s table for six, and the first without a river view.',
+    text: 'Our third room opens in F-7 Markaz: dark oak, mirrors, a sparkling pantry and a menu that leans further north. It is the first Saffrano with a chef’s table for six, and the first without a river view.',
   },
   {
     year: '2026',
@@ -71,7 +71,7 @@ const values = [
 export default function StoryPage() {
   usePageMeta(
     'Our story',
-    'The story of Vespera: a former grain warehouse in Lahore, two Fine Dining Awards, three rooms and ten winters of fire-led cooking.',
+    'The story of Saffrano: a former grain warehouse in Lahore, two Fine Dining Awards, three rooms and ten winters of fire-led cooking.',
     { image: '/images/dining-sunlit-1100.webp' },
   )
 
@@ -86,9 +86,9 @@ export default function StoryPage() {
             <em className="text-gold">remembers.</em>
           </>
         }
-        intro="Vespera began with a fire, fourteen tables and a view of the Ravi. A decade later, the fire is still lit, the tables are still fourteen, and the view has not changed."
+        intro="Saffrano began with a fire, fourteen tables and a view of the Ravi. A decade later, the fire is still lit, the tables are still fourteen, and the view has not changed."
         image="dining-sunlit"
-        imageAlt="The Vespera dining room in soft daylight"
+        imageAlt="The Saffrano dining room in soft daylight"
         imageAspect="aspect-[4/5]"
         meta={[
           { label: 'Founded', value: 'November 2016' },
@@ -171,7 +171,7 @@ export default function StoryPage() {
                     writes every pairing by hand.
                   </p>
                   <p>
-                    They met in a kitchen in 2014. Vespera is the third restaurant they have worked in together, and
+                    They met in a kitchen in 2014. Saffrano is the third restaurant they have worked in together, and
                     the first one they own.
                   </p>
                 </div>

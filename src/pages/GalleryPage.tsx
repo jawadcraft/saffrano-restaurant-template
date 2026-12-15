@@ -49,7 +49,7 @@ const gallery: GalleryItem[] = [
 const filters = ['All', 'Food', 'Room', 'At work', 'Details'] as const
 
 export default function GalleryPage() {
-  usePageMeta('Gallery', 'A visual journal of Vespera: the dining rooms, the plates, the kitchen and the details that make an evening.', {
+  usePageMeta('Gallery', 'A visual journal of Saffrano: the dining rooms, the plates, the kitchen and the details that make an evening.', {
     image: '/images/dining-sunlit-1100.webp',
   })
   const [filter, setFilter] = useState<(typeof filters)[number]>('All')
@@ -178,7 +178,7 @@ export default function GalleryPage() {
 
           <Reveal className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-ink/12 pt-6 sm:flex-row sm:items-center">
             <p className="max-w-md text-[10px] leading-relaxed text-ink-muted">
-              All photographs from the Vespera archive. Please ask before reproducing them. The food in these images
+              All photographs from the Saffrano archive. Please ask before reproducing them. The food in these images
               may no longer be on the menu.
             </p>
             <p className="text-[9px] uppercase tracking-[0.2em] text-ink-muted">Lahore · 55°40′N</p>

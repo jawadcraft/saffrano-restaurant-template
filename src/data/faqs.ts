@@ -39,7 +39,7 @@ export const faqs: Faq[] = [
   },
   {
     category: 'Dining',
-    question: 'Can children dine at Vespera?',
+    question: 'Can children dine at Saffrano?',
     answer:
       'We welcome guests over twelve for dinner. Younger children are welcome at lunch in Karachi, where we offer a shorter menu. The intimacy of the Lahore room makes it less suited to small children in the evening.',
   },
@@ -65,7 +65,7 @@ export const faqs: Faq[] = [
     category: 'Orders & Delivery',
     question: 'Do you offer gift boxes?',
     answer:
-      'Yes. The Vespera Table gift box includes five house provisions and a bottle of house sherbet, wrapped in linen with a handwritten card. We can deliver directly to the recipient with no price information included.',
+      'Yes. The Saffrano Table gift box includes five house provisions and a bottle of house sherbet, wrapped in linen with a handwritten card. We can deliver directly to the recipient with no price information included.',
   },
   {
     category: 'Private Dining',

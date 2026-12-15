@@ -53,7 +53,7 @@ const stats = [
 export default function PhilosophyPage() {
   usePageMeta(
     'Culinary philosophy',
-    'Fire, terroir and time: the culinary philosophy behind Vespera’s seasonal menus, whole-animal cooking and zero-waste kitchen.',
+    'Fire, terroir and time: the culinary philosophy behind Saffrano’s seasonal menus, whole-animal cooking and zero-waste kitchen.',
     { image: '/images/hero-fire-1100.webp' },
   )
 

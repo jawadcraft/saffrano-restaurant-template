@@ -50,7 +50,7 @@ export default function ArticlePage() {
             image: `${SITE_URL}/images/${article.image}-1100.webp`,
             datePublished: article.date,
             author: { '@type': 'Person', name: article.author, jobTitle: article.authorRole },
-            publisher: { '@type': 'Organization', name: 'Vespera', url: `${SITE_URL}/` },
+            publisher: { '@type': 'Organization', name: 'Saffrano', url: `${SITE_URL}/` },
             mainEntityOfPage: `${SITE_URL}/journal/${article.slug}`,
           }),
         }}
@@ -111,7 +111,7 @@ export default function ArticlePage() {
               />
             </Parallax>
             <figcaption className="mt-2.5 flex justify-between border-t border-ink/10 pt-2 text-[8px] uppercase tracking-[0.16em] text-ink-muted">
-              <span>From the Vespera archive</span>
+              <span>From the Saffrano archive</span>
               <span>{formatDate(article.date)}</span>
             </figcaption>
           </figure>

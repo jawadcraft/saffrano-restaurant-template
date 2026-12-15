@@ -12,7 +12,7 @@ import { Eyebrow, SectionNumber, StarMark } from '../components/ui/Eyebrow'
 export default function LocationsPage() {
   usePageMeta(
     'Our locations',
-    'Visit Vespera in Lahore, Karachi and Islamabad. Addresses, opening hours, transport and table reservations for each room.',
+    'Visit Saffrano in Lahore, Karachi and Islamabad. Addresses, opening hours, transport and table reservations for each room.',
     { image: '/images/dining-grand-1100.webp' },
   )
 
@@ -29,7 +29,7 @@ export default function LocationsPage() {
         }
         intro="Lahore beside the Ravi, Karachi by the sea, Islamabad in the low light of F-7. The menus change with the room; the welcome does not."
         image="dining-grand"
-        imageAlt="The dining room at Vespera Lahore"
+        imageAlt="The dining room at Saffrano Lahore"
         imageAspect="aspect-[5/4]"
         layout="editorial"
         meta={[

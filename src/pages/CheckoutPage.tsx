@@ -52,7 +52,7 @@ interface Form {
 }
 
 export default function CheckoutPage() {
-  usePageMeta('Checkout', 'Complete your Vespera pantry order for collection or delivery.', { noindex: true })
+  usePageMeta('Checkout', 'Complete your Saffrano pantry order for collection or delivery.', { noindex: true })
   const navigate = useNavigate()
   const { cart, subtotal, coupon, user, createOrder, clearCart, notify } = useStore()
   const [step, setStep] = useState(0)
@@ -246,7 +246,7 @@ export default function CheckoutPage() {
                     <p className="mt-2 text-[12px] text-ink-muted">Collection from the restaurant, or delivery within the city.</p>
                     <div className="mt-6 grid gap-3 sm:grid-cols-2">
                       {[
-                        { id: 'pickup' as FulfilmentMethod, title: 'Collect', note: 'From any Vespera room. No charge.', icon: Store },
+                        { id: 'pickup' as FulfilmentMethod, title: 'Collect', note: 'From any Saffrano room. No charge.', icon: Store },
                         { id: 'delivery' as FulfilmentMethod, title: 'Delivery', note: 'Rs 250 · Free over Rs 7,500', icon: Truck },
                       ].map((option) => (
                         <button

@@ -12,7 +12,7 @@ import { Eyebrow, StarMark } from '../components/ui/Eyebrow'
 import { ProductCard } from '../components/commerce/ProductCard'
 
 export default function CartPage() {
-  usePageMeta('Your bag', 'Review your Vespera order, apply a coupon and continue to checkout for collection or delivery.', {
+  usePageMeta('Your bag', 'Review your Saffrano order, apply a coupon and continue to checkout for collection or delivery.', {
     noindex: true,
   })
   const { cart, subtotal, coupon, updateQty, removeLine, applyCoupon, removeCoupon, count } = useStore()

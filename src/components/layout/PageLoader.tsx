@@ -6,7 +6,7 @@ export function PageLoader() {
       <div className="container-editorial">
         <div className="flex items-center gap-3">
           <StarMark className="h-3 w-3 text-gold" />
-          <p className="eyebrow text-olive">Vespera</p>
+          <p className="eyebrow text-olive">Saffrano</p>
         </div>
         <div className="mt-8 h-px w-full bg-ink/10">
           <div className="h-px w-1/3 animate-shimmer bg-gradient-to-r from-transparent via-gold to-transparent" />

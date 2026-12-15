@@ -10,7 +10,7 @@ import { Eyebrow, StarMark } from '../components/ui/Eyebrow'
 import { WishlistButton } from '../components/ui/WishlistButton'
 
 export default function WishlistPage() {
-  usePageMeta('Saved dishes', 'The dishes and provisions you have saved from Vespera.', { noindex: true })
+  usePageMeta('Saved dishes', 'The dishes and provisions you have saved from Saffrano.', { noindex: true })
   const { wishlist, user } = useStore()
   const items = wishlist.map((slug) => getShopItem(slug)).filter((item): item is NonNullable<typeof item> => Boolean(item))
 

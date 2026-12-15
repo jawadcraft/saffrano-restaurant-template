@@ -65,7 +65,7 @@ export const policies: PolicyDocument[] = [
         id: 'contact',
         title: 'Questions',
         paragraphs: [
-          'Write to pantry@vespera.pk or call +92 42 3577 1234 between 10:00 and 17:00, Tuesday to Saturday. We answer every message ourselves.',
+          'Write to pantry@saffrano.pk or call +92 42 3577 1234 between 10:00 and 17:00, Tuesday to Saturday. We answer every message ourselves.',
         ],
       },
     ],
@@ -75,14 +75,14 @@ export const policies: PolicyDocument[] = [
     title: 'Privacy Policy',
     eyebrow: 'How we look after your details',
     intro:
-      'Vespera collects as little information as possible, keeps it only as long as we need it, and never sells it. This policy explains what we collect, why, and how you can ask us to delete it.',
+      'Saffrano collects as little information as possible, keeps it only as long as we need it, and never sells it. This policy explains what we collect, why, and how you can ask us to delete it.',
     updated: '1 November 2026',
     sections: [
       {
         id: 'who-we-are',
         title: 'Who we are',
         paragraphs: [
-          'Vespera Restaurants (Pvt.) Ltd., 12-C, MM Alam Road, Gulberg III, Lahore 54660, Pakistan, is the data controller for information collected through this website and our restaurants. You can reach us at privacy@vespera.pk.',
+          'Saffrano Restaurants (Pvt.) Ltd., 12-C, MM Alam Road, Gulberg III, Lahore 54660, Pakistan, is the data controller for information collected through this website and our restaurants. You can reach us at privacy@saffrano.pk.',
         ],
       },
       {
@@ -125,7 +125,7 @@ export const policies: PolicyDocument[] = [
         title: 'Your rights',
         paragraphs: [
           'You have the right to access the information we hold about you, to correct it, to ask us to delete it, to restrict how it is used, and to receive a copy in a portable format. You also have the right to object to direct marketing at any time.',
-          'To exercise any of these rights, write to privacy@vespera.pk. We will respond within thirty days. If you are not satisfied, you can complain to the relevant Pakistani data protection authority.',
+          'To exercise any of these rights, write to privacy@saffrano.pk. We will respond within thirty days. If you are not satisfied, you can complain to the relevant Pakistani data protection authority.',
         ],
       },
       {
@@ -206,7 +206,7 @@ export const policies: PolicyDocument[] = [
         id: 'contact',
         title: 'Contact',
         paragraphs: [
-          'Vespera Restaurants (Pvt.) Ltd. · 12-C, MM Alam Road, Gulberg III, Lahore 54660 · NTN 3812449-0 · hello@vespera.pk · +92 42 3577 1234.',
+          'Saffrano Restaurants (Pvt.) Ltd. · 12-C, MM Alam Road, Gulberg III, Lahore 54660 · NTN 3812449-0 · hello@saffrano.pk · +92 42 3577 1234.',
         ],
       },
     ],

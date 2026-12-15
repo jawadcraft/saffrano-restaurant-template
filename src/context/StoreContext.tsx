@@ -213,7 +213,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       }
       setUsers((current) => [...current, account])
       setSessionEmail(cleanEmail)
-      return { ok: true, message: `Welcome to Vespera, ${account.name.split(' ')[0]}.` }
+      return { ok: true, message: `Welcome to Saffrano, ${account.name.split(' ')[0]}.` }
     },
     [users],
   )
@@ -259,7 +259,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     (input: Omit<Reservation, 'id' | 'createdAt' | 'status'>): Reservation => {
       const reservation: Reservation = {
         ...input,
-        id: makeId('VSP-R', reservations.map((entry) => entry.id)),
+        id: makeId('SAF-R', reservations.map((entry) => entry.id)),
         createdAt: new Date().toISOString(),
         status: 'confirmed',
       }
