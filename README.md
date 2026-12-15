@@ -1,5 +1,8 @@
 # Saffrano · Free Restaurant Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/saffrano-restaurant-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/saffrano-restaurant-template).
+
 ![Saffrano — a free luxury restaurant website template](public/images/dining-sunlit-1100.webp)
 
 A complete luxury restaurant experience built with React, TypeScript, Vite, Tailwind CSS, React Router and Framer Motion. Saffrano is a fictional fine-dining restaurant in Lahore, Pakistan, with rooms in Karachi and Islamabad.

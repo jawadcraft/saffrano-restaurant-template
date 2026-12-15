@@ -16,3 +16,9 @@ lh-*.json
 lh-thumb-*.jpg
 psi.json
 .playwright-mcp/
+
+# --- standard ignores ---
+out/
+.next/
+.git__nested_bak/
+*.tsbuildinfo
