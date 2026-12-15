@@ -9,7 +9,7 @@ A complete luxury restaurant experience built with React, TypeScript, Vite, Tail
 
 **Live site:** [saffrano.jawadiftikhar.com](https://saffrano.jawadiftikhar.com/)  
 **Download / template page:** [Free restaurant website template](https://saffrano.jawadiftikhar.com/free-restaurant-website-template)  
-**Source:** [github.com/jawadiftikhar-dev/saffrano-restaurant-template](https://github.com/jawadiftikhar-dev/saffrano-restaurant-template)  
+**Source:** [github.com/jawadcraft/saffrano-restaurant-template](https://github.com/jawadcraft/saffrano-restaurant-template)  
 **Design & build:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 The design direction is **luxury editorial + contemporary fine dining + architectural minimalism**: warm ivory as the canvas, deep charcoal for contrast, muted sage for quieter rooms and burnished gold for restrained details. Typography pairs Cormorant Garamond with Manrope.
@@ -94,7 +94,7 @@ Typography: Cormorant Garamond and Manrope, both under the SIL Open Font License
 
 ## Deployment
 
-- **GitHub Pages:** pushed to `main`; `.github/workflows/deploy.yml` builds for the repository root (`base: '/'`), creates `404.html` as the SPA fallback, and deploys through GitHub Pages. The custom domain `saffrano.jawadiftikhar.com` is set with `public/CNAME` and a Hostinger CNAME record pointing to `jawadiftikhar-dev.github.io`.
+- **GitHub Pages:** pushed to `main`; `.github/workflows/deploy.yml` builds for the repository root (`base: '/'`), creates `404.html` as the SPA fallback, and deploys through GitHub Pages. The custom domain `saffrano.jawadiftikhar.com` is set with `public/CNAME` and a Hostinger CNAME record pointing to `jawadcraft.github.io`.
 - **Netlify:** `public/_redirects` handles the SPA rewrite.
 - **Vercel:** `vercel.json` handles the SPA rewrite.
 - Any other static host needs an SPA rewrite of all routes to `/index.html`.

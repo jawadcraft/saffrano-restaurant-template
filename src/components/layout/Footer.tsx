@@ -86,7 +86,7 @@ export function Footer() {
                 rel="noreferrer noopener"
                 className="max-w-full break-all text-[9px] normal-case tracking-normal text-ivory/60 underline-offset-4 transition-colors hover:text-ivory hover:underline"
               >
-                github.com/jawadiftikhar-dev/saffrano-restaurant-template ↗
+                github.com/jawadcraft/saffrano-restaurant-template ↗
               </a>
             </div>
           </div>

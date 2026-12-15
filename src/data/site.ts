@@ -153,10 +153,10 @@ export const cateringPackages = [
 ]
 
 export const repository = {
-  owner: 'jawadiftikhar-dev',
+  owner: 'jawadcraft',
   name: 'saffrano-restaurant-template',
-  url: 'https://github.com/jawadiftikhar-dev/saffrano-restaurant-template',
-  download: 'https://github.com/jawadiftikhar-dev/saffrano-restaurant-template/archive/refs/heads/main.zip',
+  url: 'https://github.com/jawadcraft/saffrano-restaurant-template',
+  download: 'https://github.com/jawadcraft/saffrano-restaurant-template/archive/refs/heads/main.zip',
   live: 'https://saffrano.jawadiftikhar.com/',
   author: {
     name: 'Jawad Iftikhar',
