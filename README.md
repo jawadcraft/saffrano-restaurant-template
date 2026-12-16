@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/saffrano-restaurant-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/saffrano-restaurant-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/saffrano.html](https://docs.jawadiftikhar.com/docs/saffrano.html) - setup, customisation, deployment and connecting real data.
 
 ![Saffrano — a free luxury restaurant website template](public/images/dining-sunlit-1100.webp)
 

@@ -175,6 +175,7 @@ export function Footer() {
               <a href={repository.url} target="_blank" rel="noreferrer noopener" className="text-ivory/60 transition-colors hover:text-ivory">
                 Source on GitHub ↗
               </a>
+                <a className="text-ivory/60 transition-colors hover:text-ivory" href="https://docs.jawadiftikhar.com/docs/saffrano.html">Documentation</a>
             </span>
           </div>
         </div>
